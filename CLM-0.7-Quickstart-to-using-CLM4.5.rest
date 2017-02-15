@@ -4,7 +4,7 @@ For some of the details of setting up cases for CLM4.5 read the README and text 
 
 1. `README file <CLM-URL>`_ describing the directory structure.
 
-2. `Quickstart.userdatasets <CLM-URL>`_ file describing how to use your own datasets in the model (also see `the Section called **Creating your own single-point/regional surface datasets** in Chapter 5 <CLM-URL>`_).
+2. `Quickstart.userdatasets <CLM-URL>`_ file describing how to use your own datasets in the model (also see `the Section called Creating your own single-point/regional surface datasets in Chapter 5 <CLM-URL>`_).
 
 3. `models/lnd/clm/doc/KnownBugs <CLM-URL>`_ file describing known problems in CLM4.5 (that we expect to eventually fix).
 
