@@ -59,17 +59,17 @@ CLM
 CLMBGC
   Community Land Model (CLM4.5) with BGC Biogeochemistry. Uses CN Biogeochemistry with vertically resolved soil Carbon, CENTURY model like pools, and Nitrification/De-Nitrification. The CLM_CONFIG_OPTS option for this is
 
-``./xmlchange CLM_CONFIG_OPTS="phys clm4_5 -bgc cn -vsoilc_centbgc on -clm4me on"``
+  ``./xmlchange CLM_CONFIG_OPTS="phys clm4_5 -bgc cn -vsoilc_centbgc on -clm4me on"``
 
 CLMCN
   Community Land Model (CLM) with Carbon Nitrogen (CN) Biogeochemistry (either CLM4.0 or CLM4.5) The CLM_CONFIG_OPTS option for this is
 
-``./xmlchange CLM_CONFIG_OPTS="-bgc cn" -append``
+  ``./xmlchange CLM_CONFIG_OPTS="-bgc cn" -append``
 
 CLMSP
   Community Land Model (CLM) with Satellite Phenology (SP) (either CLM4.0 or CLM4.5) The CLM_CONFIG_OPTS option for this is
 
-``./xmlchange CLM_CONFIG_OPTS="-bgc none" -append``
+  ``./xmlchange CLM_CONFIG_OPTS="-bgc none" -append``
 
 CLMU
   Community Land Model (CLM) Urban Model (either CLM4.0 or CLM4.5). The urban model component of CLM is ALWAYS active (unless you create special surface datasets that have zero urban percent, or for regional/single-point simulations for a non-urban area).
@@ -83,7 +83,7 @@ DATM
 DV
   Dynamic global vegetation, where fractional PFT (see PFT below) changes in time prognostically. Can NOT be used with prescribed transient PFT (requires either CLM4.5-BGC or CLMCN for either CLM4.0 or CLM4.5). The CLM_CONFIG_OPTS option for this is
 
-``./xmlchange CLM_CONFIG_OPTS="-bgc cndv" -append``
+  ``./xmlchange CLM_CONFIG_OPTS="-bgc cndv" -append``
 
 ESMF
   Earth System Modeling Framework (ESMF). They are a software project that provides a software library to support Earth System modeling. We provide interfaces for ESMF as well as use their regridding capabilities for offline CLM tools.
@@ -109,4 +109,4 @@ SCRIP
 VIC
   Variable Infiltration Capacity (VIC) model for hydrology. This is an option to CLM4.5 in place of the standard CLM4.5 hydrology. The CLM_CONFIG_OPTS option for this is
 
-``./xmlchange CLM_CONFIG_OPTS="-vichydro on" -append``
+  ``./xmlchange CLM_CONFIG_OPTS="-vichydro on" -append``
