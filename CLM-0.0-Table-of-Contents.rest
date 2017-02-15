@@ -161,59 +161,59 @@ A.0 Building the Users-Guide Documentation for CLM
 ==============
 A.1 List of Tables
 ==============
-- A1-1. Scientifically Supported I Compsets
-- A1-2. Functionally Supported I Compsets
-- A1-3. CLM History Fields
-- A3-1. Required Files for Different Configurations and Simulation Types
-- A5-1. Atmosphere Forcing Fields
+- A.1-1-1. Scientifically Supported I Compsets
+- A.1-1-2. Functionally Supported I Compsets
+- A.1-1-3. CLM History Fields
+- A.1-3-1. Required Files for Different Configurations and Simulation Types
+- A.1-5-1. Atmosphere Forcing Fields
 
 ===============
 A.2 List of Figures
 ===============
-- A2-1. Data Flow for Creation of Surface Datasets from Raw SCRIP Grid Files
-- A2-2. Legend for Data Flow Figures
-- A2-3. Details of running mkmapdata.sh
-- A2-4. Global Domain file creation
-- A2-5. Domain file creation using mknoocnmap.pl
-- A2-6. Details of running mksurfdata_map
+- A.2-2-1. Data Flow for Creation of Surface Datasets from Raw SCRIP Grid Files
+- A.2-2-2. Legend for Data Flow Figures
+- A.2-2-3. Details of running mkmapdata.sh
+- A.2-2-4. Global Domain file creation
+- A.2-2-5. Domain file creation using mknoocnmap.pl
+- A.2-2-6. Details of running mksurfdata_map
 
 ================
 A.3 List of Examples
 ================
-- A3-1-1. Example user_nl_clm namelist file
-- A3-1-2. Default CLM Namelist
-- A3-1-3. Example user_nl_clm namelist adding and removing fields on primary history file
-- A3-1-4. Example user_nl_clm namelist adding auxiliary history files and changing output frequency
-- A3-1-5. Example user_nl_clm namelist removing all history fields
-- A3-1-6. Example user_nl_clm namelist with various ways to average history fields
-- A3-1-7. Example user_nl_clm namelist outputting some files in 1D Vector format
-- A3-2-1. Example of running CLM to create a template file for interpinic to interpolate to
-- A3-2-2. Example of building and running interpinic to interpolate a 1-degree finidat dataset to 10x15
-- A3-2-3. Example of running mksurfdata.pl to create a 4x5 resolution fsurdat for a 1850 simulation year
-- A3-2-4. Getting the raw datasets for mksurfdata_map to your local machine using the check_input_data script
-- A3-4-1. Example Crop Simulation
-- A3-4-2. Example Irrigation Simulation
-- A3-4-3. Example AD_SPINUP Simulation for CLM4.5-BGC
-- A3-4-4. Example Final CLMBGC Spinup Simulation for CLM4.5-BGC
-- A3-4-5. Example AD_SPINUP Simulation for CLM4.0-CN
-- A3-4-6. Example EXIT_SPINUP Simulation for CLM4.0-CN
-- A3-4-7. Example Final CN Spinup Simulation for CLM4.0-CN
-- A3-4-8. Example CLM4.0 CNDV Spinup Simulation
-- A3-4-9. Example Simulation with MOAR Data on yellowstone
-- A3-4-10. Example Fully Coupled Simulation to Create Data to Force Next Example Simulation
-- A3-4-11. Example Simulation Forced with Data from the Previous Simulation
-- A3-4-12. Example Transient Simulation with Historical CO2
-- A3-5-1. Example of running CLM over a single-point test site in Brazil with the default Qian atmosphere data forcing.
-- A3-5-2. Example of running CLM over the single-point of Mexicocity Mexico with the default Qian atmosphere data forcing.
-- A3-5-3. Example of running CLM over the single-point of Vancouver Canada with supplied atmospheric forcing data for Vancouver.
-- A3-5-4. Example of using CLM_USRDAT_NAME to run a simulation using user datasets for a specific region over Alaska
-- A3-5-5. Example of creating a surface dataset for a single point
-- A3-5-6. Example of setting up a case from the single-point surface dataset just created
-- A3-5-7. Example of setting up a case with your own atmosphere forcing
-- A3-5-8. Example of DATM streams files with your own forcing for 3-hourly data
-- A3-6-1. Example of running PTCLM1 for US-UMB on yellowstone
-- A3-6-2. Example of running PTCLM for the Mexicocity supported single point dataset
-- A3-6-3. Example of running PTCLM for a spinup simulation with Qian data for tower years.
-- A3-6-4. Example of running PTCLM on a user-defined machine with global PFT and soil types dataset
-- A3-6-5. Example of running PTCLM for transient land-use 1991-2006 for US-Ha1 on yellowstone_intel
-- A3-7-1. Example of cesm_setup problem with missing datasets
+- A.3-1-1. Example user_nl_clm namelist file
+- A.3-1-2. Default CLM Namelist
+- A.3-1-3. Example user_nl_clm namelist adding and removing fields on primary history file
+- A.3-1-4. Example user_nl_clm namelist adding auxiliary history files and changing output frequency
+- A.3-1-5. Example user_nl_clm namelist removing all history fields
+- A.3-1-6. Example user_nl_clm namelist with various ways to average history fields
+- A.3-1-7. Example user_nl_clm namelist outputting some files in 1D Vector format
+- A.3-2-1. Example of running CLM to create a template file for interpinic to interpolate to
+- A.3-2-2. Example of building and running interpinic to interpolate a 1-degree finidat dataset to 10x15
+- A.3-2-3. Example of running mksurfdata.pl to create a 4x5 resolution fsurdat for a 1850 simulation year
+- A.3-2-4. Getting the raw datasets for mksurfdata_map to your local machine using the check_input_data script
+- A.3-4-1. Example Crop Simulation
+- A.3-4-2. Example Irrigation Simulation
+- A.3-4-3. Example AD_SPINUP Simulation for CLM4.5-BGC
+- A.3-4-4. Example Final CLMBGC Spinup Simulation for CLM4.5-BGC
+- A.3-4-5. Example AD_SPINUP Simulation for CLM4.0-CN
+- A.3-4-6. Example EXIT_SPINUP Simulation for CLM4.0-CN
+- A.3-4-7. Example Final CN Spinup Simulation for CLM4.0-CN
+- A.3-4-8. Example CLM4.0 CNDV Spinup Simulation
+- A.3-4-9. Example Simulation with MOAR Data on yellowstone
+- A.3-4-10. Example Fully Coupled Simulation to Create Data to Force Next Example Simulation
+- A.3-4-11. Example Simulation Forced with Data from the Previous Simulation
+- A.3-4-12. Example Transient Simulation with Historical CO2
+- A.3-5-1. Example of running CLM over a single-point test site in Brazil with the default Qian atmosphere data forcing.
+- A.3-5-2. Example of running CLM over the single-point of Mexicocity Mexico with the default Qian atmosphere data forcing.
+- A.3-5-3. Example of running CLM over the single-point of Vancouver Canada with supplied atmospheric forcing data for Vancouver.
+- A.3-5-4. Example of using CLM_USRDAT_NAME to run a simulation using user datasets for a specific region over Alaska
+- A.3-5-5. Example of creating a surface dataset for a single point
+- A.3-5-6. Example of setting up a case from the single-point surface dataset just created
+- A.3-5-7. Example of setting up a case with your own atmosphere forcing
+- A.3-5-8. Example of DATM streams files with your own forcing for 3-hourly data
+- A.3-6-1. Example of running PTCLM1 for US-UMB on yellowstone
+- A.3-6-2. Example of running PTCLM for the Mexicocity supported single point dataset
+- A.3-6-3. Example of running PTCLM for a spinup simulation with Qian data for tower years.
+- A.3-6-4. Example of running PTCLM on a user-defined machine with global PFT and soil types dataset
+- A.3-6-5. Example of running PTCLM for transient land-use 1991-2006 for US-Ha1 on yellowstone_intel
+- A.3-7-1. Example of cesm_setup problem with missing datasets
