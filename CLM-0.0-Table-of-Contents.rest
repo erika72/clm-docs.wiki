@@ -34,11 +34,13 @@ Table of Contents
 1. How to customize the configuration for a case with CLM
 ---------------------------------------------------------
 - Choosing a compset using CLM
+
   - Compsets coupled to data atmosphere and stub ocean/sea-ice ("I" compsets)
   - Compsets coupled to active atmosphere with data ocean
   - Fully coupled compsets with fully active ocean, sea-ice, and atmosphere
   - Conclusion to choosing a compset
 - Customizing the CLM setup
+
   - CLM Script configuration items
   - User Namelist
   - Precedence of Options
@@ -48,9 +50,11 @@ Table of Contents
   - Customizing via the build script files
   - More information on the CLM configure script
 - Customizing the CLM namelist
+
   - Definition of Namelist items and their default values
   - Examples of using different namelist features
 - Customizing the DATM Namelist and Streams files
+
   - CLMCRUNCEP mode and it's DATM settings
   - CLM_QIAN mode and it's DATM settings
   - CLM1PT mode and it's DATM settings
@@ -62,6 +66,7 @@ Table of Contents
 --------------------------------------------------------
 - Common environment variables and options used in building the FORTRAN tools
 - General information on running the FORTRAN tools
+
   - Running FORTRAN tools with namelists
   - Running FORTRAN tools with command line options
   - Running FORTRAN tools built with SMP=TRUE
@@ -70,10 +75,12 @@ Table of Contents
 - Using the cprnc tool to compare two history files
 - Using interpinic to interpolate initial conditions to different resolutions
 - Creating an output SCRIP grid file at a resolution to run the model on
+
   - Using mknocnmap.pl to create grid and maps for single-point regional grids
 - Creating mapping files that mksurfdata_map will use
 - Creating a domain file for CLM and DATM
 - Using mksurfdata_map to create surface datasets from grid datasets
+
   - Running mksurfdata.pl
   - Running mksurfdata_map by Hand
 - Converting unstructured grid output to gridded datasets for post processing
@@ -86,6 +93,7 @@ Table of Contents
 - Managing Your Own Data-files
 - Adding Resolution Names
 - Adding or Changing Default Filenames
+
   - What are the required files?
 
 --------------------------------
@@ -108,6 +116,7 @@ Table of Contents
 - Running PTS_MODE configurations
 - Warning about Running with a Single-Processor on a Batch Machine
 - Running Supported Single-point/Regional Datasets
+
   - Running Supported Single-point Datasets that have their own Atmospheric Forcing
 - Creating your own single-point/regional surface datasets
 - Running with your own atmosphere forcing
@@ -117,10 +126,12 @@ Table of Contents
 ---------------------------
 - Introduction to PTCLM
 - Guide to the options of PTCLM
+
   - Overview on using PTCLM
   - Details on the options of PTCLM
 - Examples using PTCLM
 - Adding data for use by PTCLM
+
   - PTCLM Group Site Lists
   - Dynamic Land-Use Change Files for use by PTCLM
   - Converting AmeriFlux Data for use by PTCLM
