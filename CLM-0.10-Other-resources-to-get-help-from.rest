@@ -48,13 +48,13 @@ Some Acronym's and Terms We'll be Using
 =======================================
 
 CAM
-Community Atmosphere Model (CAM). The prognostically active atmosphere model component of CESM.
+  Community Atmosphere Model (CAM). The prognostically active atmosphere model component of CESM.
 
 CESM
-Community Earth System Model (CESM). The coupled earth system model that CLM is a component of.
+  Community Earth System Model (CESM). The coupled earth system model that CLM is a component of.
 
 CLM
-Community Land Model (CLM). The prognostically active land model component of CESM.
+  Community Land Model (CLM). The prognostically active land model component of CESM.
 
 CLMBGC
 Community Land Model (CLM4.5) with BGC Biogeochemistry. Uses CN Biogeochemistry with vertically resolved soil Carbon, CENTURY model like pools, and Nitrification/De-Nitrification. The CLM_CONFIG_OPTS option for this is
