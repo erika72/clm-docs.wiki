@@ -30,9 +30,9 @@ Namelist options that should NOT be exercised:
 Build-Namelist options that should NOT be exercised:
 ----------------------------------------------------
 1. -irrig with -bgc cn and -phys clm4_0 We have only run the irrigation model with CLMSP (i.e. without the CN model). We recommend that if you want to run the irrigation model with CN, that you do a spinup. But, more than that you may need to make adjustments to irrig_factor in models/lnd/clm/src/biogeophys/CanopyFluxesMod.F90. See the notes on this in the description of the irrigation model in the 
-Technical Descriptions of the Interactive Crop Management and Interactive Irrigation Models.
+`Technical Descriptions of the Interactive Crop Management and Interactive Irrigation Models <CLM-URL>`_.
 
-2. -irrig with -crop on and -phys clm4_0 Irrigation doesn't work with the prognostic crop model. Irrigation is only applied to generic crop currently, which negates it's practical usage. We also have a known problem when both are on (see bug 1326 in the models/lnd/clm/doc/KnownBugs file). If you try to run in this mode, the CLM build-namelist will return with an error.
+2. -irrig with -crop on and -phys clm4_0 Irrigation doesn't work with the prognostic crop model. Irrigation is only applied to generic crop currently, which negates it's practical usage. We also have a known problem when both are on (see bug 1326 in the `models/lnd/clm/doc/KnownBugs <CLM-URL>`_ file). If you try to run in this mode, the CLM build-namelist will return with an error.
 
 --------------------------------------------
 Namelist items that should NOT be exercised:
