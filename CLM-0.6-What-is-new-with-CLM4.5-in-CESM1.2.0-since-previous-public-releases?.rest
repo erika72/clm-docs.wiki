@@ -1,0 +1,3 @@
+In this section we list the updates that have occurred to CLM4.5 since previous public releases of CESM. The CESM1.2.0 `What's New Science <CLM-URL>`_ and `What's New Software <CLM-URL>`_ pages gives a synopsis of the changes to all CESM components since the CESM1.1.1 release. More details are given in the `CLM ChangeLog file <CLM-URL>`_.
+
+Previous release pages give similar list of changes for previous versions of the model. The `CLM4 in CESM1.0.5 User's Guide <CLM-URL>`_ gives information on the updates for versions up to CLM4 in CESM1.0.5.
