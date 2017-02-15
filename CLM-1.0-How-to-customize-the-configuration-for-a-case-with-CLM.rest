@@ -1,5 +1,5 @@
-- `Choosing a compset using CLM <CLM-URL>`_
-- `Customizing the CLM setup <CLM-URL>`_
-- `Customizing the CLM namelist <CLM-URL>`_
-- `Customizing the DATM Namelist and Streams files <CLM-URL>`_
-- `Conclusion to customizing chapter <CLM-URL>`_
+- `1.1 Choosing a compset using CLM <CLM-URL>`_
+- `1.2 Customizing the CLM setup <CLM-URL>`_
+- `1.3 Customizing the CLM namelist <CLM-URL>`_
+- `1.4 Customizing the DATM Namelist and Streams files <CLM-URL>`_
+- `1.5 Conclusion to customizing chapter <CLM-URL>`_
