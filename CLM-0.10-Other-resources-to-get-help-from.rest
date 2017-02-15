@@ -1,0 +1,44 @@
+In addition to this users-guide there are several other resources that are available to help you use CLM4.5. The first one is the CESM1.2.0 User's-Guide, which documents the entire process of creating cases with CESM1.2.0. The next is the CESM bulletin board which is a web-site for exchanging information between users of CESM. There are also CLM web-pages specific for CLM, and finally there is an email address to report bugs that you find in CESM1.2.0.
+
+=====================
+The CESM User's-Guide
+=====================
+
+CLM4.5 in CESM1.2.0 is always run from within the standard CESM1.2.0 build and run scripts. Therefore, the user of CLM4.5 should familiarize themselves with the CESM1.2.0 scripts and understand how to work with them. User's-Guide documentation on the CESM1.2.0 scripts are available from the following web-page. The purpose of this CLM4.5 in CESM1.2.0 User's Guide is to give the CLM4.5 user more complete details on how to work with CLM and the set of tools that support CLM, as well as to give examples that are unique to the use of CLM. However, the CESM1.2.0 Scripts User's-Guide remains the primary source to get detailed information on how to build and run the CESM system.
+
+`cesmrel; Scripts User's-Guide (http://www.cesm.ucar.edu/models/cesm1.2//cesm/doc/usersguide/book1.html) <CLM-URL>`_
+
+=======================
+The CESM Bulletin Board
+=======================
+
+There is a rich and diverse set of people that use the CESM, and often it is useful to be in contact with others to get help in solving problems or trying something new. To facilitate this we have an online Bulletin Board for questions on the CESM. There are also different sections in the Bulletin Board for the different component models or for different topics.
+
+`CESM Online Bulletin Board <http://bb.cgd.ucar.edu/>`_
+
+=================
+The CLM web pages
+=================
+
+The main CLM web page contains information on the CLM, it's history, developers, as well as downloads for previous model versions. There are also documentation text files in the models/lnd/clm/doc directory that give some quick information on using CLM.
+
+`CLM web page <http://www.cgd.ucar.edu/tss/clm/>`_
+`CLM Documentation Text Files <CLM-URL>`_
+
+Also note that several of the XML database files can be viewed in a web browser to get a nice table of namelist options, namelist defaults, or compsets. Simply view them as a local file and bring up one of the following files:
+
+`models/lnd/clm/bld/namelist_files/namelist_definition_clm4_0.xml <CLM-URL>`_ -- definition of CLM4.0 namelist items.
+`models/lnd/clm/bld/namelist_files/namelist_definition_clm4_5.xml <CLM-URL>`_ -- definition of CLM4.0 namelist items.
+`models/lnd/clm/bld/namelist_files/namelist_defaults_clm4_0.xml <CLM-URL>`_ -- default values for CLM4.0 namelist items.
+`models/lnd/clm/bld/namelist_files/namelist_defaults_clm4_5.xml <CLM-URL>`_ -- default values for CLM4.5 namelist items.
+`scripts/ccsm_utils/Case.template/config_definition.xml <CLM-URL>`_ -- definition of all env_*.xml items.
+`scripts/ccsm_utils/Case.template/config_compsets.xml <CLM-URL>`_ -- definition of all the compsets.
+`models/lnd/clm/bld/namelist_files/history_fields_clm4_0.xml <CLM-URL>`_ -- definition of CLM4.0 history fields.
+`models/lnd/clm/bld/namelist_files/history_fields_clm4_5.xml <CLM-URL>`_ -- definition of CLM4.5 history fields.
+
+========================
+Reporting bugs in CLM4.5
+========================
+
+If you have any problems, additional questions, bug reports, or any other feedback, please send an email to <`cesmhelp@cgd.ucar.edu <cesmhelp@cgd.ucar.edu>`_>. If you find bad, wrong, or misleading information in this users guide send an email to <`erik@ucar.edu <mailto:erik@ucar.edu>`_>. The current list of known issues for CLM4.5 in CESM1.2.0 is in the models/lnd/clm/doc/KnownBugs file, and the list of issues for CESM1.2.0 is at... 
+`http://www.cesm.ucar.edu/models/cesm1.2//tags/cesm1_2_0/#PROBLEMS <http://www.cesm.ucar.edu/models/cesm1.2//tags/cesm1_2_0/#PROBLEMS>`_.
