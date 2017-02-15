@@ -27,14 +27,14 @@ The main CLM web page contains information on the CLM, it's history, developers,
 
 Also note that several of the XML database files can be viewed in a web browser to get a nice table of namelist options, namelist defaults, or compsets. Simply view them as a local file and bring up one of the following files:
 
-`models/lnd/clm/bld/namelist_files/namelist_definition_clm4_0.xml <CLM-URL>`_ -- definition of CLM4.0 namelist items.
-`models/lnd/clm/bld/namelist_files/namelist_definition_clm4_5.xml <CLM-URL>`_ -- definition of CLM4.0 namelist items.
-`models/lnd/clm/bld/namelist_files/namelist_defaults_clm4_0.xml <CLM-URL>`_ -- default values for CLM4.0 namelist items.
-`models/lnd/clm/bld/namelist_files/namelist_defaults_clm4_5.xml <CLM-URL>`_ -- default values for CLM4.5 namelist items.
-`scripts/ccsm_utils/Case.template/config_definition.xml <CLM-URL>`_ -- definition of all env_*.xml items.
-`scripts/ccsm_utils/Case.template/config_compsets.xml <CLM-URL>`_ -- definition of all the compsets.
-`models/lnd/clm/bld/namelist_files/history_fields_clm4_0.xml <CLM-URL>`_ -- definition of CLM4.0 history fields.
-`models/lnd/clm/bld/namelist_files/history_fields_clm4_5.xml <CLM-URL>`_ -- definition of CLM4.5 history fields.
+- `models/lnd/clm/bld/namelist_files/namelist_definition_clm4_0.xml <CLM-URL>`_ -- definition of CLM4.0 namelist items.
+- `models/lnd/clm/bld/namelist_files/namelist_definition_clm4_5.xml <CLM-URL>`_ -- definition of CLM4.0 namelist items.
+- `models/lnd/clm/bld/namelist_files/namelist_defaults_clm4_0.xml <CLM-URL>`_ -- default values for CLM4.0 namelist items.
+- `models/lnd/clm/bld/namelist_files/namelist_defaults_clm4_5.xml <CLM-URL>`_ -- default values for CLM4.5 namelist items.
+- `scripts/ccsm_utils/Case.template/config_definition.xml <CLM-URL>`_ -- definition of all env_*.xml items.
+- `scripts/ccsm_utils/Case.template/config_compsets.xml <CLM-URL>`_ -- definition of all the compsets.
+- `models/lnd/clm/bld/namelist_files/history_fields_clm4_0.xml <CLM-URL>`_ -- definition of CLM4.0 history fields.
+- `models/lnd/clm/bld/namelist_files/history_fields_clm4_5.xml <CLM-URL>`_ -- definition of CLM4.5 history fields.
 
 ========================
 Reporting bugs in CLM4.5
