@@ -47,7 +47,7 @@ CLM_NML_USE_CASE
 
 The output of the above command is:
 
-
+```
 CLM build-namelist - use cases: 1850-2100_rcp2.6_glacierMEC_transient 1850-2100_rcp2.6_transient  \ 
    1850-2100_rcp4.5_glacierMEC_transient 1850-2100_rcp4.5_transient  \ 
    1850-2100_rcp6_glacierMEC_transient 1850-2100_rcp6_transient  \ 
@@ -92,8 +92,9 @@ Use cases are:...
 20thC_transient = Simulate transient land-use, and aerosol deposition changes from 1850 to 2005
   glacierMEC_pd = Running an IG case with the ice sheet model glimmer
     stdurbpt_pd = Standard Urban Point Namelist Settings
+```
 
-Note: See the the Section called Precedence of Options section for the precedence of this option relative to the others.
+**Note:** See the `the Section called Precedence of Options <CLM-URL>`_ section for the precedence of this option relative to the others.
 
 CLM_BLDNML_OPTS
 The option CLM_BLDNML_OPTS is for passing options to the CLM "build-namelist" script. As with the CLM "configure" script the CLM clm.buildnml.csh may already invoke certain options and as such those options will NOT be available to be set here. The best way to see what options can be sent to the "build-namelist" script is to do
