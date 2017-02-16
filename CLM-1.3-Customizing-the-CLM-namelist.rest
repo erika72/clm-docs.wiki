@@ -680,8 +680,7 @@ Table 1-3. CLM History Fields
    "CWDN_vr", "CWD N (vertically resolved)", "gN/m^3"
    "C_ALLOMETRY", "C allocation index", "none""
    "DAYL", "daylength", "s"
-   "DAYS_ACTIVE", "number of days since last dormancy", "days"
-   "DEADCROOTC", "dead coarse root C", "gC/m^2"
+
 
 
 
