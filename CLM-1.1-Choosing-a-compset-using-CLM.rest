@@ -12,8 +12,8 @@ Table 1-1. Scientifically Supported I Compsets
 ----------------------------------------------
 
 +------------+--------------+-----------+-----------------+-------------+
-| Short Name | Description  | Atm.      | Compset         | Period      |
-|            |              | Forcing   | Alias Name      |             |
+| Short Name | Description  | Atm.      | Compset Alias   | Period      |
+|            |              | Forcing   | Name            |             |
 +============+==============+===========+=================+=============+
 | CLM4.5SP   | Satellite    | CRUNCEP   | 1850CRUCLM45    | 1850        |
 |            | phenology    |           |                 |             |
