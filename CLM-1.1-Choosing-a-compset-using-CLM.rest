@@ -15,11 +15,11 @@ Table 1-1. Scientifically Supported I Compsets
 +=============+=======================================================+================+===================+===============+
 |CLM4.5SP     |Satellite phenology with new biogeophys                |CRUNCEP	       |1850CRUCLM45	   |1850           |
 +-------------+-------------------------------------------------------+----------------+-------------------+---------------+
-|CLM4.5BGC    |New biogeophys + CENTURY-like vertically resolved soil |CRUNCEP	       |I1850CRUCLM45BGC   |1850           |
-|             |BGC + CH4 emissions, nitrogen updates	              |                +-------------------+---------------+
+|CLM4.5BGC    |New biogeophys  CENTURY-like vertically resolved soil  |CRUNCEP	       |I1850CRUCLM45BGC   |1850           |
+|             |BGC  CH4 emissions, nitrogen updates	              |                +-------------------+---------------+
 |             |                 	                              |                |I20TRCRUCLM45BGC   |20th Century   | 
 +-------------+-------------------------------------------------------+----------------+-------------------+---------------+
-|CLM4.5CN     |New biogeophys + CN soil BGC, nitrogen                 |CRUNCEP         |I1850CRUCLM45CN    |1850           |
+|CLM4.5CN     |New biogeophys   CN soil BGC, nitrogen                 |CRUNCEP         |I1850CRUCLM45CN    |1850           |
 +-------------+-------------------------------------------------------+----------------+-------------------+---------------+
 |CLM4SP	      |As in CCSM4/CESM1 release	                      |Qian    	       |I1850	           |1850           |
 |             |                                                       |                +-------------------+---------------+
