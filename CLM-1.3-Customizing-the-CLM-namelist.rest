@@ -2006,6 +2006,7 @@ Example 1-7. Example user_nl_clm namelist outputting some files in 1D Vector for
 
 ```
 
+.. warning:: LAND and COLS are also options to the pertape averaging, but currently there is a bug with them and they fail to work.
 Warning
 
 LAND and COLS are also options to the pertape averaging, but currently there is a bug with them and they fail to work.
