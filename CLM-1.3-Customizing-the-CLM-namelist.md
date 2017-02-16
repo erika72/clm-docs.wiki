@@ -2007,13 +2007,10 @@ Example 1-7. Example user_nl_clm namelist outputting some files in 1D Vector for
 ```
 
 .. warning:: LAND and COLS are also options to the pertape averaging, but currently there is a bug with them and they fail to work.
-Warning
-
-LAND and COLS are also options to the pertape averaging, but currently there is a bug with them and they fail to work.
 
 **Note:** Technically the default for hist_nhtfrq is for primary files output monthly and the other auxiliary tapes for daily, so we don't actually have to include hist_nhtfrq, we could use the default for it. Here we specify it for clarity.
 
-Caution
+.. caution:: LAND and COLS are also options to the pertape averaging, but currently there is a bug with them and they fail to work. 
 
 Visualizing global 1D vector files will take effort. You'll probably want to do some post-processing and possibly just extract out single points of interest to see what is going on. Since, the output is a 1D vector, of only land-points traditional plots won't be helpful. The number of points per grid-cell will also vary for anything, but grid-cell averaging. You'll need to use the output fields pfts1d_ixy, and pfts1d_jxy, to get the mapping of the fields to the global 2D array. pfts1d_itype_veg gives you the PFT number for each PFT. Most likely you'll want to do this analysis in a data processing tool (such as NCL, Matlab, Mathmatica, IDL, etcetera that is able to read and process NetCDF data files).
 
