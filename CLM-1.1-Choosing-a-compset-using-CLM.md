@@ -2,13 +2,13 @@ When setting up a new case one of the first choices to make is which "component 
 
 When working with CLM you usually want to start with a relevant "I" compset before moving to the more complex cases that involve other active model components. The "I" compsets can exercise CLM in a way that is similar to the coupled modes, but with much lower computational cost and faster turnaround times.
 
--------------------------------------------------------------------------
 Compsets coupled to data atmosphere and stub ocean/sea-ice ("I" compsets)
 -------------------------------------------------------------------------
+
 `Supported CLM Configurations <CLM-URL>`_ are listed in `Table 1-1 <CLM-URL>`_ for the Scientifically Supported compsets (have been scientifically validated with long simulations) and in `Table 1-2 <CLM-URL>`_ for the Functionally Supported compsets (we've only checked that they function).
 
 Table 1-1. Scientifically Supported I Compsets
-----------------------------------------------
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Short Name	Description	Atm. Forcing	Compset Alias Name	Period
 CLM4.5SP	
 Satellite phenology with new biogeophys	CRUNCEP	1850CRUCLM45	1850
@@ -31,7 +31,7 @@ IRCP60CN	RCP 6.0 to 2100
 IRCP85CN	RCP 8.5 to 2100
 
 Table 1-2. Functionally Supported I Compsets
---------------------------------------------
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Short Name	Description	Atm. Forcing	Compset Alias Name	Period
 CLM4.5BGC-CROP	ICRUCLM45BGCCROP	
 New biogeophys + CENTURY-like vertically resolved soil BGC + CH4 emissions, nitrogen updates with prognostic CROP	CRUNCEP	2000
@@ -238,18 +238,17 @@ Here is the entire list of compsets available. Note that using the "-user_compse
 
 ``IalaskaCN`` (2000_DATM%QIA_CLM40%CN_SICE_SOCN_RTM_SGLC_SWAV_CLMUSRDAT%13x12pt_f19_alaskaUSA)
 
-=====================================================
+-----------------------------------------------------
 Compsets coupled to active atmosphere with data ocean
-=====================================================
+-----------------------------------------------------
 CAM compsets are compsets that start with "E" or "F" in the name. They are described more fully in the scripts documentation or the CAM documentation. "E" compsets have a slab ocean model while "F" compsets have a data ocean model.
 
-=======================================================================
+-----------------------------------------------------------------------
 Fully coupled compsets with fully active ocean, sea-ice, and atmosphere
-=======================================================================
+-----------------------------------------------------------------------
 Fully coupled compsets are compsets that start with "B" in the name. They are described more fully in the scripts documentation.
 
-================================
+--------------------------------
 Conclusion to choosing a compset
-================================
-We've introduced the basic type of compsets that use CLM and given some further details for the "standalone CLM" (or "I" compsets). The 
-config_compsets.xml lists all of the compsets and gives a full description of each of them. In the next section we look into customizing the setup time options for compsets using CLM.
+--------------------------------
+We've introduced the basic type of compsets that use CLM and given some further details for the "standalone CLM" (or "I" compsets). The `config_compsets.xml <CLM-URL>`_ lists all of the compsets and gives a full description of each of them. In the next section we look into customizing the setup time options for compsets using CLM.
