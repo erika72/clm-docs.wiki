@@ -531,7 +531,6 @@ Table 1-3. CLM History Fields
    "C14_M_LIVESTEMC_TO_LITTER", "C14 live stem C mortality", "gC14/m^2/s"
    "C14_M_LIVESTEMC_XFER_TO_FIRE", "C14 live stem C transfer fire loss", "gC14/m^2/s"
    "C14_M_LIVESTEMC_XFER_TO_LITTER", "C14 live stem C transfer mortality", "gC14/m^2/s"
-
    "C14_NEE", "C14 net ecosystem exchange of carbon, includes fire flux, positive for source", "gC14/m^2/s"
    "C14_NEP", "C14 net ecosystem production, excludes fire flux, positive for sink", "gC14/m^2/s"
    "C14_NPP", "C14 net primary production", "gC14/m^2/s"
@@ -547,6 +546,29 @@ Table 1-3. CLM History Fields
    "C14_PSNSUN", "C14 sunlit leaf photosynthesis", "umolCO2/m^2/s"
    "C14_PSNSUN_TO_CPOOL", "C14 C fixation from sunlit canopy", "gC14/m^2/s"
    "C14_RR", "C14 root respiration (fine root MR + total root GR)", "gC14/m^2/s"
+
+   "C14_SEEDC", "C14 pool for seeding new PFTs", "gC14/m^2"
+   "C14_SOIL1C", "C14 soil 1 C", "gC14/m^2"
+   "C14_SOIL1C_1m", "C14 soil 1 C to 1 meter", "gC14/m^2"
+   "C14_SOIL1C_activelayer", "C14 soil 1 C in active layer", "gC14/m^2"
+   "C14_SOIL1C_vr", "C14 soil 1 C (vertically resolved)", "gC14m^3"
+   "C14_SOIL2C", "C14 soil 2 C", "gC14/m^2"
+   "C14_SOIL2C_1m", "C14 soil 2 C to 1 meter", "gC14/m^2"
+   "C14_SOIL2C_activelayer", "C14 soil 2 C in active layer", "gC14/m^2"
+   "C14_SOIL2C_vr", "C14 soil 2 C (vertically resolved)", "gC14m^3"
+   "C14_SOIL3C", "C14 soil 3 C", "gC14/m^2"
+   "C14_SOIL3C_1m", "C14 soil 3 C to 1 meter", "gC14/m^2"
+   "C14_SOIL3C_activelayer", "C14 soil 3 C in active layer", "gC14/m^2"
+   "C14_SOIL3C_vr", "C14 soil 3 C (vertically resolved)", "gC14m^3"
+   "C14_SOIL4C", "C14 soil 4 C", "gC14/m^2"
+   "C14_SOIL4C_1m", "C14 soil 4 C to 1 meter", "gC14/m^2"
+   "C14_SOIL4C_activelayer", "C14 soil 4 C in active layer", "gC14/m^2"
+   "C14_SOIL4C_vr", "C14 soil 4 C (vertically resolved)", "gC14m^3"
+   "C14_SOMFIRE", "C14 soil organic matter fire losses", "gC14/m^2/s"
+   "C14_SOMHR", "C14 soil organic matter heterotrophic respiration", "gC14/m^2/s"
+   "C14_SR", "C14 total soil respiration (HR + root resp)", "gC14/m^2/s"
+   "C14_STORAGE_GR", "C14 growth resp for growth sent to storage for later display", "gC14/m^2/s"
+   "C14_STORVEGC", "C14 stored vegetation carbon, excluding cpool", "gC14/m^2"
 
 
 
