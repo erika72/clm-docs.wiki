@@ -14,7 +14,7 @@ Table 1-1. Scientifically Supported I Compsets
 +------------+------------+-----------+--------------+------------+
 | Short Name | Description| Atm. Forci| Compset      | Period     |
 +============+============+===========+==============+============+
-| CLM4.5SP   | column 2   | CRUNCEP   | 1850CRUCLM45 | 1850     |
+| CLM4.5SP   | column 2   | CRUNCEP   | 1850CRUCLM45 | 1850       |
 |            | column 2   |           |              |            |
 +------------+------------+-----------+--------------+------------+
 | body row 2 | Cells may span columns.| body row 2   | body row 2 |
