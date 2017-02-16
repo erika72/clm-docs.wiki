@@ -135,8 +135,8 @@ Table 1-3. CLM History Fields
 |                                    |                             |            |
 +------------------------------------+-----------------------------+------------+
 
-.. csv-table:: Frozen Delights!
-   :header: "Treat", "Quantity", "Description"
+.. csv-table:: Table 1-3. CLM History Fields
+   :header: "Name", "Long-name", "Units"
    :widths: 41, 34, 10
 
    "C13_DEADCROOTC_XFER_TO_DEADCROOTC", "C13 dead coarse root C growth from storage", "gC13/m^2/s"
