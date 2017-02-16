@@ -76,14 +76,14 @@ Table 1-2. Functionally Supported I Compsets
 |            |                   | CROP              |                 |        |
 |            |                   |                   |                 |        |
 +------------+-------------------+-------------------+-----------------+--------+
-| CLM4.5BGC- | I1850CRUCLM45BGCDV| CRUNCEP           | CRUNCEP         | 1850   |
-| DV         |                   |                   |                 |        |
-|            |                   |                   |                 |        |
-|            |                   |                   |                 |        |
-|            |                   |                   |                 |        |
-|            |                   |                   |                 |        |
-|            |                   |                   |                 |        |
-|            |                   |                   |                 |        |
+| CLM4.5BGC- | I1850CRUCLM45BGCDV| New biogeophys    | CRUNCEP         | 1850   |
+| DV         |                   | + CENTURY-like    |                 |        |
+|            |                   | vertically        |                 |        |
+|            |                   | resolved soil     |                 |        |
+|            |                   | BGC + CH4         |                 |        |
+|            |                   | emissions,        |                 |        |
+|            |                   | nitrogen updates  |                 |        |
+|            |                   | with DV           |                 |        |
 |            |                   |                   |                 |        |
 |            |                   |                   |                 |        |
 |            |                   |                   |                 |        |
