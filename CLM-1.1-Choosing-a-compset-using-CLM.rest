@@ -20,11 +20,17 @@ Table 1-1. Scientifically Supported I Compsets
 |            | with new   |           |                 |           |
 |            | biogeophys |           |                 |           |
 +------------+------------+-----------+-----------------+-----------+
-| CLM4.5SP   | Satellite  | CRUNCEP   | I1850CRUCLM45BGC| 1850      |
-+------------+------------+-----------+-----------------+-----------+
-| body row 3 | Cells may  | - Cells   | Cells may       | - Cells   |
-+------------+ span rows. | - contain | span rows.      | - contain |
-| body row 4 |            | - blocks. |                 | - blocks. |
+| CLM4.5SP   | New        | CRUNCEP   | I1850CRUCLM45BGC| 1850      |
+|            | biogeophys |           +-----------------+-----------+
+|            | + CENTURY- |           | I20TRCRUCLM45BGC| 20th Centu|
+|            | like       |           |                 |           |
+|            | vertically |           |                 |           |
+|            | resolved   |           |                 |           |
+|            | soil       |           |                 |           |
+|            | BGC + CH4  |           |                 |           |
+|            | emissions, |           |                 |           |
+|            | nitrogen   |           |                 |           |
+|            | updates    |           |                 |           |
 +------------+------------+-----------+-----------------+-----------+
 
 
