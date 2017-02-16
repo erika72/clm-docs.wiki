@@ -1,26 +1,24 @@
-The "Creating a Case" section of the CESM1.2.0 Scripts User's-Guide gives instructions on creating a case. What is of interest here is how to customize your use of CLM for the case that you created.
+The "Creating a Case" section of the `CESM1.2.0 Scripts User's-Guide <link-CESM-UG>`_ gives instructions on creating a case. What is of interest here is how to customize your use of CLM for the case that you created.
 
+For CLM when **preview_namelist**, **$CASE.build**, or **$CASE.run** are called there are two steps that take place:
 
-For CLM when preview_namelist, $CASE.build, or $CASE.run are called there are two steps that take place:
+1. The CLM "**configure**" script is called to setup the build-time configuration for CLM (more information on **configure** is given in `the Section called More information on the CLM configure script <CLM-URL>`_). The env variables for **configure** are locked after the **$CASE.build** step. So the results of the CLM **configure** are locked after the build has taken place.
 
-The CLM "configure" script is called to setup the build-time configuration for CLM (more information on configure is given in the Section called More information on the CLM configure script). The env variables for configure are locked after the $CASE.build step. So the results of the CLM configure are locked after the build has taken place.
+2. The CLM "**build-namelist**" script is called to generate the run-time namelist for CLM (more information on **build-namelist** is given below in `the Section called Definition of Namelist items and their default values <CLM-URL>`_.
 
-The CLM "build-namelist" script is called to generate the run-time namelist for CLM (more information on build-namelist is given below in the Section called Definition of Namelist items and their default values.
+When customizing your case at the *8cesm_setup** step you are able to modify the process by effecting either one or both of these steps. The CLM "**configure**" and "**build-namelist**" scripts are both available in the "models/lnd/clm/bld" directory in the distribution. Both of these scripts have a "-help" option that is useful to examine to see what types of options you can give either of them.
 
+There are five different types of customization for the configuration that we will discuss: CLM4.5 in CESM1.2.0 build-time options, CLM4.5 in CESM1.2.0 run-time options, User Namelist, other noteworthy CESM1.2.0 configuration items, the CLM **configure** script options, and the CLM **build-namelist** script options.
 
-When customizing your case at the cesm_setup step you are able to modify the process by effecting either one or both of these steps. The CLM "configure" and "build-namelist" scripts are both available in the "models/lnd/clm/bld" directory in the distribution. Both of these scripts have a "-help" option that is useful to examine to see what types of options you can give either of them.
+Information on all of the script, configuration, build and run items is found under ``scripts/ccsm_utils/Case.template`` in the `config_definition.xml <CLM-URL>`_ file.
 
-
-There are five different types of customization for the configuration that we will discuss: CLM4.5 in CESM1.2.0 build-time options, CLM4.5 in CESM1.2.0 run-time options, User Namelist, other noteworthy CESM1.2.0 configuration items, the CLM configure script options, and the CLM build-namelist script options.
-
-
-Information on all of the script, configuration, build and run items is found under scripts/ccsm_utils/Case.template in the config_definition.xml file.
-
+------------------------------
 CLM Script configuration items
+------------------------------
 
+Below we list each of the CESM configuration items that are specific to CLM. All of these are available in your: ``env_build.xml`` and ``env_run.xml`` files.
 
-Below we list each of the CESM configuration items that are specific to CLM. All of these are available in your: env_build.xml and env_run.xml files.
-
+```
 CLM_CONFIG_OPTS
 CLM_BLDNML_OPTS
 CLM_NAMELIST_OPTS
@@ -28,21 +26,24 @@ CLM_FORCE_COLDSTART
 CLM_NML_USE_CASE
 CLM_USRDAT_NAME
 CLM_CO2_TYPE
-For the precedence of the different options to build-namelist see the section on precedence below.
+```
 
-The first item CLM_CONFIG_OPTS has to do with customizing the CLM build-time options for your case, the rest all have to do with generating the namelist.
+For the precedence of the different options to **build-namelist** see the section on precedence below.
+
+The first item ``CLM_CONFIG_OPTS`` has to do with customizing the CLM build-time options for your case, the rest all have to do with generating the namelist.
 
 CLM_CONFIG_OPTS
-The option CLM_CONFIG_OPTS is all about passing command line arguments to the CLM configure script. It is important to note that some compsets, may already put a value into the CLM_CONFIG_OPTS variable. You can still add more options to your CLM_CONFIG_OPTS but make sure you add to what is already there rather than replacing it. Hence, we recommend using the "-append" option to the xmlchange script. In the Section called More information on the CLM configure script below we will go into more details on options that can be customized in the CLM "configure" script. It's also important to note that the clm.buildnml.csh script may already invoke certain CLM configure options and as such those command line options are NOT going to be available to change at this step (nor would you want to change them). The options to CLM configure are given with the "-help" option which is given in the Section called More information on the CLM configure script.
+  The option ``CLM_CONFIG_OPTS`` is all about passing command line arguments to the CLM **configure** script. It is important to note that some compsets, may already put a value into the ``CLM_CONFIG_OPTS`` variable. You can still add more options to your ``CLM_CONFIG_OPTS`` but make sure you add to what is already there rather than replacing it. Hence, we recommend using the "-append" option to the xmlchange script. In `the Section called More information on the CLM configure script <CLM-URL>`_ below we will go into more details on options that can be customized in the CLM "**configure**" script. It's also important to note that the **clm.buildnml.csh** script may already invoke certain CLM **configure** options and as such those command line options are NOT going to be available to change at this step (nor would you want to change them). The options to CLM **configure** are given with the "-help" option which is given in `the Section called More information on the CLM configure script <CLM-URL>`_.
 
-Note: CLM_CONFIG_OPTS is locked after the $CASE.build script is run. If you want to change something in CLM_CONFIG_OPTS you'll need to clean the build and rerun $CASE.build. The other env variables can be changed at run-time so are never locked.
+    **Note:** ``CLM_CONFIG_OPTS`` is locked after the **$CASE.build** script is run. If you want to change something in ``CLM_CONFIG_OPTS`` you'll need to clean the build and rerun **$CASE.build**. The other env variables can be changed at run-time so are never locked.
 
 CLM_NML_USE_CASE
-CLM_NML_USE_CASE is used to set a particular set of conditions that set multiple namelist items, all centering around a particular usage of the model. To list the valid options do the following:
+  ``CLM_NML_USE_CASE`` is used to set a particular set of conditions that set multiple namelist items, all centering around a particular usage of the model. To list the valid options do the following:
 
-
+```
 > cd models/lnd/clm/doc
 > ../bld/build-namelist -use_case list
+```
 
 The output of the above command is:
 
