@@ -16,6 +16,9 @@ Table 1-1. Scientifically Supported I Compsets
 |            |            | Forcing   | Alias Name  |           |
 +============+============+===========+=============+===========+
 | CLM4.5SP   | Satellite  | CRUNCEP   | 1850CRUCLM45| 1850      |
+|            | phenology  |           |             |           |
+|            | with new   |           |             |           |
+|            | biogeophys |           |             |           |
 +------------+------------+-----------+-------------+-----------+
 | body row 2 | Cells may span columns.| column 2    | column 3  |
 +------------+------------+-----------+-------------+-----------+
