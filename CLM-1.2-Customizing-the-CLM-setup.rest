@@ -360,7 +360,7 @@ CLM_NAMELIST_OPTS as described above allows you to set any extra namelist items 
 
 Example 1-1. Example user_nl_clm namelist file
 
-
+```
 !----------------------------------------------------------------------------------
 ! Users should add all user specific namelist changes below in the form of
 ! namelist_var = new_namelist_value
@@ -398,65 +398,76 @@ Example 1-1. Example user_nl_clm namelist file
   hist_fincl4 = 'TG', 'FSA', 'SWup', 'URBAN_AC', 'URBAN_HEAT'
   hist_mfilt  = 1, 30,  28, 24
   hist_nhtfrq = 0, -24, -6, -1
-Note: The comments at the top are some guidance given in the default user_nl_clm and just give some guidance on how to set variables and use the file.
+```
 
-Note: See the the Section called Precedence of Options section for the precedence of this option relative to the others.
+**Note:** The comments at the top are some guidance given in the default user_nl_clm and just give some guidance on how to set variables and use the file.
 
-Note: You do NOT need to specify the namelist group that the variables are in because the CLM build-namelist knows the namelist that specific variable names belong to, and it puts them there.
+**Note:** See the `the Section called Precedence of Options <CLM-link>`_ section for the precedence of this option relative to the others.
+
+**Note:** You do NOT need to specify the namelist group that the variables are in because the CLM **build-namelist** knows the namelist that specific variable names belong to, and it puts them there.
 
 Obviously, all of this would be difficult to put in the CLM_NAMELIST_OPTS variable, especially having to put &apos; around all the character strings. For more information on the namelist variables being set here and what they mean, see the section on CLM namelists below, as well as the namelist definition that gives details on each variable.
-Precedence of Options
 
+---------------------
+Precedence of Options
+---------------------
 
 Note: The precedence for setting the values of namelist variables with the different env_build.xml, env_run.xml options is (highest to lowest):
 
-Namelist values set by specific command-line options, like, -d, -sim_year (i.e. CLM_BLDNML_OPTS env_build.xml variable)
+1. Namelist values set by specific command-line options, like, -d, -sim_year (i.e. CLM_BLDNML_OPTS env_build.xml variable)
 
-Values set on the command-line using the -namelist option, (i.e. CLM_NAMELIST_OPTS env_run.xml variable)
+#. Values set on the command-line using the -namelist option, (i.e. CLM_NAMELIST_OPTS env_run.xml variable)
 
-Values read from the file specified by -infile, (i.e. user_nl_clm file)
+#. Values read from the file specified by -infile, (i.e. user_nl_clm file)
 
-Datasets from the -clm_usr_name option, (i.e. CLM_USRDAT_NAME env_run.xml variable)
+#. Datasets from the -clm_usr_name option, (i.e. CLM_USRDAT_NAME env_run.xml variable)
 
-Values set from a use-case scenario, e.g., -use_case (i.e. CLM_NML_USE_CASE env_run.xml variable)
+#. Values set from a use-case scenario, e.g., -use_case (i.e. CLM_NML_USE_CASE env_run.xml variable)
 
-Values from the namelist defaults file.
+#. Values from the namelist defaults file.
 
-Thus a setting in CLM_BLDNML_OPTS will override a setting for the same thing given in a use case with CLM_NML_USE_CASE. Likewise, a setting in CLM_NAMELIST_OPTS will override a setting in user_nl_clm.
+Thus a setting in ``CLM_BLDNML_OPTS`` will override a setting for the same thing given in a use case with ``CLM_NML_USE_CASE``. Likewise, a setting in ``CLM_NAMELIST_OPTS`` will override a setting in ``user_nl_clm``.
+
+------------------------------------
 Setting Your Initial Conditions File
-
+------------------------------------
 
 Especially with CLMBGC and CLMCN starting from initial conditions is very important. Even with CLMSP it takes many simulation years to get the model fully spunup. There are a couple different ways to provide an initial condition file.
 
-the Section called Doing a hybrid simulation to provide initial conditions
-the Section called Doing a branch simulation to provide initial conditions
-the Section called Providing a finidat file in your user_nl_clm file
-the Section called Adding a finidat file to the XML database
-Note: Your initial condition file MUST agree with the surface dataset you are using to run the simulation. If the two files do NOT agree you will get a run-time about a mis-match in PFT weights, or in the number of PFT's or columns. To get around this you'll need to use the Section called Using interpinic to interpolate initial conditions to different resolutions in Chapter 2 to interpolate your initial condition dataset.
+- `the Section called Doing a hybrid simulation to provide initial conditions <CLM-URL>`_
+- `the Section called Doing a branch simulation to provide initial conditions <CLM-URL>`_
+- `the Section called Providing a finidat file in your user_nl_clm file <CLM-URL>`_
+- `the Section called Adding a finidat file to the XML database <CLM-URL>`_
+
+  **Note:** Your initial condition file MUST agree with the surface dataset you are using to run the simulation. If the two files do NOT agree you will get a run-time about a mis-match in PFT weights, or in the number of PFT's or columns. To get around this you'll need to use the `Section called Using interpinic to interpolate initial conditions to different resolutions in Chapter 2 <CLM-URL>`_ to interpolate your initial condition dataset.
 
 Doing a hybrid simulation to provide initial conditions
+-------------------------------------------------------
 
+The first option is to setup a hybrid simulation and give a ``RUN_REFCASE`` and ``RUN_REFDATE`` to specify the reference case simulation name to use. When you setup most cases, at the standard resolutions of "f09" or "f19" it will already do this for you. For example, if you run an "I2000CN" compset at "f09_g16" resolution the following settings will already be done for you.
 
-The first option is to setup a hybrid simulation and give a RUN_REFCASE and RUN_REFDATE to specify the reference case simulation name to use. When you setup most cases, at the standard resolutions of "f09" or "f19" it will already do this for you. For example, if you run an "I2000CN" compset at "f09_g16" resolution the following settings will already be done for you.
+``./xmlchange RUN_TYPE=hybrid,RUN_REFCASE=I2000CN_f09_g16_c100503,RUN_REFDATE=0001-01-01,GET_REFCASE=TRUE``
 
+Setting the ``GET_REFCASE`` option to ``TRUE means`` it will copy the files from the: ``$DIN_LOC_ROOT/ccsm4_init/I2000CN_f09_g16_c100503/0001-01-01`` directory. Note, that the ``RUN_REFCASE`` and ``RUN_REFDATE`` variables are expanded to get the directory name above. If you do NOT set ``GET_REFCASE`` to ``TRUE`` then you will need to have placed the file in your run directory yourself. In either case, the file is expected to be named: ``$RUN_REFCASE.clm2.r.$RUN_REFDATE-00000.nc`` with the variables expanded of course.
 
-./xmlchange RUN_TYPE=hybrid,RUN_REFCASE=I2000CN_f09_g16_c100503,RUN_REFDATE=0001-01-01,GET_REFCASE=TRUE
-Setting the GET_REFCASE option to TRUE means it will copy the files from the: $DIN_LOC_ROOT/ccsm4_init/I2000CN_f09_g16_c100503/0001-01-01 directory. Note, that the RUN_REFCASE and RUN_REFDATE variables are expanded to get the directory name above. If you do NOT set GET_REFCASE to TRUE then you will need to have placed the file in your run directory yourself. In either case, the file is expected to be named: $RUN_REFCASE.clm2.r.$RUN_REFDATE-00000.nc with the variables expanded of course.
 Doing a branch simulation to provide initial conditions
+-------------------------------------------------------
 
-
-The setup for running a branch simulation is essentially the same as for a hybrid. With the exception of setting RUN_TYPE to branch rather than hybrid. A branch simulation runs the case essentially as restarting from it's place before to exactly reproduce it (but possibly output more or different fields on the history files). While a hybrid simulation allows you to change the configuration or run-time options, as well as use a different code base than the original case that may have fewer fields on it than a full restart file. The GET_REFCASE option works similarly for a branch case as for a hybrid.
+The setup for running a branch simulation is essentially the same as for a hybrid. With the exception of setting ``RUN_TYPE`` to branch rather than hybrid. A branch simulation runs the case essentially as restarting from it's place before to exactly reproduce it (but possibly output more or different fields on the history files). While a hybrid simulation allows you to change the configuration or run-time options, as well as use a different code base than the original case that may have fewer fields on it than a full restart file. The ``GET_REFCASE`` option works similarly for a branch case as for a hybrid.
 
 Providing a finidat file in your user_nl_clm file
+-------------------------------------------------
 
+Setting up a branch or hybrid simulation requires the initial condition file to follow a standard naming convention, and a standard input directory if you use the ``GET_REFCASE`` option. If you want to name your file willy nilly and place it anywhere, you can set it in your ``user_nl_clm`` file as in this example.
 
-Setting up a branch or hybrid simulation requires the initial condition file to follow a standard naming convention, and a standard input directory if you use the GET_REFCASE option. If you want to name your file willy nilly and place it anywhere, you can set it in your user_nl_clm file as in this example.
-
-
+```
  finidat    = '/glade/home/$USER/myinitdata/clmi_I1850CN_f09_g16_0182-01-01.c120329.nc'
-Note, if you provide an initial condition file -- you can NOT set CLM_FORCE_COLDSTART to TRUE.
-Adding a finidat file to the XML database
+```
 
+Note, if you provide an initial condition file -- you can NOT set ``CLM_FORCE_COLDSTART`` to ``TRUE``.
+
+Adding a finidat file to the XML database
+-----------------------------------------
 
 Like other datasets, if you want to use a given initial condition file to be used for all (or most of) your cases you'll want to put it in the XML database so it will be used by default. The initial condition files, are resolution dependent, and dependent on the number of PFT's and other variables such as GLC_NEC or if irrigation is on or off. See Chapter 3 for more information on this.
 
@@ -490,10 +501,12 @@ CCSM_VOC
 DATM_MODE
   ``DATM_MODE`` sets the mode that the DATM model should run in this determines how data is handled as well as what the source of the data will be. Many of the modes are setup specifically to be used for ocean and/or sea-ice modeling. The modes that are designed for use by CLM are:
 
-  ``CLMCRUNCEP``
-  ``CLM_QIAN``
-  ``CLM1PT>``
-  ``CPLHIST3HrWx``
+```
+  CLMCRUNCEP
+  CLM_QIAN
+  CLM1PT>
+  CPLHIST3HrWx
+```
 
   ``CLMCRUNCEP`` is the standard mode for CLM4.5 of using global atmospheric data that was developed by CRU using NCEP data from 1901 to 2010. See `the Section called CLMCRUNCEP mode and it's DATM settings <CLM-URL>`_ for more information on the DATM settings for ``CLMCRUNCEP`` mode. ``CLM_QIAN`` is for the standard mode for CLM4.0 of using global atmospheric data that was developed by Qian et. al. for CLM using NCEP data from 1948 to 2004. See the `Section called CLM_QIAN mode and it's DATM settings <CLM-URL>`_ for more information on the DATM settings for ``CLM_QIAN`` mode. ``CLM1PT`` is for the special cases where we have single-point tower data for particular sites. Right now we only have data for three urban locations: MexicoCity Mexico, Vancouver Canada, and the urban-c alpha site. And we have data for the US-UMB AmeriFlux tower site for University of Michigan Biological Station. See `the Section called CLM1PT mode and it's DATM settings <CLM-URL>`_ for more information on the DATM settings for ``CLM1PT`` mode. ``CPLHIST3HrWx`` is for running with atmospheric forcing from a previous CESM simulation. See `the Section called CPLHIST3HrWx mode and it's DATM settings <CLM-URL>`_ for more information on the DATM settings for ``CPLHIST3HrWx`` mode.
 
