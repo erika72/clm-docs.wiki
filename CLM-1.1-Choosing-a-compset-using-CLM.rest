@@ -88,8 +88,17 @@ Table 1-2. Functionally Supported I Compsets
 |            |                   |                   |                 |        |
 |            |                   |                   |                 |        |
 +------------+-------------------+-------------------+-----------------+--------+
-
-
+| CLM4.5SP-  | ICLM45VIC         | Satellite         | Qian            | 2000   |
+| VIC        |                   | phenology with new|                 |        |
+|            |                   | biogeophys with   |                 |        |
+|            |                   | VIC hydrology     |                 |        |
++------------+-------------------+-------------------+-----------------+--------+
+|CLM4CN-CROP | ICNCROP           | As in CCSM4/CESM1 | Qian            | 2000   |
+|            |                   | release           |                 |        |
++------------+-------------------+-------------------+-----------------+--------+
+|CLM4CN-DV   | ICNDV             | As in CCSM4/CESM1 | Qian            | 1850   |
+|            |                   | release           |                 |        |
++------------+-------------------+-------------------+-----------------+--------+
 
 Here is the entire list of compsets available. Note that using the "-user_compset" option even more combinations are possible. In the list below we give the alias name and then the long name which describes each component in parenthesis. Alias (Long-name with time-period and each component)
 
