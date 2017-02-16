@@ -137,7 +137,7 @@ Table 1-3. CLM History Fields
 
 .. csv-table:: Frozen Delights!
    :header: "Treat", "Quantity", "Description"
-   :widths: 38, 31, 13
+   :widths: 39, 32, 12
 
    "Albatross", 2.99, "On a stick!"
    "Crunchy Frog", 1.49, "If we took the bones out, it wouldn't be
