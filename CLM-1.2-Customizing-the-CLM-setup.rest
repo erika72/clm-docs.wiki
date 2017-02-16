@@ -97,15 +97,16 @@ Use cases are:...
 **Note:** See the `the Section called Precedence of Options <CLM-URL>`_ section for the precedence of this option relative to the others.
 
 CLM_BLDNML_OPTS
-The option CLM_BLDNML_OPTS is for passing options to the CLM "build-namelist" script. As with the CLM "configure" script the CLM clm.buildnml.csh may already invoke certain options and as such those options will NOT be available to be set here. The best way to see what options can be sent to the "build-namelist" script is to do
+  The option CLM_BLDNML_OPTS is for passing options to the CLM "build-namelist" script. As with the CLM "configure" script the CLM clm.buildnml.csh may already invoke certain options and as such those options will NOT be available to be set here. The best way to see what options can be sent to the "build-namelist" script is to do
 
-
+```
 > cd models/lnd/clm/bld
 > ./build-namelist -help
+```
 
 Here is the output from the above.
 
-
+```
 ./SYNOPSIS
      build-namelist [options]
 
@@ -247,33 +248,33 @@ Note: The precedence for setting the values of namelist variables is (highest to
       4. values set from a use-case scenario, e.g., -use_case
              (i.e.  CLM_NML_USE_CASE env_run variable)
       5. values from the namelist defaults file.
+```
 
+The **clm.buildnml.csh** script already sets the resolution and mask as well as the CLM **configure** file, and defines an input namelist and namelist input file, and the output namelist directory, and sets the start-type (from ``RUN_TYPE``), namelist options (from ``CLM_NAMELIST_OPTS``), co2_ppmv (from ``CCSM_CO2_PPMV``, co2_type (from ``CLM_CO2_TYPE``), lnd_frac (from ``LND_DOMAIN_PATH`` and ``LND_DOMAIN_FILE``), l_ncpl (from ``LND_NCPL``, glc_grid, glc_smb, glc_nec (from ``GLC_GRID``, ``GLC_SMB``, and ``GLC_NEC``), and "clm_usr_name" is set (to ``CLM_USRDAT_NAME >``when the grid is set to ``CLM_USRDAT_NAME``. Hence only the following different options can be set:
 
-The clm.buildnml.csh script already sets the resolution and mask as well as the CLM configure file, and defines an input namelist and namelist input file, and the output namelist directory, and sets the start-type (from RUN_TYPE), namelist options (from CLM_NAMELIST_OPTS), co2_ppmv (from CCSM_CO2_PPMV, co2_type (from CLM_CO2_TYPE), lnd_frac (from LND_DOMAIN_PATH and LND_DOMAIN_FILE), l_ncpl (from LND_NCPL, glc_grid, glc_smb, glc_nec (from GLC_GRID, GLC_SMB, and GLC_NEC), and "clm_usr_name" is set (to CLM_USRDAT_NAME >when the grid is set to CLM_USRDAT_NAME. Hence only the following different options can be set:
+1. -bgc_spinup
 
--bgc_spinup
+#. -chk_res
 
--chk_res
+#. -clm_demand
 
--clm_demand
+#. -drydep
 
--drydep
+#. -ignore_ic_date
 
--ignore_ic_date
+#. -ignore_ic_year
 
--ignore_ic_year
+#. -irrig
 
--irrig
+#. -no-megan
 
--no-megan
+#. -note
 
--note
+#. -rcp
 
--rcp
+#. -sim_year
 
--sim_year
-
--verbose
+#. -verbose
 
 
 "-bgc_spinup" is an option only available for CLM4.5 for any configuration when CN is turned on (so either CLMCN or CLMBGC). It can be set to "on" or "off". If "on" the model will go into Accelerated Decomposition mode, while for "off" (the default) it will have standard decomposition rates. If you are starting up from initial condition files the model will check what mode the initial condition file is in and do the appropriate action on the first time-step to change the Carbon pools to the appropriate spinup setting. See the Section called Spinning up the CLM4.5 biogeochemistry (CLMBGC spinup) in Chapter 4 for an example using this option.
