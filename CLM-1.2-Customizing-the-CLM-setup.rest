@@ -492,8 +492,7 @@ DATM_CPL_YR_END
 ```
 
 CCSM_CO2_PPMV
-  ``CCSM_CO2_PPMV`` sets the mixing ratio of CO2 in parts per million by volume for ALL CESM components to use. Note that most compsets already set this value to something reasonable. Also note that some compsets may tell the atmosphere model to override this value with either historic or ramped values. If the CCSM_BGC variable is set to something other than "none" the atmosphere model will determine CO2, and CLM will listen and use what the atmosphere sends it. On the CLM side the namelist item 
-co2_type tells CLM to use the value sent from the atmosphere rather than a value set on it's own namelist.
+  ``CCSM_CO2_PPMV`` sets the mixing ratio of CO2 in parts per million by volume for ALL CESM components to use. Note that most compsets already set this value to something reasonable. Also note that some compsets may tell the atmosphere model to override this value with either historic or ramped values. If the CCSM_BGC variable is set to something other than "none" the atmosphere model will determine CO2, and CLM will listen and use what the atmosphere sends it. On the CLM side the namelist item co2_type tells CLM to use the value sent from the atmosphere rather than a value set on it's own namelist.
 
 CCSM_VOC
   ``CCSM_VOC`` enables passing of the Volatile Organic Compounds (VOC) from CLM to the atmospheric model. This of course is only important if the atmosphere model is a fully active model that can use these fields in it's chemistry calculations.
@@ -513,14 +512,14 @@ DATM_MODE
 DATM_PRESAERO
   ``DATM_PRESAERO`` sets the prescribed aerosol mode for the data atmosphere model. The list of valid options include:
 
-  ``clim_1850 = constant year 1850 conditions``
-  ``clim_2000 = constant year 2000 conditions``
-  ``trans_1850-2000 = transient 1850 to year 2000 conditions``
-  ``rcp2.6 = transient conditions for the rcp=2.6 W/m2 future scenario``
-  ``rcp4.5 = transient conditions for the rcp=4.5 W/m2 future scenario``
-  ``rcp6.0 = transient conditions for the rcp=6.0 W/m2 future scenario``
-  ``rcp8.5 = transient conditions for the rcp=8.5 W/m2 future scenario``
-  ``pt1_pt1 = read in single-point or regional datasets``
+  ``clim_1850`` = constant year 1850 conditions
+  ``clim_2000`` = constant year 2000 conditions
+  ``trans_1850-2000`` = transient 1850 to year 2000 conditions
+  ``rcp2.6`` = transient conditions for the rcp=2.6 W/m2 future scenario
+  ``rcp4.5`` = transient conditions for the rcp=4.5 W/m2 future scenario
+  ``rcp6.0`` = transient conditions for the rcp=6.0 W/m2 future scenario
+  ``rcp8.5`` = transient conditions for the rcp=8.5 W/m2 future scenario
+  ``pt1_pt1`` = read in single-point or regional datasets
 
 DATM_CLMNCEP_YR_START
   ``DATM_CLMNCEP_YR_START`` sets the beginning year to cycle the atmospheric data over for CLM_QIAN or CLMCRUNCEP modes.
