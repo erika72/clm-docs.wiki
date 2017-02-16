@@ -10,6 +10,7 @@ Compsets coupled to data atmosphere and stub ocean/sea-ice ("I" compsets)
 
 Table 1-1. Scientifically Supported I Compsets
 ----------------------------------------------
+
 +-------------+-------------------------------------------------------+----------------+-------------------+---------------+
 |Short Name   |Description                                            |Atm. Forcing    |Compset Alias Name |Period         |
 +=============+=======================================================+================+===================+===============+
