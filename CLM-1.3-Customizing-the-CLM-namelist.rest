@@ -532,8 +532,7 @@ Table 1-3. CLM History Fields
    "C14_M_LIVESTEMC_XFER_TO_FIRE", "C14 live stem C transfer fire loss", "gC14/m^2/s"
    "C14_M_LIVESTEMC_XFER_TO_LITTER", "C14 live stem C transfer mortality", "gC14/m^2/s"
 
-   "C14_NEE", "C14 net ecosystem exchange of carbon/, includes fire flux/, positive for source", "gC14/m^2/s"
-   "C14_NEP", "C14 net ecosystem production/, excludes fire flux/, positive for sink", "gC14/m^2/s"
+
    "C14_NPP", "C14 net primary production", "gC14/m^2/s"
    "C14_PFT_CTRUNC", "C14 pft-level sink for C truncation", "gC14/m^2"
    "C14_PFT_FIRE_CLOSS", "C14 total pft-level fire C loss", "gC14/m^2/s"
