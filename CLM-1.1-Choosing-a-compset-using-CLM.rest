@@ -12,7 +12,8 @@ Table 1-1. Scientifically Supported I Compsets
 ----------------------------------------------
 
 +------------+------------+-----------+------------+-----------+
-| Short Name | Description| Atm.      | Description| Atm.      |
+| Short Name | Description| Atm.      | Compset    | Period    |
+|            |            | Forcing   | Alias Name |           |
 +============+============+===========+============+===========+
 | body row 1 | column 2   | column 3  | column 2   | column 3  |
 +------------+------------+-----------+------------+-----------+
