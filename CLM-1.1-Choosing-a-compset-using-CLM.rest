@@ -11,32 +11,32 @@ Compsets coupled to data atmosphere and stub ocean/sea-ice ("I" compsets)
 Table 1-1. Scientifically Supported I Compsets
 ----------------------------------------------
 
-+------------+--------------+-----------+-----------------+-----------+
-| Short Name | Description  | Atm.      | Compset         | Period    |
-|            |              | Forcing   | Alias Name      |           |
-+============+==============+===========+=================+===========+
-| CLM4.5SP   | Satellite    | CRUNCEP   | 1850CRUCLM45    | 1850      |
-|            | phenology    |           |                 |           |
-|            | with new     |           |                 |           |
-|            | biogeophys   |           |                 |           |
-+------------+--------------+-----------+-----------------+-----------+
-| CLM4.5SP   | New          | CRUNCEP   | I1850CRUCLM45BGC| 1850      |
-|            | biogeophys   |           +-----------------+-----------+
-|            | + CENTURY-   |           | I20TRCRUCLM45BGC| 20th Centu|
-|            | like         |           |                 |           |
-|            | vertically   |           |                 |           |
-|            | resolved     |           |                 |           |
-|            | soil         |           |                 |           |
-|            | BGC + CH4    |           |                 |           |
-|            | emissions,   |           |                 |           |
-|            | nitrogen     |           |                 |           |
-|            | updates      |           |                 |           |
-+------------+--------------+-----------+-----------------+-----------+
-| CLM4.5CN   | New          | CRUNCEP   | I1850CRUCLM45CN | 1850      |
-|            | biogeophys   |           |                 |           |
-|            | + CN soil    |           |                 |           |
-|            | BGC, updates |           |                 |           |
-+------------+--------------+-----------+-----------------+-----------+
++------------+--------------+-----------+-----------------+-------------+
+| Short Name | Description  | Atm.      | Compset         | Period      |
+|            |              | Forcing   | Alias Name      |             |
++============+==============+===========+=================+=============+
+| CLM4.5SP   | Satellite    | CRUNCEP   | 1850CRUCLM45    | 1850        |
+|            | phenology    |           |                 |             |
+|            | with new     |           |                 |             |
+|            | biogeophys   |           |                 |             |
++------------+--------------+-----------+-----------------+-------------+
+| CLM4.5SP   | New          | CRUNCEP   | I1850CRUCLM45BGC| 1850        |
+|            | biogeophys   |           +-----------------+-------------+
+|            | + CENTURY-   |           | I20TRCRUCLM45BGC| 20th Century|
+|            | like         |           |                 |             |
+|            | vertically   |           |                 |             |
+|            | resolved     |           |                 |             |
+|            | soil         |           |                 |             |
+|            | BGC + CH4    |           |                 |             |
+|            | emissions,   |           |                 |             |
+|            | nitrogen     |           |                 |             |
+|            | updates      |           |                 |             |
++------------+--------------+-----------+-----------------+-------------+
+| CLM4.5CN   | New          | CRUNCEP   | I1850CRUCLM45CN | 1850        |
+|            | biogeophys   |           |                 |             |
+|            | + CN soil    |           |                 |             |
+|            | BGC, updates |           |                 |             |
++------------+--------------+-----------+-----------------+-------------+
 
 Table 1-2. Functionally Supported I Compsets
 --------------------------------------------
