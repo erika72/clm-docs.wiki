@@ -61,6 +61,28 @@ Table 1-1. Scientifically Supported I Compsets
 Table 1-2. Functionally Supported I Compsets
 --------------------------------------------
 
++------------+-------------------+-----------+-----------------+----------------+
+| Short Name | Description       | Atm.      | Compset Alias   | Period         |
+|            |                   | Forcing   | Name            |                |
++============+===================+===========+=================+================+
+| CLM4.5BGC- | ICRUCLM45BGCCROP  | CRUNCEP   | 1850CRUCLM45    | 1850           |
+| CROP       |                   |           |                 |                |
+|            |                   |           |                 |                |
+|            |                   |           |                 |                |
++------------+-------------------+-----------+-----------------+----------------+
+| CLM4.5BGC- | I1850CRUCLM45BGCDV| CRUNCEP   | I1850CRUCLM45BGC| 1850           |
+| DV         |                   |           +-----------------+----------------+
+|            |                   |           | I20TRCRUCLM45BGC| 20th Century   |
+|            |                   |           |                 |                |
+|            |                   |           |                 |                |
+|            |                   |           |                 |                |
+|            |                   |           |                 |                |
+|            |                   |           |                 |                |
+|            |                   |           |                 |                |
+|            |                   |           |                 |                |
+|            |                   |           |                 |                |
++------------+-------------------+-----------+-----------------+----------------+
+
 Short Name	Description	Atm. Forcing	Compset Alias Name	Period
 CLM4.5BGC-CROP	ICRUCLM45BGCCROP	
 New biogeophys + CENTURY-like vertically resolved soil BGC + CH4 emissions, nitrogen updates with prognostic CROP	CRUNCEP	2000
