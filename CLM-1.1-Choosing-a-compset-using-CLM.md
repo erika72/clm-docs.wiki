@@ -31,7 +31,8 @@ IRCP60CN	RCP 6.0 to 2100
 IRCP85CN	RCP 8.5 to 2100
 
 Table 1-2. Functionally Supported I Compsets
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+============================================
+
 Short Name	Description	Atm. Forcing	Compset Alias Name	Period
 CLM4.5BGC-CROP	ICRUCLM45BGCCROP	
 New biogeophys + CENTURY-like vertically resolved soil BGC + CH4 emissions, nitrogen updates with prognostic CROP	CRUNCEP	2000
