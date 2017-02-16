@@ -103,28 +103,39 @@ Table 1-3. CLM History Fields
 | AVAIL_RETRANSN                     | N flux available from       | gN/m^2/s   |
 |                                    | retranslocation pool        |            |
 +------------------------------------+-----------------------------+------------+
-|                                    |                             |            |
+| BAF_CROP                           | timestep fractional area    | proportion |
+|                                    | burned for crop             |            |
++------------------------------------+-----------------------------+------------+
+| BAF_PEATF                          | timestep fractional area    | proportion |
+|                                    | burned in peatland          |            |
++------------------------------------+-----------------------------+------------+
+| BCDEP                              | total BC deposition         | kg/m^2/s   |
+|                                    | (dry+wet) from atmosphere   |            |
++------------------------------------+-----------------------------+------------+
+| BETA                               | coefficient of convective   | none       |
+|                                    | velocity                    |            |
++------------------------------------+-----------------------------+------------+
+| BGLFR                              | background litterfall rate  | 1/s        |
 |                                    |                             |            |
 +------------------------------------+-----------------------------+------------+
-|                                    |                             |            |
+| BGNPP                              | belowground NPP             | gC/m^2/s   |
 |                                    |                             |            |
 +------------------------------------+-----------------------------+------------+
+| BGTR                               | background transfer growth  | 1/s        |
+|                                    | rate                        |            |
++------------------------------------+-----------------------------+------------+
+| BTRAN                              | transpiration beta factor   | unitless   |
 |                                    |                             |            |
-|                                    |                             |            |
++------------------------------------+-----------------------------+------------+
+| BUILDHEAT                          | heat flux from urban        | W/m^2      |
+|                                    | building interior to walls  |            |
+|                                    | and roof                    |            |
 +------------------------------------+-----------------------------+------------+
 |                                    |                             |            |
 |                                    |                             |            |
 +------------------------------------+-----------------------------+------------+
 
-BAF_CROP	timestep fractional area burned for crop	proportion
-BAF_PEATF	timestep fractional area burned in peatland	proportion
-BCDEP	total BC deposition (dry+wet) from atmosphere	kg/m^2/s
-BETA	coefficient of convective velocity	none
-BGLFR	background litterfall rate	1/s
-BGNPP	belowground NPP	gC/m^2/s
-BGTR	background transfer growth rate	1/s
-BTRAN	transpiration beta factor	unitless
-BUILDHEAT	heat flux from urban building interior to walls and roof	W/m^2
+
 C13CWDC_TO_LITR2C	decomp of coarse woody debris C to litter 2 C	gC13/m^2/s
 C13CWDC_TO_LITR2C_vr	decomp of coarse woody debris C to litter 2 C	gC13/m^3/s
 C13CWDC_TO_LITR3C	decomp of coarse woody debris C to litter 3 C	gC13/m^2/s
