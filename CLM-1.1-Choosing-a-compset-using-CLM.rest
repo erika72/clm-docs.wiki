@@ -61,39 +61,35 @@ Table 1-1. Scientifically Supported I Compsets
 Table 1-2. Functionally Supported I Compsets
 --------------------------------------------
 
-+------------+-------------------+-----------+-----------------+----------------+
-| Short Name | Description       | Atm.      | Compset Alias   | Period         |
-|            |                   | Forcing   | Name            |                |
-+============+===================+===========+=================+================+
-| CLM4.5BGC- | ICRUCLM45BGCCROP  | CRUNCEP   | 1850CRUCLM45    | 1850           |
-| CROP       |                   |           |                 |                |
-|            |                   |           |                 |                |
-|            |                   |           |                 |                |
-+------------+-------------------+-----------+-----------------+----------------+
-| CLM4.5BGC- | I1850CRUCLM45BGCDV| CRUNCEP   | I1850CRUCLM45BGC| 1850           |
-| DV         |                   |           +-----------------+----------------+
-|            |                   |           | I20TRCRUCLM45BGC| 20th Century   |
-|            |                   |           |                 |                |
-|            |                   |           |                 |                |
-|            |                   |           |                 |                |
-|            |                   |           |                 |                |
-|            |                   |           |                 |                |
-|            |                   |           |                 |                |
-|            |                   |           |                 |                |
-|            |                   |           |                 |                |
-+------------+-------------------+-----------+-----------------+----------------+
++------------+-------------------+--------------+-----------------+--------+
+| Short Name | Description       | Atm.         | Compset Alias   | Period |
+|            |                   | Forcing      | Name            |        |
++============+===================+==============+=================+========+
+| CLM4.5BGC- | New biogeophys +  | CRUNCEP      | CRUNCEP         | 2000   |
+| CROP       | CENTURY-like      |              |                 |        |
+|            | vertically        |              |                 |        |
+|            | resolved soil     |              |                 |        |
+|            | BGC + CH4         |              |                 |        |
+|            | emissions,        |              |                 |        |
+|            | nitrogen updates  |              |                 |        |
+|            | with prognostic   |              |                 |        |
+|            | CROP              |              |                 |        |
+|            |                   |              |                 |        |
++------------+-------------------+--------------+-----------------+--------+
+| CLM4.5BGC- | I1850CRUCLM45BGCDV| CRUNCEP      | CRUNCEP         | 1850   |
+| DV         |                   |              |                 |        |
+|            |                   |              |                 |        |
+|            |                   |              |                 |        |
+|            |                   |              |                 |        |
+|            |                   |              |                 |        |
+|            |                   |              |                 |        |
+|            |                   |              |                 |        |
+|            |                   |              |                 |        |
+|            |                   |              |                 |        |
+|            |                   |              |                 |        |
++------------+-------------------+--------------+-----------------+--------+
 
-Short Name	Description	Atm. Forcing	Compset Alias Name	Period
-CLM4.5BGC-CROP	ICRUCLM45BGCCROP	
-New biogeophys + CENTURY-like vertically resolved soil BGC + CH4 emissions, nitrogen updates with prognostic CROP	CRUNCEP	2000
-CLM4.5BGC-DV	I1850CRUCLM45BGCDV	
-New biogeophys + CENTURY-like vertically resolved soil BGC + CH4 emissions, nitrogen updates with DV	CRUNCEP	1850
-CLM4.5SP-VIC	ICLM45VIC	
-Satellite phenology with new biogeophys with VIC hydrology	Qian	2000
-CLM4CN-CROP	ICNCROP	
-As in CCSM4/CESM1 release	Qian	2000
-CLM4CN-DV	ICNDV	
-As in CCSM4/CESM1 release	Qian	1850
+
 
 Here is the entire list of compsets available. Note that using the "-user_compset" option even more combinations are possible. In the list below we give the alias name and then the long name which describes each component in parenthesis. Alias (Long-name with time-period and each component)
 
