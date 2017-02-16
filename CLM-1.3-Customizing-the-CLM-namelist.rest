@@ -71,6 +71,9 @@ Table 1-3. CLM History Fields
    "BGTR", "background transfer growth rate", "1/s"
    "BTRAN", "transpiration beta factor", "unitless"
    "BUILDHEAT", "heat flux from urban building interior to walls and roof", "W/m^2"
+
+
+
    "C13CWDC_TO_LITR2C", "decomp of coarse woody debris C to litter 2 C", "gC13/m^2/s"
    "C13CWDC_TO_LITR2C_vr", "decomp of coarse woody debris C to litter 2 C", "gC13/m^3/s"
    "C13CWDC_TO_LITR3C", "decomp of coarse woody debris C to litter 3 C", "gC13/m^2/s"
