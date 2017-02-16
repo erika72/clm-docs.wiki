@@ -139,10 +139,43 @@ Table 1-3. CLM History Fields
    :header: "Name", "Long-name", "Units"
    :widths: 41, 34, 10
 
-   "C13_DEADCROOTC_XFER_TO_DEADCROOTC", "C13 dead coarse root C growth from storage", "gC13/m^2/s"
-   "C13_DEADSTEMC_STORAGE_TO_XFER", "C13 dead stem C shift storage to transfer", "gC13/m^2/s"
-   "C13_DWT_SEEDC_TO_DEADSTEM", "C13 seed source to PFT-level deadstem", "gC13/m^2/s"
+   "A10TMIN", "10-day running mean of min 2-m temperature", "K"
+   "A5TMIN", "5-day running mean of min 2-m temperature", "K"
+   "ACTUAL_IMMOB", "actual N immobilization", "gN/m^2/s"
+   "ACTUAL_IMMOB_NH4", "immobilization of NH4", "gN/m^3/s"
+   "ACTUAL_IMMOB_NO3", "immobilization of NO3", "gN/m^3/s"
+   "AGDD", "growing degree-days base 5C", "K"
+   "AGNPP", "aboveground NPP", "gC/m^2/s"
+   "ALBD", "surface albedo (direct)", "proportion"
+   "ALBGRD", "ground albedo (direct)", "proportion"
+   "ALBGRI", "ground albedo (indirect)", "proportion"
+   "ALBI", "surface albedo (indirect)", "proportion"
+   "ALLOC_PNOW", "fraction of current allocation to display as new growth", "proportion"
+   "ALPHA", "alpha coefficient for VOC calc", "non"
+   "ALPHAPSNSHA", "shaded c13 fractionation", "proportion"
+   "ALPHAPSNSUN", "sunlit c13 fractionation", "proportion"
+   "ALT", "current active layer thickness", "m"
+   "ALTMAX", "maximum annual active layer thickness", "m"
+   "ALTMAX_LASTYEAR", "maximum prior year active layer thickness", "m"
+   "ANNAVG_FINRW", "annual average respiration-weighted FINUNDATED", "unitless"
+   "ANNAVG_T2M", "annual average 2m air temperature", "K"
+   "ANNMAX_RETRANSN", "annual max of retranslocated N pool", "gN/m^2"
+   "ANNSUM_COUNTER", "seconds since last annual accumulator turnover", "s"
+   "ANNSUM_NPP", "annual sum of NPP", "gC/m^2/yr"
+   "ANNSUM_POTENTIAL_GPP", "annual sum of potential GPP", "gN/m^2/yr"
+   "AR", "autotrophic respiration (MR + GR)", "gC/m^2/s"
+   "AVAILC", "C flux available for allocation", "gC/m^2/s"
+   "AVAIL_RETRANSN", "N flux available from retranslocation pool", "gN/m^2/s"
 
+BAF_CROP	timestep fractional area burned for crop	proportion
+BAF_PEATF	timestep fractional area burned in peatland	proportion
+BCDEP	total BC deposition (dry+wet) from atmosphere	kg/m^2/s
+BETA	coefficient of convective velocity	none
+BGLFR	background litterfall rate	1/s
+BGNPP	belowground NPP	gC/m^2/s
+BGTR	background transfer growth rate	1/s
+BTRAN	transpiration beta factor	unitless
+BUILDHEAT	heat flux from urban building interior to walls and roof	W/m^2
 C13CWDC_TO_LITR2C	decomp of coarse woody debris C to litter 2 C	gC13/m^2/s
 C13CWDC_TO_LITR2C_vr	decomp of coarse woody debris C to litter 2 C	gC13/m^3/s
 C13CWDC_TO_LITR3C	decomp of coarse woody debris C to litter 3 C	gC13/m^2/s
