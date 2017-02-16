@@ -11,29 +11,27 @@ Compsets coupled to data atmosphere and stub ocean/sea-ice ("I" compsets)
 Table 1-1. Scientifically Supported I Compsets
 ----------------------------------------------
 
-+------------+------------+-----------+-------------+-----------+
-| Short Name | Description| Atm.      | Compset     | Period    |
-|            |            | Forcing   | Alias Name  |           |
-+============+============+===========+=============+===========+
-| CLM4.5SP   | Satellite  | CRUNCEP   | 1850CRUCLM45| 1850      |
-|            | phenology  |           |             |           |
-|            | with new   |           |             |           |
-|            | biogeophys |           |             |           |
-+------------+------------+-----------+-------------+-----------+
-| body row 2 | Cells may span columns.| column 2    | column 3  |
-+------------+------------+-----------+-------------+-----------+
-| body row 3 | Cells may  | - Cells   | Cells may   | - Cells   |
-+------------+ span rows. | - contain | span rows.  | - contain |
-| body row 4 |            | - blocks. |             | - blocks. |
-+------------+------------+-----------+-------------+-----------+
++------------+------------+-----------+-----------------+-----------+
+| Short Name | Description| Atm.      | Compset         | Period    |
+|            |            | Forcing   | Alias Name      |           |
++============+============+===========+=================+===========+
+| CLM4.5SP   | Satellite  | CRUNCEP   | 1850CRUCLM45    | 1850      |
+|            | phenology  |           |                 |           |
+|            | with new   |           |                 |           |
+|            | biogeophys |           |                 |           |
++------------+------------+-----------+-----------------+-----------+
+| CLM4.5SP   | Satellite  | CRUNCEP   | I1850CRUCLM45BGC| 1850      |
++------------+------------+-----------+-----------------+-----------+
+| body row 3 | Cells may  | - Cells   | Cells may       | - Cells   |
++------------+ span rows. | - contain | span rows.      | - contain |
+| body row 4 |            | - blocks. |                 | - blocks. |
++------------+------------+-----------+-----------------+-----------+
 
 
 
 +-------------+-------------------------------------------------------+---------------+-------------------+---------------+
 | Short Name  | Description                                           | Atm. Forcing  | Compset Alias Name| Period        |
 +=============+=======================================================+===============+===================+===============+
-| CLM4.5SP    | Satellite phenology with new biogeophys               | CRUNCEP	      | 1850CRUCLM45	  | 1850          |
-+-------------+-------------------------------------------------------+---------------+-------------------+---------------+
 | CLM4.5BGC   | New biogeophys + CENTURY-like vertically resolved soil| CRUNCEP	      | I1850CRUCLM45BGC  | 1850          |
 |             | BGC + CH4 emissions, nitrogen updates	              |               +-------------------+---------------+
 |             |                 	                              |               | I20TRCRUCLM45BGC  | 20th Century  | 
