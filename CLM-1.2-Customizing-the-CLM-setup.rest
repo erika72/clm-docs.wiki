@@ -513,34 +513,41 @@ DATM_PRESAERO
   ``DATM_PRESAERO`` sets the prescribed aerosol mode for the data atmosphere model. The list of valid options include:
 
   ``clim_1850`` = constant year 1850 conditions
+
   ``clim_2000`` = constant year 2000 conditions
+
   ``trans_1850-2000`` = transient 1850 to year 2000 conditions
+
   ``rcp2.6`` = transient conditions for the rcp=2.6 W/m2 future scenario
+
   ``rcp4.5`` = transient conditions for the rcp=4.5 W/m2 future scenario
+
   ``rcp6.0`` = transient conditions for the rcp=6.0 W/m2 future scenario
+
   ``rcp8.5`` = transient conditions for the rcp=8.5 W/m2 future scenario
+
   ``pt1_pt1`` = read in single-point or regional datasets
 
 DATM_CLMNCEP_YR_START
-  ``DATM_CLMNCEP_YR_START`` sets the beginning year to cycle the atmospheric data over for CLM_QIAN or CLMCRUNCEP modes.
+  ``DATM_CLMNCEP_YR_START`` sets the beginning year to cycle the atmospheric data over for ``CLM_QIAN`` or ``CLMCRUNCEP`` modes.
 
 DATM_CLMNCEP_YR_END
-  ``DATM_CLMNCEP_YR_END`` sets the ending year to cycle the atmospheric data over for CLM_QIAN or CLMCRUNCEP modes.
+  ``DATM_CLMNCEP_YR_END`` sets the ending year to cycle the atmospheric data over for ``CLM_QIAN`` or ``CLMCRUNCEP`` modes.
 
 DATM_CLMNCEP_YR_ALIGN
   ``DATM_CLMNCEP_YR_START`` and ``DATM_CLMNCEP_YR_END`` determine the range of years to cycle the atmospheric data over, and ``DATM_CLMNCEP_YR_ALIGN`` determines which year in that range of years the simulation will start with.
 
 DATM_CPL_CASE
-  ``DATM_CPL_CASE`` sets the casename to use for the CPLHIST3HrWx mode.
+  ``DATM_CPL_CASE`` sets the casename to use for the ``CPLHIST3HrWx`` mode.
 
 DATM_CPL_YR_START
-  ``DATM_CPL_YR_START`` sets the beginning year to cycle the atmospheric data over for the CPLHIST3HrWx mode.
+  ``DATM_CPL_YR_START`` sets the beginning year to cycle the atmospheric data over for the ``CPLHIST3HrWx`` mode.
 
 DATM_CPL_YR_END
-  ``DATM_CPL_YR_END`` sets the ending year to cycle the atmospheric data over for the CPLHIST3HrWx mode.
+  ``DATM_CPL_YR_END`` sets the ending year to cycle the atmospheric data over for the ``CPLHIST3HrWx`` mode.
 
 DATM_CPL_YR_ALIGN
-  ``DATM_CPL_YR_START`` and ``DATM_CPL_YR_END`` determine the range of years to cycle the atmospheric data over, and DATM_CPL_YR_ALIGN determines which year in that range of years the simulation will start with.
+  ``DATM_CPL_YR_START`` and ``DATM_CPL_YR_END`` determine the range of years to cycle the atmospheric data over, and ``DATM_CPL_YR_ALIGN`` determines which year in that range of years the simulation will start with.
 
 -----------------------------
 Downloading DATM Forcing Data
