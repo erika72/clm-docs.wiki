@@ -1,33 +1,14 @@
-+-------------+-------------------------------------------------------+----------------+-------------------+---------------+
-|Short Name   |Description                                            |Atm. Forcing    |Compset Alias Name |Period         |
-+=============+=======================================================+================+===================+===============+
-|CLM4.5SP     |Satellite phenology with new biogeophys                |CRUNCEP	       |1850CRUCLM45	   |1850           |
-+-------------+-------------------------------------------------------+----------------+-------------------+---------------+
-|CLM4.5BGC    |New biogeophys \+ CENTURY-like vertically resolved soil|CRUNCEP	       |I1850CRUCLM45BGC   |1850           |
-|             |BGC \+ CH4 emissions, nitrogen updates	              |                +-------------------+---------------+
-|             |                 	                              |                |I20TRCRUCLM45BGC   |20th Century   | 
-+-------------+-------------------------------------------------------+----------------+-------------------+---------------+
-|CLM4.5CN     |New biogeophys \+ CN soil BGC, nitrogen                |CRUNCEP         |I1850CRUCLM45CN    |1850           |
-+-------------+-------------------------------------------------------+----------------+-------------------+---------------+
-|CLM4SP	      |As in CCSM4\/CESM1 release	                      |Qian    	       |I1850	           |1850           |
-|             |                                                       |                +-------------------+---------------+
-|	      |                          	                      |    	       |I 	           |2000           |
-|             |                                                       |                +-------------------+---------------+
-|	      |                          	                      |    	       |I20TR 	           |20th Century   |
-+-------------+-------------------------------------------------------+----------------+-------------------+---------------+
-|CLM4CN	      |As in CCSM4\/CESM1 release	                      |Qian	       |I1850CN	           |1850           |
-|             |                                                       |                +-------------------+---------------+
-|	      |                          	                      |    	       |ICN 	           |2000           |
-|             |                                                       |                +-------------------+---------------+	      |             |             	                                      |    	       |I20TRCN 	   |20th Century   |
-|             |                                                       |                +-------------------+---------------+
-|             |             	                                      |    	       |IRCP26CN 	   |RCP 2.6 to 2100|
-|             |                                                       |                +-------------------+---------------+
-|             |             	                                      |    	       |IRCP45CN 	   |RCP 4.5 to 2100|
-|             |                                                       |                +-------------------+---------------+
-|             |             	                                      |    	       |IRCP60CN 	   |RCP 6.0 to 2100|
-|             |                                                       |                +-------------------+---------------+
-|             |             	                                      |    	       |IRCP85CN 	   |RCP 8.5 to 2100|
-+-------------+-------------------------------------------------------+----------------+-------------------+---------------+
++------------+------------+-----------+
+| Header 1   | Header 2   | Header 3  |
++============+============+===========+
+| body row 1 | column 2   | column 3  |
++------------+------------+-----------+
+| body row 2 | Cells may span columns.|
++------------+------------+-----------+
+| body row 3 | Cells may  | - Cells   |
++------------+ span rows. | - contain |
+| body row 4 |            | - blocks. |
++------------+------------+-----------+
 
 When setting up a new case one of the first choices to make is which "component set" (or compset) to use. The compset refers to which component models are used as well as specific settings for them. We label the different types of compsets with a different letter of the alphabet from "A" (for all data model) to "X" (for all dead model). The compsets of interest when working with CLM are the "I" compsets (which contain CLM with a data atmosphere model and a stub ocean, and stub sea-ice models), "E" and "F" compsets (which contain CLM with the active atmosphere model (CAM), prescribed sea-ice model, and a data ocean model), and "B" compsets which have all active components. Below we go into details on the "I" compsets which emphasize CLM as the only active model, and just mention the two other categories.
 
