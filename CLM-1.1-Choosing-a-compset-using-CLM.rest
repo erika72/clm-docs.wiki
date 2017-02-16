@@ -11,18 +11,18 @@ Compsets coupled to data atmosphere and stub ocean/sea-ice ("I" compsets)
 Table 1-1. Scientifically Supported I Compsets
 ----------------------------------------------
 
-+-----------+-----------------------+-------------+--------------+------------+
-| Short Name| Description           | Atm. Forcing| Compset      | Period     |
-+===========+=======================+=============+==============+============+
-| CLM4.5SP  | Satellite phenology   | CRUNCEP     | 1850CRUCLM45 | 1850       |
-|           | with new biogeophys   |             |              |            |
-+-----------+-----------------------+-------------+--------------+------------+
-| body row 2| Cells may span columns.             | body row 2   | body row 2 |
-+-----------+-----------------------+----------+--------------+------------+
-| body row 3| Cells may             | - Cells     | body row 3   | Cells may  |
-+-----------+ span rows.            | - contain   +--------------+ span rows. |
-| body row 4|                       | - blocks.   | body row 4   |            |
-+-----------+-----------------------+-------------+--------------+------------+
++-----------+-------------+-------------+--------------+------------+
+| Short Name| Description | Atm. Forcing| Compset      | Period     |
++===========+=============+=============+==============+============+
+| CLM4.5SP  | Satellite   | CRUNCEP     | 1850CRUCLM45 | 1850       |
+|           | phenology   |             |              |            |
++-----------+-------------+-------------+--------------+------------+
+| body row 2| Cells may span columns.   | body row 2   | body row 2 |
++-----------+-------------+----------+--------------+------------+
+| body row 3| Cells may   | - Cells     | body row 3   | Cells may  |
++-----------+ span rows.  | - contain   +--------------+ span rows. |
+| body row 4|             | - blocks.   | body row 4   |            |
++-----------+-------------+-------------+--------------+------------+
 
 +-------------+-------------------------------------------------------+---------------+-------------------+---------------+
 | Short Name  | Description                                           | Atm. Forcing  | Compset Alias Name| Period        |
