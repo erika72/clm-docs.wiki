@@ -292,7 +292,7 @@ To see a list of valid variables that you could set do this:
 > ../bld/build-namelist -clm_demand list
 ```
 
-  **Note:** Using a 20th-Century transient compset or the ``20thC_transient`` use-case using ``CLM_NML_USE_CASE`` would set this as well, but would also use dynamic nitrogen and aerosol deposition files, so using ``-clm_demand`` would be a way to get *just* dynamic vegetation types and NOT the other files as well.
+**Note:** Using a 20th-Century transient compset or the ``20thC_transient`` use-case using ``CLM_NML_USE_CASE`` would set this as well, but would also use dynamic nitrogen and aerosol deposition files, so using ``-clm_demand`` would be a way to get *just* dynamic vegetation types and NOT the other files as well.
 
 "-drydep" adds the dry-deposition namelist to the driver. This is a driver namelist, but adding the option here has CLM **build-namelist** create the ``drv_flds_in`` file that the driver will copy over and use. Invoking this option does have an impact on performance even for I compsets and will slow the model down. It's also only useful when running with an active atmosphere model that makes use of this information.
 
@@ -335,7 +335,7 @@ Example, you want to set ``hist_fincl1`` to add the variable 'HK' to your histor
 
 For a list of the history fields available see `CLM History Fields <CLM-URL>`_.
 
-  **Note:** See the `the Section called Precedence of Options <CLM-URL>`_ section for the precedence of this option relative to the others.
+**Note:** See the `the Section called Precedence of Options <CLM-URL>`_ section for the precedence of this option relative to the others.
 
 CLM_FORCE_COLDSTART
   ``CLM_FORCE_COLDSTART`` when set to on, *requires* that your simulation do a cold start from arbitrary initial conditions. If this is NOT set, it will use an initial condition file if it can find an appropriate one, and otherwise do a cold start. ``CLM_FORCE_COLDSTART`` is a good way to ensure that you are doing a cold start if that is what you want to do.
@@ -350,10 +350,10 @@ mask=navy,sim_year=1850,sim_year_range="constant"  -csmdata $CSMDATA
 ```
 
 An example of using ``CLM_USRDAT_NAME`` for a simulation is given in `Example 5-4 <CLM-URL>`_.
-  **Note:** See `the Section called Precedence of Options <CLM-URL>`_ section for the precedence of this option relative to the others.
+
+**Note:** See `the Section called Precedence of Options <CLM-URL>`_ section for the precedence of this option relative to the others.
 
 CLM_CO2_TYPE
-
   ``CLM_CO2_TYPE`` sets the type of input CO2 for either "constant", "diagnostic" or prognostic". If "constant" the value from ``CCSM_CO2_PPMV`` will be used. If "diagnostic" or "prognostic" the values MUST be sent from the atmosphere model. For more information on how to send CO2 from the data atmosphere model see `the Section called Running stand-alone CLM with transient historical CO2 concentration in Chapter 4 <CLM-URL>`_.
 
 -------------
