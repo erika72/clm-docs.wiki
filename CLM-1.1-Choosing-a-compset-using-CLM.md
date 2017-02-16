@@ -2,9 +2,9 @@ When setting up a new case one of the first choices to make is which "component 
 
 When working with CLM you usually want to start with a relevant "I" compset before moving to the more complex cases that involve other active model components. The "I" compsets can exercise CLM in a way that is similar to the coupled modes, but with much lower computational cost and faster turnaround times.
 
-=========================================================================
+-------------------------------------------------------------------------
 Compsets coupled to data atmosphere and stub ocean/sea-ice ("I" compsets)
-=========================================================================
+-------------------------------------------------------------------------
 `Supported CLM Configurations <CLM-URL>`_ are listed in `Table 1-1 <CLM-URL>`_ for the Scientifically Supported compsets (have been scientifically validated with long simulations) and in `Table 1-2 <CLM-URL>`_ for the Functionally Supported compsets (we've only checked that they function).
 
 Table 1-1. Scientifically Supported I Compsets
