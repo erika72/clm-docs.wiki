@@ -31,11 +31,14 @@ Included in the table are the following pieces of information:
 Table 1-3. CLM History Fields
 -----------------------------
 
-+-----------------------------------+
-|M_DEADCROOTC_STORAGE_TO_LITTER_FIRE|
++------------------------------------+-----------------------------+------------+
+| Name                               | Long-name                   | Units      |
++====================================+=============================+============+            
+| A10TMIN                            | 10-day running mean of min  | K          |                                       
+|                                    | 2-m temperature             |            |
++------------------------------------+-----------------------------+------------+
 
-Name	Long-name	Units
-A10TMIN	10-day running mean of min 2-m temperature	K
+
 A5TMIN	5-day running mean of min 2-m temperature	K
 ACTUAL_IMMOB	actual N immobilization	gN/m^2/s
 ACTUAL_IMMOB_NH4	immobilization of NH4	gN/m^3/s
