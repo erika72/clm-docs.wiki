@@ -58,32 +58,64 @@ Table 1-3. CLM History Fields
 +------------------------------------+-----------------------------+------------+
 | ALBI                               | surface albedo (indirect)   | proportion |
 +------------------------------------+-----------------------------+------------+
+| ALLOC_PNOW                         | fraction of current         | proportion |
+|                                    | allocation to display as    |            |
+|                                    | new growth                  |            | 
++------------------------------------+-----------------------------+------------+
+| ALPHA                              | alpha coefficient for VOC   | non        |
+|                                    | calc                        |            |
++------------------------------------+-----------------------------+------------+
+| ALPHAPSNSHA                        | shaded c13 fractionation    | proportion |
++------------------------------------+-----------------------------+------------+
+| ALPHAPSNSUN                        | sunlit c13 fractionation    | proportion |
++------------------------------------+-----------------------------+------------+
+| ALT                                | current active layer        | m          |
+|                                    | thickness                   |            |
++------------------------------------+-----------------------------+------------+
+| ALTMAX                             | maximum annual active layer | m          |
+|                                    | thickness                   |            |
++------------------------------------+-----------------------------+------------+
+| ALTMAX_LASTYEAR                    | maximum annual active layer | m          |
+|                                    | thickness                   |            |
++------------------------------------+-----------------------------+------------+
+| ANNAVG_FINRW                       | annual average respiration- | unitless   |
+|                                    | weighted FINUNDATED         |            |
++------------------------------------+-----------------------------+------------+
+| ANNAVG_T2M                         | annual average 2m air       | K          |
+|                                    | temperature                 |            |
++------------------------------------+-----------------------------+------------+
+| ANNMAX_RETRANSN                    | annual max of retranslocated| gN/m^2     |
+|                                    | N pool                      |            |
++------------------------------------+-----------------------------+------------+
+| ANNSUM_COUNTER                     | seconds since last annual   | s          |
+|                                    | accumulator turnover        |            |
++------------------------------------+-----------------------------+------------+
+| ANNSUM_NPP                         | annual sum of NPP           | gC/m^2/yr  |
++------------------------------------+-----------------------------+------------+
+| ANNSUM_POTENTIAL_GPP               | annual sum of potential GPP | gN/m^2/yr  |
++------------------------------------+-----------------------------+------------+
+| AR                                 | autotrophic respiration     | gC/m^2/s   |
+|                                    | (MR + GR)                   |            |
++------------------------------------+-----------------------------+------------+
+| AVAILC                             | C flux available for        | gC/m^2/s   |
+|                                    | allocation                  |            |
++------------------------------------+-----------------------------+------------+
+| AVAIL_RETRANSN                     | N flux available from       | gN/m^2/s   |
+|                                    | retranslocation pool        |            |
++------------------------------------+-----------------------------+------------+
+|                                    |                             |            |
 |                                    |                             |            |
 +------------------------------------+-----------------------------+------------+
 |                                    |                             |            |
+|                                    |                             |            |
 +------------------------------------+-----------------------------+------------+
+|                                    |                             |            |
+|                                    |                             |            |
++------------------------------------+-----------------------------+------------+
+|                                    |                             |            |
 |                                    |                             |            |
 +------------------------------------+-----------------------------+------------+
 
-
-		
-ALBI	surface albedo (indirect)	proportion
-ALLOC_PNOW	fraction of current allocation to display as new growth	proportion
-ALPHA	alpha coefficient for VOC calc	non
-ALPHAPSNSHA	shaded c13 fractionation	proportion
-ALPHAPSNSUN	sunlit c13 fractionation	proportion
-ALT	current active layer thickness	m
-ALTMAX	maximum annual active layer thickness	m
-ALTMAX_LASTYEAR	maximum prior year active layer thickness	m
-ANNAVG_FINRW	annual average respiration-weighted FINUNDATED	unitless
-ANNAVG_T2M	annual average 2m air temperature	K
-ANNMAX_RETRANSN	annual max of retranslocated N pool	gN/m^2
-ANNSUM_COUNTER	seconds since last annual accumulator turnover	s
-ANNSUM_NPP	annual sum of NPP	gC/m^2/yr
-ANNSUM_POTENTIAL_GPP	annual sum of potential GPP	gN/m^2/yr
-AR	autotrophic respiration (MR + GR)	gC/m^2/s
-AVAILC	C flux available for allocation	gC/m^2/s
-AVAIL_RETRANSN	N flux available from retranslocation pool	gN/m^2/s
 BAF_CROP	timestep fractional area burned for crop	proportion
 BAF_PEATF	timestep fractional area burned in peatland	proportion
 BCDEP	total BC deposition (dry+wet) from atmosphere	kg/m^2/s
