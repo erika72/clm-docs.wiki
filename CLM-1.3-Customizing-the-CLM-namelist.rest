@@ -546,7 +546,6 @@ Table 1-3. CLM History Fields
    "C14_PSNSUN", "C14 sunlit leaf photosynthesis", "umolCO2/m^2/s"
    "C14_PSNSUN_TO_CPOOL", "C14 C fixation from sunlit canopy", "gC14/m^2/s"
    "C14_RR", "C14 root respiration (fine root MR + total root GR)", "gC14/m^2/s"
-
    "C14_SEEDC", "C14 pool for seeding new PFTs", "gC14/m^2"
    "C14_SOIL1C", "C14 soil 1 C", "gC14/m^2"
    "C14_SOIL1C_1m", "C14 soil 1 C to 1 meter", "gC14/m^2"
@@ -569,6 +568,40 @@ Table 1-3. CLM History Fields
    "C14_SR", "C14 total soil respiration (HR + root resp)", "gC14/m^2/s"
    "C14_STORAGE_GR", "C14 growth resp for growth sent to storage for later display", "gC14/m^2/s"
    "C14_STORVEGC", "C14 stored vegetation carbon, excluding cpool", "gC14/m^2"
+
+   "C14_TOTCOLC", "C14 total column carbon, incl veg and cpool", "gC14/m^2
+   "C14_TOTECOSYSC", "C14 total ecosystem carbon, incl veg but excl cpool", "gC14/m^2"
+   "C14_TOTFIRE", "C14 total ecosystem fire losses", "gC14/m^2/s"
+   "C14_TOTLITC", "C14 total litter carbon", "gC14/m^2"
+   "C14_TOTLITC_1m", "C14 total litter carbon to 1 meter", "gC14/m^2"
+   "C14_TOTPFTC", "C14 total pft-level carbon, including cpool", "gC14/m^2"
+   "C14_TOTPRODC", "C14 total wood product C", "gC14/m^2"
+   "C14_TOTSOMC", "C14 total soil organic matter carbon", "gC14/m^2"
+   "C14_TOTSOMC_1m", "C14 total soil organic matter carbon to 1 meter", "gC14/m^2"
+   "C14_TOTVEGC", "C14 total vegetation carbon, excluding cpool", "gC14/m^2"
+   "C14_TRANSFER_DEADCROOT_GR", "C14 dead coarse root growth respiration from storage", "gC14/m^2/s"
+   "C14_TRANSFER_DEADSTEM_GR", "C14 dead stem growth respiration from storage", "gC14/m^2/s"
+   "C14_TRANSFER_FROOT_GR", "C14 fine root growth respiration from storage", "gC14/m^2/s"
+   "C14_TRANSFER_GR", "C14 growth resp for transfer growth displayed in this timestep", "gC14/m^2/s"
+   "C14_TRANSFER_LEAF_GR", "C14 leaf growth respiration from storage", "gC14/m^2/s"
+   "C14_TRANSFER_LIVECROOT_GR", "C14 live coarse root growth respiration from storage", "gC14/m^2/s"
+   "C14_TRANSFER_LIVESTEM_GR", "C14 live stem growth respiration from storage", "gC14/m^2/s"
+   "C14_VEGFIRE", "C14 pft-level fire loss", "gC14/m^2/s"
+   "C14_XSMRPOOL", "C14 temporary photosynthate C pool", "gC14/m^2"
+   "C14_atmosphereC", "C14 atmosphere C", "gC14/m^2"
+   "C14_atmosphereC_1m", "C14 atmosphere C to 1 meter", "gC14/m^2"
+   "C14_atmosphereC_activelayer", "C14 atmosphere C in active layer", "gC14/m^2"
+   "C14_atmosphereC_vr", "C14 atmosphere C (vertically resolved)", "gC14m^3"
+   "CANNAVG_T2M", "annual average of 2m air temperature", "K"
+   "CANNSUM_NPP", "annual sum of column-level NPP", "gC/m^2/s"
+   "CGRND", "deriv. of soil energy flux wrt to soil temp", "W/m^2/K"
+   "CGRNDL", "deriv. of soil latent heat flux wrt soil temp", "W/m^2/K"
+   "CGRNDS", "deriv. of soil sensible heat flux wrt soil temp", "W/m^2/K"
+   "CH4PROD", "Gridcell total production of CH4", "gC/m2/s"
+   "CH4STRESS_SAT", "Ratio of methane available to total potential sink for non-inundated area", "unitless"
+   "CH4STRESS_UNSAT", "Ratio of methane available to total potential sink for inundated / lake area", "unitless"
+
+
 
 
 
