@@ -61,33 +61,33 @@ Table 1-1. Scientifically Supported I Compsets
 Table 1-2. Functionally Supported I Compsets
 --------------------------------------------
 
-+------------+-------------------+--------------+-----------------+--------+
-| Short Name | Description       | Atm.         | Compset Alias   | Period |
-|            |                   | Forcing      | Name            |        |
-+============+===================+==============+=================+========+
-| CLM4.5BGC- | New biogeophys +  | CRUNCEP      | CRUNCEP         | 2000   |
-| CROP       | CENTURY-like      |              |                 |        |
-|            | vertically        |              |                 |        |
-|            | resolved soil     |              |                 |        |
-|            | BGC + CH4         |              |                 |        |
-|            | emissions,        |              |                 |        |
-|            | nitrogen updates  |              |                 |        |
-|            | with prognostic   |              |                 |        |
-|            | CROP              |              |                 |        |
-|            |                   |              |                 |        |
-+------------+-------------------+--------------+-----------------+--------+
-| CLM4.5BGC- | I1850CRUCLM45BGCDV| CRUNCEP      | CRUNCEP         | 1850   |
-| DV         |                   |              |                 |        |
-|            |                   |              |                 |        |
-|            |                   |              |                 |        |
-|            |                   |              |                 |        |
-|            |                   |              |                 |        |
-|            |                   |              |                 |        |
-|            |                   |              |                 |        |
-|            |                   |              |                 |        |
-|            |                   |              |                 |        |
-|            |                   |              |                 |        |
-+------------+-------------------+--------------+-----------------+--------+
++------------+-------------------+-------------------+-----------------+--------+
+| Short Name | Description       | Atm.              | Compset Alias   | Period |
+|            |                   | Forcing           | Name            |        |
++============+===================+===================+=================+========+
+| CLM4.5BGC- | ICRUCLM45BGCCROP  | New biogeophys +  | CRUNCEP         | 2000   |
+| CROP       |                   | CENTURY-like      |                 |        |
+|            |                   | vertically        |                 |        |
+|            |                   | resolved soil     |                 |        |
+|            |                   | BGC + CH4         |                 |        |
+|            |                   | emissions,        |                 |        |
+|            |                   | nitrogen updates  |                 |        |
+|            |                   | with prognostic   |                 |        |
+|            |                   | CROP              |                 |        |
+|            |                   |                   |                 |        |
++------------+-------------------+-------------------+-----------------+--------+
+| CLM4.5BGC- | I1850CRUCLM45BGCDV| CRUNCEP           | CRUNCEP         | 1850   |
+| DV         |                   |                   |                 |        |
+|            |                   |                   |                 |        |
+|            |                   |                   |                 |        |
+|            |                   |                   |                 |        |
+|            |                   |                   |                 |        |
+|            |                   |                   |                 |        |
+|            |                   |                   |                 |        |
+|            |                   |                   |                 |        |
+|            |                   |                   |                 |        |
+|            |                   |                   |                 |        |
++------------+-------------------+-------------------+-----------------+--------+
 
 
 
