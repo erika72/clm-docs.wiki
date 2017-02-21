@@ -1437,9 +1437,9 @@ Table 1-3. CLM History Fields
    "QFLX_EVAP_GRND", "ground surface evaporation", "mm H2O/s"
    "QFLX_EVAP_TOT", "qflx_evap_soi + qflx_evap_can + qflx_tran_veg", "mm H2O/s"
    "QFLX_EVAP_VEG", "vegetation evaporation", "mm H2O/s"
-   "QFLX_ICE_DYNBAL", "ice dynamic land cover change conversion runoff flux", "mm/sv
+   "QFLX_ICE_DYNBAL", "ice dynamic land cover change conversion runoff flux", "mm/s"
    "QFLX_LIQ_DYNBAL", "liq dynamic land cover change conversion runoff flux", "mm/s"
-   "QFLX_RAIN_GRND", "rain on ground after interception", "mm H2O/sv
+   "QFLX_RAIN_GRND", "rain on ground after interception", "mm H2O/s"
    "QFLX_SNOW_GRND", "snow on ground after interception", "mm H2O/s"
    "QFLX_SUB_SNOW", "sublimation rate from snow pack", "mm H2O/s"
    "QH2OSFC", "surface water runoff", "mm/s"
