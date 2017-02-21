@@ -30,7 +30,7 @@ Included in the table are the following pieces of information:
 
 .. csv-table:: Frozen Delights!
    :header: "Treat", "Quantity", "Description"
-   :widths: 15, 10, 30
+   :widths: 15, 20, 10
 
    "M_LIVESTEMC_STORAGE_TO_LITTER_FIRE", live stem C storage fire mortality to litter, "counts/km2/timestep"
    "Crunchy Frog", 1.49, "If we took the bones out, it wouldn't be
