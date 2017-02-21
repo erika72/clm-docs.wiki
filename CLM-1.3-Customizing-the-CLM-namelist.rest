@@ -1554,7 +1554,6 @@ Table 1-3. CLM History Fields
    "SMIN_NH4", "soil mineral NH4", "gN/m^2"
    "SMIN_NH4_TO_PLANT", "plant uptake of NH4", "gN/m^3/s"
    "SMIN_NO3", "soil mineral NO3", "gN/m^2"
-
    "SMIN_NO3_LEACHED", "soil NO3 pool loss to leaching", "gN/m^3/s"
    "SMIN_NO3_MASSDENS", "SMIN_NO3_MASSDENS", "ugN/cm^3 soil"
    "SMIN_NO3_RUNOFF", "soil NO3 pool loss to runoff", "gN/m^3/s"
@@ -1586,46 +1585,47 @@ Table 1-3. CLM History Fields
    "SNORDSL", "top snow layer effective grain radius", "m^-6"
    "SNOTTOPL", "snow temperature (top layer)", "K/m"
 
-SNOW	atmospheric snow	mm/s
-SNOWDP	gridcell mean snow height	m
-SNOWICE	snow ice	kg/m2
-SNOWLIQ	snow liquid water	kg/m2
-SNOW_DEPTH	snow height of snow covered area	m
-SNOW_SINKS	snow sinks (liquid water)	mm/s
-SNOW_SOURCES	snow sources (liquid water)	mm/s
-SNOdTdzL	top snow layer temperature gradient (land)	K/m
-SOIL1C	SOIL1 C	gC/m^2
-SOIL1C_1m	SOIL1 C to 1 meter	gC/m^2
-SOIL1C_30cm	SOIL1 C to 30 cm	gC/m^2
-SOIL1C_TO_SOIL2C	decomp of soil 1 C to soil 2 C	gC/m^2/s
-SOIL1C_TO_SOIL2C_vr	decomp of soil 1 C to soil 2 C	gC/m^3/s
-SOIL1C_TO_SOIL3C	decomp of soil 1 C to soil 3 C	gC/m^2/s
-SOIL1C_TO_SOIL3C_vr	decomp of soil 1 C to soil 3 C	gC/m^3/s
-SOIL1C_activelayer	SOIL1 C in active layer	gC/m^2
-SOIL1C_vr	SOIL1 C (vertically resolved)	gC/m^3
-SOIL1N	SOIL1 C	gN/m^2
-SOIL1N_1m	SOIL1 N to 1 meter	gN/m^2
-SOIL1N_30cm	SOIL1 N to 30 cm	gN/m^2
-SOIL1N_TO_SOIL2N	decomp of soil 1 N to soil 2 N	gN/m^2/s
-SOIL1N_TO_SOIL2N_vr	decomp of soil 1 N to soil 2 N	gN/m^3/s
-SOIL1N_TO_SOIL3N	decomp of soil 1 N to soil 3 N	gN/m^2/s
-SOIL1N_TO_SOIL3N_vr	decomp of soil 1 N to soil 3 N	gN/m^3/s
-SOIL1N_activelayer	SOIL1 N in active layer	gN/m^2
-SOIL1N_vr	SOIL1 N (vertically resolved)	gN/m^3
-SOIL1_HR_S2	Het. Resp. from soil 1	gC/m^2/s
-SOIL1_HR_S2_vr	Het. Resp. from soil 1	gC/m^3/s
-SOIL1_HR_S3	Het. Resp. from soil 1	gC/m^2/s
-SOIL1_HR_S3_vr	Het. Resp. from soil 1	gC/m^3/s
-SOIL2C	SOIL2 C	gC/m^2
-SOIL2C_1m	SOIL2 C to 1 meter	gC/m^2
-SOIL2C_30cm	SOIL2 C to 30 cm	gC/m^2
-SOIL2C_TO_SOIL1C	decomp of soil 2 C to soil 1 C	gC/m^2/s
-SOIL2C_TO_SOIL1C_vr	decomp of soil 2 C to soil 1 C	gC/m^3/s
-SOIL2C_TO_SOIL3C	decomp of soil 2 C to soil 3 C	gC/m^2/s
-SOIL2C_TO_SOIL3C_vr	decomp of soil 2 C to soil 3 C	gC/m^3/s
-SOIL2C_activelayer	SOIL2 C in active layer	gC/m^2
-SOIL2C_vr	SOIL2 C (vertically resolved)	gC/m^3
-SOIL2N	SOIL2 C	gN/m^2
+   "SNOW", "atmospheric snow", "mm/s"
+   "SNOWDP", "gridcell mean snow height", "m"
+   "SNOWICE", "snow ice", "kg/m2"
+   "SNOWLIQ", "snow liquid water", "kg/m2"
+   "SNOW_DEPTH", "snow height of snow covered area", "m"
+   "SNOW_SINKS", "snow sinks (liquid water)", "mm/s"
+   "SNOW_SOURCES", "snow sources (liquid water)", "mm/s"
+   "SNOdTdzL", "top snow layer temperature gradient (land)", "K/m"
+   "SOIL1C", "SOIL1 C", "gC/m^2"
+   "SOIL1C_1m", "SOIL1 C to 1 meter", "gC/m^2"
+   "SOIL1C_30cm	SOIL1", "C to 30 cm", "gC/m^2"
+   "SOIL1C_TO_SOIL2C", "decomp of soil 1 C to soil 2 C", "gC/m^2/s"
+   "SOIL1C_TO_SOIL2C_vr", "decomp of soil 1 C to soil 2 C", "gC/m^3/s"
+   "SOIL1C_TO_SOIL3C", "decomp of soil 1 C to soil 3 C", "gC/m^2/s"
+   "SOIL1C_TO_SOIL3C_vr", "decomp of soil 1 C to soil 3 C", "gC/m^3/s"
+   "SOIL1C_activelayer", "SOIL1 C in active layer", "gC/m^2"
+   "SOIL1C_vr", "SOIL1 C (vertically resolved)", "gC/m^3"
+   "SOIL1N", "SOIL1 C", "gN/m^2"
+   "SOIL1N_1m", "SOIL1 N to 1 meter", "gN/m^2"
+   "SOIL1N_30cm", "SOIL1 N to 30 cm", "gN/m^2"
+   "SOIL1N_TO_SOIL2N", "decomp of soil 1 N to soil 2 N", "gN/m^2/s"
+   "SOIL1N_TO_SOIL2N_vr", "decomp of soil 1 N to soil 2 N", "gN/m^3/s"
+   "SOIL1N_TO_SOIL3N", "decomp of soil 1 N to soil 3 N", "gN/m^2/s"
+   "SOIL1N_TO_SOIL3N_vr", "decomp of soil 1 N to soil 3 N", "gN/m^3/s"
+   "SOIL1N_activelayer", "SOIL1 N in active layer", "gN/m^2"
+   "SOIL1N_vr", "SOIL1 N (vertically resolved)", "gN/m^3"
+   "SOIL1_HR_S2", "Het. Resp. from soil 1", "gC/m^2/s"
+   "SOIL1_HR_S2_vr", "Het. Resp. from soil 1", "gC/m^3/s"
+   "SOIL1_HR_S3", "Het. Resp. from soil 1", "gC/m^2/s"
+   "SOIL1_HR_S3_vr", "Het. Resp. from soil 1", "gC/m^3/s"
+   "SOIL2C", "SOIL2 C", "gC/m^2"
+   "SOIL2C_1m", "SOIL2 C to 1 meter", "gC/m^2"
+   "SOIL2C_30cm", "SOIL2 C to 30 cm", "gC/m^2"
+   "SOIL2C_TO_SOIL1C", "decomp of soil 2 C to soil 1 C", "gC/m^2/s"
+   "SOIL2C_TO_SOIL1C_vr", "decomp of soil 2 C to soil 1 C", "gC/m^3/s"
+   "SOIL2C_TO_SOIL3C", "decomp of soil 2 C to soil 3 C", "gC/m^2/s"
+   "SOIL2C_TO_SOIL3C_vr", "decomp of soil 2 C to soil 3 C", "gC/m^3/s"
+   "SOIL2C_activelayer", "SOIL2 C in active layer", "gC/m^2"
+   "SOIL2C_vr", "SOIL2 C (vertically resolved)", "gC/m^3"
+   "SOIL2N", "SOIL2 C", "gN/m^2"
+
 SOIL2N_1m	SOIL2 N to 1 meter	gN/m^2
 SOIL2N_30cm	SOIL2 N to 30 cm	gN/m^2
 SOIL2N_TO_SOIL1N	decomp of soil 2 N to soil 1 N	gN/m^2/s
