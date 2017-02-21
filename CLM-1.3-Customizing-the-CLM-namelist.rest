@@ -1410,7 +1410,6 @@ Table 1-3. CLM History Fields
    "PREV_LEAFC_TO_LITTER", "previous timestep leaf C litterfall flux", "gC/m^2/s"
    "PROD100C", "100-yr wood product C", "gC/m^2"
    "PROD100C_LOSS", "loss from 100-yr wood product pool", "gC/m^2/s"
-
    "PROD100N", "100-yr wood product N", "gN/m^2"
    "PROD100N_LOSS", "loss from 100-yr wood product pool", "gN/m^2/s"
    "PROD10C", "10-yr wood product C", "gC/m^2"
@@ -1419,6 +1418,21 @@ Table 1-3. CLM History Fields
    "PROD10N_LOSS", "loss from 10-yr wood product pool", "gN/m^2/s"
    "PRODUCT_CLOSS", "total carbon loss from wood product pools", "gC/m^2/s"
    "PRODUCT_NLOSS", "total N loss from wood product pools", "gN/m^2/s"
+
+   "PSNSHA", "shaded leaf photosynthesisvumolCO2/m^2/s"
+   "PSNSHADE_TO_CPOOL", "C fixation from shaded canopy", "gC/m^2/s"
+   "PSNSUN", "sunlit leaf photosynthesis", "umolCO2/m^2/s"
+   "PSNSUN_TO_CPOOL", "C fixation from sunlit canopy", "gC/m^2/s"
+   "PSurf", "surface pressure", "Pa"
+   "Q2M", "2m specific humidity", "kg/kg"
+   "QBOT", "atmospheric specific humidity", "kg/kg"
+   "QCHARGE", "aquifer recharge rate (vegetated landunits only)", "mm/s"
+   "QDRAI", "sub-surface drainage", "mm/s"
+   "QDRAI_PERCH", "perched wt drainage", "mm/s"
+   "QDRAI_XS", "saturation excess drainage", "mm/s"
+   "QDRIP", "throughfallvmm/s"
+
+
 
 
 
