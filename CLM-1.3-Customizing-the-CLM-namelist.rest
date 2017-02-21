@@ -1473,29 +1473,30 @@ Table 1-3. CLM History Fields
    "Qtau", "momentum flux", "kg/m/s^2"
 
 
-RAIN	atmospheric rain	mm/s
-RAM1	aerodynamical resistance	s/m
-RAM_LAKE	aerodynamic resistance for momentum (lakes only)	s/m
-RC13_CANAIR	C13/C(12+13) for canopy air	proportion
-RC13_PSNSHA	C13/C(12+13) for shaded photosynthesis	proportion
-RC13_PSNSUN	C13/C(12+13) for sunlit photosynthesis	proportion
-RETRANSN	plant pool of retranslocated N	gN/m^2
-RETRANSN_TO_NPOOL	deployment of retranslocated N	gN/m^2/s
-RH	atmospheric relative humidity	%
-RH2M	2m relative humidity	%
-RH2M_R	Rural 2m specific humidity	%
-RH2M_U	Urban 2m relative humidity	%
-RHAF	fractional humidity of canopy air	fraction
-RH_LEAF	fractional humidity at leaf surface	fraction
-ROOTFR	fraction of roots in each soil layer	proportion
-ROOTR	effective fraction of roots in each soil layer	proportion
-ROOTR_COLUMN	effective fraction of roots in each soil layer	proportion
-RR	root respiration (fine root MR + total root GR)	gC/m^2/s
-RRESIS	root resistance in each soil layer	proportion
-RSSHA	shaded leaf stomatal resistance	s/m
-RSSUN	sunlit leaf stomatal resistance	s/m
-Rainf	atmospheric rain	mm/s
-Rnet	net radiation	W/m^2
+   "RAIN", "atmospheric rain", "mm/s"
+   "RAM1", "aerodynamical resistance", "s/m"
+   "RAM_LAKE", "aerodynamic resistance for momentum (lakes only)", "s/m"
+   "RC13_CANAIR", "C13/C(12+13) for canopy air", "proportion"
+   "RC13_PSNSHA", "C13/C(12+13) for shaded photosynthesis", "proportion"
+   "RC13_PSNSUN", "C13/C(12+13) for sunlit photosynthesis", "proportion"
+   "RETRANSN", "plant pool of retranslocated N", "gN/m^2"
+   "RETRANSN_TO_NPOOL", "deployment of retranslocated N", "gN/m^2/s"
+   "RH", "atmospheric relative humidity", "%"
+   "RH2M", "2m relative humidity", "%"
+   "RH2M_R", "Rural 2m specific humidity", "%"
+   "RH2M_U", "Urban 2m relative humidity", "%"
+   "RHAF", "fractional humidity of canopy air", "fraction"
+   "RH_LEAF", "fractional humidity at leaf surface", "fraction"
+   "ROOTFR", "fraction of roots in each soil layer", "proportion"
+   "ROOTR", "effective fraction of roots in each soil layer", "proportion"
+   "ROOTR_COLUMN", "effective fraction of roots in each soil layer", "proportion"
+   "RR	root respiration (fine root MR + total root GR)	gC/m^2/s"
+   "RRESIS", "root resistance in each soil layer", "proportion"
+   "RSSHA", "shaded leaf stomatal resistance", "s/m"
+   "RSSUN", "sunlit leaf stomatal resistance", "s/m"
+   "Rainf", "atmospheric rain", "mm/s"
+   "Rnet", "net radiation", "W/m^2"
+
 SABG	solar rad absorbed by ground	W/m^2
 SABG_PEN	Rural solar rad penetrating top soil or snow layer	watt/m^2
 SABV	solar rad absorbed by veg	W/m^2
