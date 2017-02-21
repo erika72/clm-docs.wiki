@@ -1043,29 +1043,27 @@ Table 1-3. CLM History Fields
    "MEG_2met_s", "MEGAN flux", "kg/m2/sec"
    "MEG_2met_styrene", "MEGAN flux", "kg/m2/sec"
    "MEG_3met_3DCTT", "MEGAN flux", "kg/m2/sec"
+   "MEG_Ehsalate", "MEGAN flux", "kg/m2/sec"
+   "MEG_MBO_2m3e2ol", "MEGAN flux", "kg/m2/sec"
+   "MEG_MBO_3m2e1ol", "MEGAN flux", "kg/m2/sec"
+   "MEG_MBO_3m3e1ol", "MEGAN flux", "kg/m2/sec"
+   "MEG_Napthalene", "MEGAN flux", "kg/m2/sec"
+   "MEG_PPPP_2s", "MEGAN flux", "kg/m2/sec"
+   "MEG_acetaldehyde", "MEGAN flux", "kg/m2/sec"
+   "MEG_acetic_acid", "MEGAN flux", "kg/m2/sec"
+   "MEG_acetone", "MEGAN flux", "kg/m2/sec"
+   "MEG_acoradiene", "MEGAN flux", "kg/m2/sec"
+   "MEG_ammonia", "MEGAN flux", "kg/m2/sec"
+   "MEG_anisole", "MEGAN flux", "kg/m2/sec"
+   "MEG_aromadendrene", "MEGAN flux", "kg/m2/sec"
+   "MEG_benzaldehyde", "MEGAN flux", "kg/m2/sec"
+   "MEG_benzyl-acetate", "MEGAN flux", "kg/m2/sec"
+   "MEG_benzyl-alcohol", "MEGAN flux", "kg/m2/sec"
+   "MEG_bergamotene_a", "MEGAN flux", "kg/m2/sec"
+   "MEG_bergamotene_b", "MEGAN flux", "kg/m2/sec"
+   "MEG_bisabolene_a", "MEGAN flux", "kg/m2/sec"
+   "MEG_bisabolene_b", "MEGAN flux", "kg/m2/sec"
 
-   
-
-MEG_Ehsalate	MEGAN flux	kg/m2/sec
-MEG_MBO_2m3e2ol	MEGAN flux	kg/m2/sec
-MEG_MBO_3m2e1ol	MEGAN flux	kg/m2/sec
-MEG_MBO_3m3e1ol	MEGAN flux	kg/m2/sec
-MEG_Napthalene	MEGAN flux	kg/m2/sec
-MEG_PPPP_2s	MEGAN flux	kg/m2/sec
-MEG_acetaldehyde	MEGAN flux	kg/m2/sec
-MEG_acetic_acid	MEGAN flux	kg/m2/sec
-MEG_acetone	MEGAN flux	kg/m2/sec
-MEG_acoradiene	MEGAN flux	kg/m2/sec
-MEG_ammonia	MEGAN flux	kg/m2/sec
-MEG_anisole	MEGAN flux	kg/m2/sec
-MEG_aromadendrene	MEGAN flux	kg/m2/sec
-MEG_benzaldehyde	MEGAN flux	kg/m2/sec
-MEG_benzyl-acetate	MEGAN flux	kg/m2/sec
-MEG_benzyl-alcohol	MEGAN flux	kg/m2/sec
-MEG_bergamotene_a	MEGAN flux	kg/m2/sec
-MEG_bergamotene_b	MEGAN flux	kg/m2/sec
-MEG_bisabolene_a	MEGAN flux	kg/m2/sec
-MEG_bisabolene_b	MEGAN flux	kg/m2/sec
 MEG_bornene	MEGAN flux	kg/m2/sec
 MEG_borneol	MEGAN flux	kg/m2/sec
 MEG_bornyl_ACT	MEGAN flux	kg/m2/sec
