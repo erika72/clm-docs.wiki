@@ -1094,7 +1094,6 @@ Table 1-3. CLM History Fields
    "MEG_ethane", "MEGAN flux", "kg/m2/sec"
    "MEG_ethanol", "MEGAN flux", "kg/m2/sec"
    "MEG_ethene", "MEGAN flux", "kg/m2/sec"
-
    "MEG_farnescene_a", "MEGAN flux", "kg/m2/sec"
    "MEG_farnescene_b", "MEGAN flux", "kg/m2/sec"
    "MEG_fenchene_a", "MEGAN flux", "kg/m2/sec"
@@ -1146,56 +1145,57 @@ Table 1-3. CLM History Fields
    "MEG_methanol", "MEGAN flux", "kg/m2/sec"
    "MEG_muurolene_a", "MEGAN flux", "kg/m2/sec"
 
-MEG_muurolene_g	MEGAN flux	kg/m2/sec
-MEG_myrcene	MEGAN flux	kg/m2/sec
-MEG_myrtenal	MEGAN flux	kg/m2/sec
-MEG_nerolidol_c	MEGAN flux	kg/m2/sec
-MEG_nerolidol_t	MEGAN flux	kg/m2/sec
-MEG_neryl_acetone	MEGAN flux	kg/m2/sec
-MEG_nitric_OXD	MEGAN flux	kg/m2/sec
-MEG_nitrous_OXD	MEGAN flux	kg/m2/sec
-MEG_nonanal	MEGAN flux	kg/m2/sec
-MEG_nonenal	MEGAN flux	kg/m2/sec
-MEG_ocimene_al	MEGAN flux	kg/m2/sec
-MEG_ocimene_c_b	MEGAN flux	kg/m2/sec
-MEG_ocimene_t_b	MEGAN flux	kg/m2/sec
-MEG_octanal	MEGAN flux	kg/m2/sec
-MEG_octanol	MEGAN flux	kg/m2/sec
-MEG_octenol_1e3ol	MEGAN flux	kg/m2/sec
-MEG_oxopentanal	MEGAN flux	kg/m2/sec
-MEG_pentanal	MEGAN flux	kg/m2/sec
-MEG_pentane	MEGAN flux	kg/m2/sec
-MEG_phellandrene_a	MEGAN flux	kg/m2/sec
-MEG_phellandrene_b	MEGAN flux	kg/m2/sec
-MEG_phenyl_CCO	MEGAN flux	kg/m2/sec
-MEG_pinene_a	MEGAN flux	kg/m2/sec
-MEG_pinene_b	MEGAN flux	kg/m2/sec
-MEG_piperitone	MEGAN flux	kg/m2/sec
-MEG_propane	MEGAN flux	kg/m2/sec
-MEG_propene	MEGAN flux	kg/m2/sec
-MEG_pyruvic_acid	MEGAN flux	kg/m2/sec
-MEG_sabinene	MEGAN flux	kg/m2/sec
-MEG_selinene_b	MEGAN flux	kg/m2/sec
-MEG_selinene_d	MEGAN flux	kg/m2/sec
-MEG_terpinene_a	MEGAN flux	kg/m2/sec
-MEG_terpinene_g	MEGAN flux	kg/m2/sec
-MEG_terpineol_4	MEGAN flux	kg/m2/sec
-MEG_terpineol_a	MEGAN flux	kg/m2/sec
-MEG_terpinolene	MEGAN flux	kg/m2/sec
-MEG_terpinyl_ACT_a	MEGAN flux	kg/m2/sec
-MEG_tetradecene_1	MEGAN flux	kg/m2/sec
-MEG_thujene_a	MEGAN flux	kg/m2/sec
-MEG_thujone_a	MEGAN flux	kg/m2/sec
-MEG_thujone_b	MEGAN flux	kg/m2/sec
-MEG_toluene	MEGAN flux	kg/m2/sec
-MEG_tricyclene	MEGAN flux	kg/m2/sec
-MEG_verbenene	MEGAN flux	kg/m2/sec
-MR	maintenance respiration	gC/m^2/s
-M_CWDC_TO_FIRE	 	gC/m^2
-M_CWDC_TO_FIRE_vr	 	gC/m^3
-M_CWDN_TO_FIRE	 	gC/m^2
-M_CWDN_TO_FIRE_vr	 	gC/m^3
-M_DEADCROOTC_STORAGE_TO_LITTER	dead coarse root C storage mortality	gC/m^2/s
+   "MEG_muurolene_g", "MEGAN flux", "kg/m2/sec"
+   "MEG_myrcene", "MEGAN flux", "kg/m2/sec"
+   "MEG_myrtenal", "MEGAN flux", "kg/m2/sec"
+   "MEG_nerolidol_c", "MEGAN flux", "kg/m2/sec"
+   "MEG_nerolidol_t", "MEGAN flux", "kg/m2/sec"
+   "MEG_neryl_acetone", "MEGAN flux", "kg/m2/sec"
+   "MEG_nitric_OXD", "MEGAN flux", "kg/m2/sec"
+   "MEG_nitrous_OXD", "MEGAN flux", "kg/m2/sec"
+   "MEG_nonanal", "MEGAN flux", "kg/m2/sec"
+   "MEG_nonenal", "MEGAN flux", "kg/m2/sec"
+   "MEG_ocimene_al", "MEGAN flux", "kg/m2/sec"
+   "MEG_ocimene_c_b", "MEGAN flux", "kg/m2/sec"
+   "MEG_ocimene_t_b", "MEGAN flux", "kg/m2/sec"
+   "MEG_octanal", "MEGAN flux", "kg/m2/sec"
+   "MEG_octanol", "MEGAN flux", "kg/m2/sec"
+   "MEG_octenol_1e3ol", "MEGAN flux", "kg/m2/sec"
+   "MEG_oxopentanal", "MEGAN flux", "kg/m2/sec"
+   "MEG_pentanal", "MEGAN flux", "kg/m2/sec"
+   "MEG_pentane", "MEGAN flux", "kg/m2/sec"
+   "MEG_phellandrene_a", "MEGAN flux", "kg/m2/sec"
+   "MEG_phellandrene_b", "MEGAN flux", "kg/m2/sec"
+   "MEG_phenyl_CCO", "MEGAN flux", "kg/m2/sec"
+   "MEG_pinene_a", "MEGAN flux", "kg/m2/sec"
+   "MEG_pinene_b", "MEGAN flux", "kg/m2/sec"
+   "MEG_piperitone", "MEGAN flux", "kg/m2/sec"
+   "MEG_propane", "MEGAN flux", "kg/m2/sec"
+   "MEG_propene", "MEGAN flux", "kg/m2/sec"
+   "MEG_pyruvic_acid", "MEGAN flux", "kg/m2/sec"
+   "MEG_sabinene", "MEGAN flux", "kg/m2/sec"
+   "MEG_selinene_b", "MEGAN flux", "kg/m2/sec"
+   "MEG_selinene_d", "MEGAN flux", "kg/m2/sec"
+   "MEG_terpinene_a", "MEGAN flux", "kg/m2/sec"
+   "MEG_terpinene_g", "MEGAN flux", "kg/m2/sec"
+   "MEG_terpineol_4", "MEGAN flux", "kg/m2/sec"
+   "MEG_terpineol_a", "MEGAN flux", "kg/m2/sec"
+   "MEG_terpinolene", "MEGAN flux", "kg/m2/sec"
+   "MEG_terpinyl_ACT_a", "MEGAN flux", "kg/m2/sec"
+   "MEG_tetradecene_1", "MEGAN flux", "kg/m2/sec"
+   "MEG_thujene_a", "MEGAN flux", "kg/m2/sec"
+   "MEG_thujone_a", "MEGAN flux", "kg/m2/sec"
+   "MEG_thujone_b", "MEGAN flux", "kg/m2/sec"
+   "MEG_toluene", "MEGAN flux", "kg/m2/sec"
+   "MEG_tricyclene", "MEGAN flux", "kg/m2/sec"
+   "MEG_verbenene", "MEGAN flux", "kg/m2/sec"
+   "MR", "maintenance respiration", "gC/m^2/s"
+   "M_CWDC_TO_FIRE", " ", "gC/m^2"
+   "M_CWDC_TO_FIRE_vr", " ", "gC/m^3"
+   "M_CWDN_TO_FIRE", " ", "gC/m^2"
+   "M_CWDN_TO_FIRE_vr", " ", "gC/m^3"
+   "M_DEADCROOTC_STORAGE_TO_LITTER", "dead coarse root C storage mortality", "gC/m^2/s"
+
 M_DEADCROOTC_STORAGE_TO_LITTER_FIRE	dead coarse root C storage fire mortality to litter	gC/m^2/s
 M_DEADCROOTC_TO_LITTER	dead coarse root C mortality	gC/m^2/s
 M_DEADCROOTC_XFER_TO_LITTER	dead coarse root C transfer mortality	gC/m^2/s
