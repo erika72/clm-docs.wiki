@@ -1244,58 +1244,59 @@ Table 1-3. CLM History Fields
    "M_FROOTN_XFER_TO_LITTER", "fine root N transfer mortality", "gN/m^2/s"
    "M_GRESP_STORAGE_TO_FIRE", "growth respiration storage fire loss", "gC/m^2/s"
    "M_GRESP_STORAGE_TO_LITTER", "growth respiration storage mortality", "gC/m^2/s"
-   "M_GRESP_STORAGE_TO_LITTER_FIRE", "growth respiration storage fire mortality to litter", "gC/m^2/s"
 
-M_GRESP_XFER_TO_FIRE	growth respiration transfer fire loss	gC/m^2/s
-M_GRESP_XFER_TO_LITTER	growth respiration transfer mortality	gC/m^2/s
-M_GRESP_XFER_TO_LITTER_FIRE	growth respiration transfer fire mortality to litter	gC/m^2/s
-M_LEAFC_STORAGE_TO_FIRE	leaf C storage fire loss	gC/m^2/s
-M_LEAFC_STORAGE_TO_LITTER	leaf C storage mortality	gC/m^2/s
-M_LEAFC_STORAGE_TO_LITTER_FIRE	leaf C fire mortality to litter	gC/m^2/s
-M_LEAFC_TO_FIRE	leaf C fire loss	gC/m^2/s
-M_LEAFC_TO_LITTER	leaf C mortality	gC/m^2/s
-M_LEAFC_TO_LITTER_FIRE	leaf C fire mortality to litter	gC/m^2/s
-M_LEAFC_XFER_TO_FIRE	leaf C transfer fire loss	gC/m^2/s
-M_LEAFC_XFER_TO_LITTER	leaf C transfer mortality	gC/m^2/s
-M_LEAFC_XFER_TO_LITTER_FIRE	leaf C transfer fire mortality to litter	gC/m^2/s
-M_LEAFN_STORAGE_TO_FIRE	leaf N storage fire loss	gN/m^2/s
-M_LEAFN_STORAGE_TO_LITTER	leaf N storage mortality	gN/m^2/s
-M_LEAFN_TO_FIRE	leaf N fire loss	gN/m^2/s
-M_LEAFN_TO_LITTER	leaf N mortality	gN/m^2/s
-M_LEAFN_XFER_TO_FIRE	leaf N transfer fire loss	gN/m^2/s
-M_LEAFN_XFER_TO_LITTER	leaf N transfer mortality	gN/m^2/s
-M_LITR1C_TNDNCY_VERT_TRANSPORT	 	gC/m^2
-M_LITR1C_TO_FIRE	 	gC/m^2
-M_LITR1C_TO_FIRE_vr	 	gC/m^3
-M_LITR1C_TO_LEACHING	 	gC/m^2
-M_LITR1N_TNDNCY_VERT_TRANSPORT	 	gN/m^2
-M_LITR1N_TO_FIRE	 	gC/m^2
-M_LITR1N_TO_FIRE_vr	 	gC/m^3
-M_LITR1N_TO_LEACHING	 	gN/m^2
-M_LITR2C_TNDNCY_VERT_TRANSPORT	 	gC/m^2
-M_LITR2C_TO_FIRE	 	gC/m^2
-M_LITR2C_TO_FIRE_vr	 	gC/m^3
-M_LITR2C_TO_LEACHING	 	gC/m^2
-M_LITR2N_TNDNCY_VERT_TRANSPORT	 	gN/m^2
-M_LITR2N_TO_FIRE	 	gC/m^2
-M_LITR2N_TO_FIRE_vr	 	gC/m^3
-M_LITR2N_TO_LEACHING	 	gN/m^2
-M_LITR3C_TNDNCY_VERT_TRANSPORT	 	gC/m^2
-M_LITR3C_TO_FIRE	 	gC/m^2
-M_LITR3C_TO_FIRE_vr	 	gC/m^3
-M_LITR3C_TO_LEACHING	 	gC/m^2
-M_LITR3N_TNDNCY_VERT_TRANSPORT	 	gN/m^2
-M_LITR3N_TO_FIRE	 	gC/m^2
-M_LITR3N_TO_FIRE_vr	 	gC/m^3
-M_LITR3N_TO_LEACHING	 	gN/m^2
-M_LIVECROOTC_STORAGE_TO_LITTER	live coarse root C storage mortality	gC/m^2/s
-M_LIVECROOTC_STORAGE_TO_LITTER_FIRE	live coarse root C fire mortality to litter	gC/m^2/s
-M_LIVECROOTC_TO_LITTER	live coarse root C mortality	gC/m^2/s
-M_LIVECROOTC_XFER_TO_LITTER	live coarse root C transfer mortality	gC/m^2/s
-M_LIVECROOTN_STORAGE_TO_FIRE	live coarse root N storage fire loss	gN/m^2/s
-M_LIVECROOTN_STORAGE_TO_LITTER	live coarse root N storage mortality	gN/m^2/s
-M_LIVECROOTN_TO_FIRE	live coarse root N fire loss	gN/m^2/s
-M_LIVECROOTN_TO_LITTER	live coarse root N mortality	gN/m^2/s
+   "M_GRESP_STORAGE_TO_LITTER_FIRE", "growth respiration storage fire mortality to litter", "gC/m^2/s"
+   "M_GRESP_XFER_TO_FIRE", "growth respiration transfer fire loss", "gC/m^2/s"
+   "M_GRESP_XFER_TO_LITTER", "growth respiration transfer mortality", "gC/m^2/s"
+   "M_GRESP_XFER_TO_LITTER_FIRE", "growth respiration transfer fire mortality to litter", "gC/m^2/s"
+   "M_LEAFC_STORAGE_TO_FIRE", "leaf C storage fire loss", "gC/m^2/s"
+   "M_LEAFC_STORAGE_TO_LITTER", "leaf C storage mortality", "gC/m^2/s"
+   "M_LEAFC_STORAGE_TO_LITTER_FIRE", "leaf C fire mortality to litter", "gC/m^2/s"
+   "M_LEAFC_TO_FIRE", "leaf C fire loss", "gC/m^2/s"
+   "M_LEAFC_TO_LITTER", "leaf C mortality", "gC/m^2/s"
+   "M_LEAFC_TO_LITTER_FIRE", "leaf C fire mortality to litter", "gC/m^2/s"
+   "M_LEAFC_XFER_TO_FIRE", "leaf C transfer fire loss", "gC/m^2/s"
+   "M_LEAFC_XFER_TO_LITTER", "leaf C transfer mortality", "gC/m^2/s"
+   "M_LEAFC_XFER_TO_LITTER_FIRE", "leaf C transfer fire mortality to litter", "gC/m^2/s"
+   "M_LEAFN_STORAGE_TO_FIRE", "leaf N storage fire loss", "gN/m^2/s"
+   "M_LEAFN_STORAGE_TO_LITTER", "leaf N storage mortality", "gN/m^2/s"
+   "M_LEAFN_TO_FIRE", "leaf N fire loss", "gN/m^2/s"
+   "M_LEAFN_TO_LITTER", "leaf N mortality", "gN/m^2/s"
+   "M_LEAFN_XFER_TO_FIRE", "leaf N transfer fire loss", "gN/m^2/s"
+   "M_LEAFN_XFER_TO_LITTER", "leaf N transfer mortality", "gN/m^2/s"
+   "M_LITR1C_TNDNCY_VERT_TRANSPORT", " ", "gC/m^2"
+   "M_LITR1C_TO_FIRE", " ", "gC/m^2"
+   "M_LITR1C_TO_FIRE_vr	 ", " ", "gC/m^3"
+   "M_LITR1C_TO_LEACHING", " ", "gC/m^2"
+   "M_LITR1N_TNDNCY_VERT_TRANSPORT", " ", "gN/m^2"
+   "M_LITR1N_TO_FIRE", " ", "gC/m^2"
+   "M_LITR1N_TO_FIRE_vr	 ", " ", "gC/m^3"
+   "M_LITR1N_TO_LEACHING", " ", "gN/m^2"
+   "M_LITR2C_TNDNCY_VERT_TRANSPORT", " ", "gC/m^2"
+   "M_LITR2C_TO_FIRE", " ", "gC/m^2"
+   "M_LITR2C_TO_FIRE_vr	 ", " ", "gC/m^3"
+   "M_LITR2C_TO_LEACHING", " ", "gC/m^2"
+   "M_LITR2N_TNDNCY_VERT_TRANSPORT", " ", "gN/m^2"
+   "M_LITR2N_TO_FIRE", " ", "gC/m^2"
+   "M_LITR2N_TO_FIRE_vr	", " ", "gC/m^3"
+   "M_LITR2N_TO_LEACHING", " ", "gN/m^2"
+   "M_LITR3C_TNDNCY_VERT_TRANSPORT", " ", "gC/m^2"
+   "M_LITR3C_TO_FIRE", " ", "gC/m^2"
+   "M_LITR3C_TO_FIRE_vr", " ", "gC/m^3"
+   "M_LITR3C_TO_LEACHING", " ", "gC/m^2"
+   "M_LITR3N_TNDNCY_VERT_TRANSPORT", " ", "gN/m^2"
+   "M_LITR3N_TO_FIRE", " ", "gC/m^2"
+   "M_LITR3N_TO_FIRE_vr	 ", " ", "gC/m^3"
+   "M_LITR3N_TO_LEACHING", " ", "gN/m^2"
+   "M_LIVECROOTC_STORAGE_TO_LITTER", "live coarse root C storage mortality", "gC/m^2/s"
+   "M_LIVECROOTC_STORAGE_TO_LITTER_FIRE", "live coarse root C fire mortality to litter", "gC/m^2/s"
+   "M_LIVECROOTC_TO_LITTER", "live coarse root C mortality", "gC/m^2/s"
+   "M_LIVECROOTC_XFER_TO_LITTER", "live coarse root C transfer mortality", "gC/m^2/s"
+   "M_LIVECROOTN_STORAGE_TO_FIRE", "live coarse root N storage fire loss", "gN/m^2/s"
+   "M_LIVECROOTN_STORAGE_TO_LITTER", "live coarse root N storage mortality", "gN/m^2/s"
+   "M_LIVECROOTN_TO_FIRE", "live coarse root N fire loss", "gN/m^2/s"
+   "M_LIVECROOTN_TO_LITTER", "live coarse root N mortality", "gN/m^2/s"
+
 M_LIVECROOTN_XFER_TO_FIRE	live coarse root N transfer fire loss	gN/m^2/s
 M_LIVECROOTN_XFER_TO_LITTER	live coarse root N transfer mortality	gN/m^2/s
 M_LIVEROOTC_STORAGE_TO_FIRE	live root C storage fire loss	gC/m^2/s
