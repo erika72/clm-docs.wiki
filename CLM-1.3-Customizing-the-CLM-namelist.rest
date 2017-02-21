@@ -1584,7 +1584,6 @@ Table 1-3. CLM History Fields
    "SNOOCMSL", "mass of OC in top snow layer", "kg/m2"
    "SNORDSL", "top snow layer effective grain radius", "m^-6"
    "SNOTTOPL", "snow temperature (top layer)", "K/m"
-
    "SNOW", "atmospheric snow", "mm/s"
    "SNOWDP", "gridcell mean snow height", "m"
    "SNOWICE", "snow ice", "kg/m2"
@@ -1626,66 +1625,67 @@ Table 1-3. CLM History Fields
    "SOIL2C_vr", "SOIL2 C (vertically resolved)", "gC/m^3"
    "SOIL2N", "SOIL2 C", "gN/m^2"
 
-SOIL2N_1m	SOIL2 N to 1 meter	gN/m^2
-SOIL2N_30cm	SOIL2 N to 30 cm	gN/m^2
-SOIL2N_TO_SOIL1N	decomp of soil 2 N to soil 1 N	gN/m^2/s
-SOIL2N_TO_SOIL1N_vr	decomp of soil 2 N to soil 1 N	gN/m^3/s
-SOIL2N_TO_SOIL3N	decomp of soil 2 N to soil 3 N	gN/m^2/s
-SOIL2N_TO_SOIL3N_vr	decomp of soil 2 N to soil 3 N	gN/m^3/s
-SOIL2N_activelayer	SOIL2 N in active layer	gN/m^2
-SOIL2N_vr	SOIL2 N (vertically resolved)	gN/m^3
-SOIL2_HR_S1	Het. Resp. from soil 2	gC/m^2/s
-SOIL2_HR_S1_vr	Het. Resp. from soil 2	gC/m^3/s
-SOIL2_HR_S3	Het. Resp. from soil 2	gC/m^2/s
-SOIL2_HR_S3_vr	Het. Resp. from soil 2	gC/m^3/s
-SOIL3C	SOIL3 C	gC/m^2
-SOIL3C_1m	SOIL3 C to 1 meter	gC/m^2
-SOIL3C_30cm	SOIL3 C to 30 cm	gC/m^2
-SOIL3C_TO_SOIL1C	decomp of soil 3 C to soil 1 C	gC/m^2/s
-SOIL3C_TO_SOIL1C_vr	decomp of soil 3 C to soil 1 C	gC/m^3/s
-SOIL3C_TO_SOIL4C	decomp of soil 3 C to soil 4 C	gC/m^2/s
-SOIL3C_TO_SOIL4C_vr	decomp of soil 3 C to soil 4 C	gC/m^3/s
-SOIL3C_activelayer	SOIL3 C in active layer	gC/m^2
-SOIL3C_vr	SOIL3 C (vertically resolved)	gC/m^3
-SOIL3N	SOIL3 C	gN/m^2
-SOIL3N_1m	SOIL3 N to 1 meter	gN/m^2
-SOIL3N_30cm	SOIL3 N to 30 cm	gN/m^2
-SOIL3N_TO_SOIL1N	decomp of soil 3 N to soil 1 N	gN/m^2/s
-SOIL3N_TO_SOIL1N_vr	decomp of soil 3 N to soil 1 N	gN/m^3/s
-SOIL3N_TO_SOIL4N	decomp of soil 3 N to soil 4 N	gN/m^2/s
-SOIL3N_TO_SOIL4N_vr	decomp of soil 3 N to soil 4 N	gN/m^3/s
-SOIL3N_activelayer	SOIL3 N in active layer	gN/m^2
-SOIL3N_vr	SOIL3 N (vertically resolved)	gN/m^3
-SOIL3_HR_S1	Het. Resp. from soil 3	gC/m^2/s
-SOIL3_HR_S1_vr	Het. Resp. from soil 3	gC/m^3/s
-SOIL3_HR_S4	Het. Resp. from soil 3	gC/m^2/s
-SOIL3_HR_S4_vr	Het. Resp. from soil 3	gC/m^3/s
-SOIL4C	SOIL4 C	gC/m^2
-SOIL4C_1m	SOIL4 C to 1 meter	gC/m^2
-SOIL4C_30cm	SOIL4 C to 30 cm	gC/m^2
-SOIL4C_activelayer	SOIL4 C in active layer	gC/m^2
-SOIL4C_vr	SOIL4 C (vertically resolved)	gC/m^3
-SOIL4N	SOIL4 C	gN/m^2
-SOIL4N_1m	SOIL4 N to 1 meter	gN/m^2
-SOIL4N_30cm	SOIL4 N to 30 cm	gN/m^2
-SOIL4N_TO_SMINN	mineral N flux for decomp. of SOIL4	gN/m^2/s
-SOIL4N_TO_SMINN_vr	mineral N flux for decomp. of SOIL4	gN/m^3/s
-SOIL4N_activelayer	SOIL4 N in active layer	gN/m^2
-SOIL4N_vr	SOIL4 N (vertically resolved)	gN/m^3
-SOIL4_HR_atm	Het. Resp. from soil 4	gC/m^2/s
-SOIL4_HR_atm_vr	Het. Resp. from soil 4	gC/m^3/s
-SOILC	soil C	gC/m^2
-SOILC_HR	soil C heterotrophic respiration	gC/m^2/s
-SOILC_LOSS	soil C loss	gC/m^2/s
-SOILICE	soil ice (vegetated landunits only)	kg/m2
-SOILLIQ	soil liquid water (vegetated landunits only)	kg/m2
-SOILPSI	soil water potential in each soil layer	MPa
-SOILWATER_10CM	soil liquid water + ice in top 10cm of soil (veg landunits only)	kg/m2
-SOMC_FIRE	C loss due to peat burning	gC/m^2/s
-SOMFIRE	soil organic matter fire losses	gC/m^2/s
-SOMHR	soil organic matter heterotrophic respiration	gC/m^2/s
-SOM_ADV_COEF	advection term for vertical SOM translocation	m/s
-SOM_C_LEACHED	total flux of C from SOM pools due to leaching	gC/m^2/s
+   "SOIL2N_1m", "SOIL2 N to 1 meter", "gN/m^2"
+   "SOIL2N_30cm", "SOIL2 N to 30 cm", "gN/m^2"
+   "SOIL2N_TO_SOIL1N", "decomp of soil 2 N to soil 1 N", "gN/m^2/s"
+   "SOIL2N_TO_SOIL1N_vr", "decomp of soil 2 N to soil 1 N", "gN/m^3/s"
+   "SOIL2N_TO_SOIL3N", "decomp of soil 2 N to soil 3 N", "gN/m^2/s"
+   "SOIL2N_TO_SOIL3N_vr", "decomp of soil 2 N to soil 3 N", "gN/m^3/s"
+   "SOIL2N_activelayer", "SOIL2 N in active layer", "gN/m^2"
+   "SOIL2N_vr", "SOIL2 N (vertically resolved)", "gN/m^3"
+   "SOIL2_HR_S1", "Het. Resp. from soil 2", "gC/m^2/s"
+   "SOIL2_HR_S1_vr", "Het. Resp. from soil 2", "gC/m^3/s"
+   "SOIL2_HR_S3", "Het. Resp. from soil 2", "gC/m^2/s"
+   "SOIL2_HR_S3_vr", "Het. Resp. from soil 2", "gC/m^3/s"
+   "SOIL3C", "SOIL3 C", "gC/m^2"
+   "SOIL3C_1m", "SOIL3 C to 1 meter", "gC/m^2"
+   "SOIL3C_30cm", "SOIL3 C to 30 cm", "gC/m^2"
+   "SOIL3C_TO_SOIL1C", "decomp of soil 3 C to soil 1 C", "gC/m^2/s"
+   "SOIL3C_TO_SOIL1C_vr", "decomp of soil 3 C to soil 1 C", "gC/m^3/s"
+   "SOIL3C_TO_SOIL4C", "decomp of soil 3 C to soil 4 C", "gC/m^2/s"
+   "SOIL3C_TO_SOIL4C_vr", "decomp of soil 3 C to soil 4 C", "gC/m^3/s"
+   "SOIL3C_activelayer", "SOIL3 C in active layer", "gC/m^2"
+   "SOIL3C_vr", "SOIL3 C (vertically resolved)", "gC/m^3"
+   "SOIL3N", "SOIL3 C", "gN/m^2"
+   "SOIL3N_1m", "SOIL3 N to 1 meter", "gN/m^2"
+   "SOIL3N_30cm", "SOIL3 N to 30 cm", "gN/m^2"
+   "SOIL3N_TO_SOIL1N", "decomp of soil 3 N to soil 1 N", "gN/m^2/s"
+   "SOIL3N_TO_SOIL1N_vr", "decomp of soil 3 N to soil 1 N", "gN/m^3/s"
+   "SOIL3N_TO_SOIL4N", "decomp of soil 3 N to soil 4 N", "gN/m^2/s"
+   "SOIL3N_TO_SOIL4N_vr", "decomp of soil 3 N to soil 4 N", "gN/m^3/s"
+   "SOIL3N_activelayer", "SOIL3 N in active layer", "gN/m^2"
+   "SOIL3N_vr", "SOIL3 N (vertically resolved)", "gN/m^3"
+   "SOIL3_HR_S1", "Het. Resp. from soil 3", "gC/m^2/s"
+   "SOIL3_HR_S1_vr", "Het. Resp. from soil 3", "gC/m^3/s"
+   "SOIL3_HR_S4", "Het. Resp. from soil 3", "gC/m^2/s"
+   "SOIL3_HR_S4_vr", "Het. Resp. from soil 3", "gC/m^3/s"
+   "SOIL4C", "SOIL4 C", "gC/m^2"
+   "SOIL4C_1m", "SOIL4 C to 1 meter", "gC/m^2"
+   "SOIL4C_30cm", "SOIL4 C to 30 cm", "gC/m^2"
+   "SOIL4C_activelayer", "SOIL4 C in active layer", "gC/m^2"
+   "SOIL4C_vr", "SOIL4 C (vertically resolved)", "gC/m^3"
+   "SOIL4N", "SOIL4 C", "gN/m^2"
+   "SOIL4N_1m", "SOIL4 N to 1 meter", "gN/m^2"
+   "SOIL4N_30cm", "SOIL4 N to 30 cm", "gN/m^2"
+   "SOIL4N_TO_SMINN", "mineral N flux for decomp. of SOIL4", "gN/m^2/s"
+   "SOIL4N_TO_SMINN_vr", "mineral N flux for decomp. of SOIL4", "gN/m^3/s"
+   "SOIL4N_activelayer", "SOIL4 N in active layer", "gN/m^2"
+   "SOIL4N_vr", "SOIL4 N (vertically resolved)", "gN/m^3"
+   "SOIL4_HR_atm", "Het. Resp. from soil 4", "gC/m^2/s"
+   "SOIL4_HR_atm_vr", "Het. Resp. from soil 4", "gC/m^3/s"
+   "SOILC", "soil C", "gC/m^2"
+   "SOILC_HR", "soil C heterotrophic respiration", "gC/m^2/s"
+   "SOILC_LOSS", "soil C loss", "gC/m^2/s"
+   "SOILICE", "soil ice (vegetated landunits only)", "kg/m2"
+   "SOILLIQ", "soil liquid water (vegetated landunits only)", "kg/m2"
+   "SOILPSI", "soil water potential in each soil layer", "MPa"
+   "SOILWATER_10CM", "soil liquid water + ice in top 10cm of soil (veg landunits only)", "kg/m2"
+   "SOMC_FIRE", "C loss due to peat burning", "gC/m^2/s"
+   "SOMFIRE", "soil organic matter fire losses", "gC/m^2/s"
+   "SOMHR", "soil organic matter heterotrophic respiration", "gC/m^2/s"
+   "SOM_ADV_COEF", "advection term for vertical SOM translocation", "m/s"
+   "SOM_C_LEACHED", "total flux of C from SOM pools due to leaching", "gC/m^2/s"
+
 SOM_DIFFUS_COEF	diffusion coefficient for vertical SOM translocation	m^2/s
 SOM_N_LEACHED	total flux of N from SOM pools due to leaching	gN/m^2/s
 SOYFIXN	soybean fixation	gN/m^2/s
