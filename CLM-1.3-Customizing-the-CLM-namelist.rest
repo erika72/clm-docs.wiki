@@ -1714,7 +1714,6 @@ Table 1-3. CLM History Fields
    "THBOT", "atmospheric air potential temperature", "K"
    "TKE1", "top lake level eddy thermal conductivity", "W/(mK)"
    "TLAI", "total projected leaf area index", "none"
-
    "TLAKE", "lake temperature", "K"
    "TOPO_FORC", "topographic height sent to GLC", "m"
    "TOPT", "topt coefficient for VOC calc", "non"
@@ -1767,44 +1766,45 @@ Table 1-3. CLM History Fields
    "T_SCALAR", "temperature inhibition of decomposition", "unitless"
    "Tair", "atmospheric air temperature", "K"
 
-U10	10-m wind	m/s
-U10_DUST	10-m wind for dust model	m/s
-ULRAD	upward longwave radiation above the canopy	W/m^2
-URBAN_AC	urban air conditioning flux	W/m^2
-URBAN_HEAT	urban heating flux	W/m^2
-UST_LAKE	friction velocity (lakes only)	m/s
-VA	atmospheric wind speed plus convective velocity	m/s
-VEGFIRE	pft-level fire loss	gC/m^2/s
-VOCFLXT	total VOC flux into atmosphere	moles/m2/sec
-VOLR	river channel water storage	m3
-WA	water in the unconfined aquifer (vegetated landunits only)	mm
-WASTEHEAT	sensible heat flux from heating/cooling sources of urban waste heat	W/m^2
-WF	soil water as frac. of whc for top 0.05 m	proportion
-WFPS	WFPS	percent
-WIND	atmospheric wind velocity magnitude	m/s
-WOODC	wood C	gC/m^2
-WOODC_ALLOC	wood C allocation	gC/m^2/s
-WOODC_LOSS	wood C loss	gC/m^2/s
-WOOD_HARVESTC	wood harvest carbon (to product pools)	gC/m^2/s
-WOOD_HARVESTN	wood harvest N (to product pools)	gN/m^2/s
-WTGQ	surface tracer conductance	m/s
-W_SCALAR	Moisture (dryness) inhibition of decomposition	unitless
-Wind	atmospheric wind velocity magnitude	m/s
-XSMRPOOL	temporary photosynthate C pool	gC/m^2
-XSMRPOOL_C13RATIO	C13/C(12+13) ratio for xsmrpool	proportion
-XSMRPOOL_RECOVER	C flux assigned to recovery of negative xsmrpool	gC/m^2/s
-Z0HG	roughness length over ground, sensible heat	m
-Z0HV	roughness length over vegetation, sensible heat	m
-Z0M	momentum roughness length	m
-Z0MG	roughness length over ground, momentum	m
-Z0MV	roughness length over vegetation, momentum	m
-Z0QG	roughness length over ground, latent heat	m
-Z0QV	roughness length over vegetation, latent heat	m
-ZBOT	atmospheric reference height	m
-ZII	convective boundary height	m
-ZWT	water table depth (vegetated landunits only)	m
-ZWT_CH4_UNSAT	depth of water table for methane production used in non-inundated area	m
-ZWT_PERCH	perched water table depth (vegetated landunits only)	m
+   "U10", "10-m wind", "m/s"
+   "U10_DUST", "10-m wind for dust model", "m/s"
+   "ULRAD", "upward longwave radiation above the canopy", "W/m^2"
+   "URBAN_AC", "urban air conditioning flux", "W/m^2"
+   "URBAN_HEAT", "urban heating flux", "W/m^2"
+   "UST_LAKE", "friction velocity (lakes only)", "m/s"
+   "VA", "atmospheric wind speed plus convective velocity", "m/s"
+   "VEGFIRE", "pft-level fire loss", "gC/m^2/s"
+   "VOCFLXT", "total VOC flux into atmosphere", "moles/m2/sec"
+   "VOLR", "river channel water storage", "m3"
+   "WA", "water in the unconfined aquifer (vegetated landunits only)", "mm"
+   "WASTEHEAT", "sensible heat flux from heating/cooling sources of urban waste heat", "W/m^2"
+   "WF", "soil water as frac. of whc for top 0.05 m", "proportion"
+   "WFPS", "WFPS", "percent"
+   "WIND", "atmospheric wind velocity magnitude", "m/s"
+   "WOODC", "wood C", "gC/m^2"
+   "WOODC_ALLOC", "wood C allocation", "gC/m^2/s"
+   "WOODC_LOSS", "wood C loss", "gC/m^2/s"
+   "WOOD_HARVESTC", "wood harvest carbon (to product pools)", "gC/m^2/s"
+   "WOOD_HARVESTN", "wood harvest N (to product pools)", "gN/m^2/s"
+   "WTGQ", "surface tracer conductance", "m/s"
+   "W_SCALAR", "Moisture (dryness) inhibition of decomposition", "unitless"
+   "Wind", "atmospheric wind velocity magnitude", "m/s"
+   "XSMRPOOL", "temporary photosynthate C pool", "gC/m^2"
+   "XSMRPOOL_C13RATIO", "C13/C(12+13) ratio for xsmrpool", "proportion"
+   "XSMRPOOL_RECOVER", "C flux assigned to recovery of negative xsmrpool", "gC/m^2/s"
+   "Z0HG", "roughness length over ground, sensible heat", "m"
+   "Z0HV", "roughness length over vegetation, sensible heat", "m"
+   "Z0M", "momentum roughness length", "m"
+   "Z0MG", "roughness length over ground, momentum", "m"
+   "Z0MV", "roughness length over vegetation, momentum", "m"
+   "Z0QG", "roughness length over ground, latent heat", "m"
+   "Z0QV", "roughness length over vegetation, latent heat", "m"
+   "ZBOT", "atmospheric reference height", "m"
+   "ZII", "convective boundary height", "m"
+   "ZWT", "water table depth (vegetated landunits only)", "m"
+   "ZWT_CH4_UNSAT", "depth of water table for methane production used in non-inundated area", "m"
+   "ZWT_PERCH", "perched water table depth (vegetated landunits only)", "m"
+
 aais_area	Antarctic ice area	km^2
 aais_mask	Antarctic mask	unitless
 anaerobic_frac	anaerobic_frac	m3/m3
