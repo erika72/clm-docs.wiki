@@ -1063,7 +1063,6 @@ Table 1-3. CLM History Fields
    "MEG_bergamotene_b", "MEGAN flux", "kg/m2/sec"
    "MEG_bisabolene_a", "MEGAN flux", "kg/m2/sec"
    "MEG_bisabolene_b", "MEGAN flux", "kg/m2/sec"
-
    "MEG_bornene", "MEGAN flux", "kg/m2/sec"
    "MEG_borneol", "MEGAN flux", "kg/m2/sec"
    "MEG_bornyl_ACT", "MEGAN flux", "kg/m2/sec"
@@ -1096,56 +1095,57 @@ Table 1-3. CLM History Fields
    "MEG_ethanol", "MEGAN flux", "kg/m2/sec"
    "MEG_ethene", "MEGAN flux", "kg/m2/sec"
 
-MEG_farnescene_a	MEGAN flux	kg/m2/sec
-MEG_farnescene_b	MEGAN flux	kg/m2/sec
-MEG_fenchene_a	MEGAN flux	kg/m2/sec
-MEG_fenchone	MEGAN flux	kg/m2/sec
-MEG_formaldehyde	MEGAN flux	kg/m2/sec
-MEG_formic_acid	MEGAN flux	kg/m2/sec
-MEG_geranyl_acetone	MEGAN flux	kg/m2/sec
-MEG_germacrene_B	MEGAN flux	kg/m2/sec
-MEG_germacrene_D	MEGAN flux	kg/m2/sec
-MEG_gurjunene_b	MEGAN flux	kg/m2/sec
-MEG_heptanal	MEGAN flux	kg/m2/sec
-MEG_heptane	MEGAN flux	kg/m2/sec
-MEG_heptanone	MEGAN flux	kg/m2/sec
-MEG_hexanal	MEGAN flux	kg/m2/sec
-MEG_hexane	MEGAN flux	kg/m2/sec
-MEG_hexanol_1	MEGAN flux	kg/m2/sec
-MEG_hexenal_c3	MEGAN flux	kg/m2/sec
-MEG_hexenal_t2	MEGAN flux	kg/m2/sec
-MEG_hexenol_c3	MEGAN flux	kg/m2/sec
-MEG_hexenyl_ACT_c3	MEGAN flux	kg/m2/sec
-MEG_homosalate	MEGAN flux	kg/m2/sec
-MEG_humulene_a	MEGAN flux	kg/m2/sec
-MEG_humulene_g	MEGAN flux	kg/m2/sec
-MEG_hydrogen_cyanide	MEGAN flux	kg/m2/sec
-MEG_hydrogen_s	MEGAN flux	kg/m2/sec
-MEG_indole	MEGAN flux	kg/m2/sec
-MEG_ionone_b	MEGAN flux	kg/m2/sec
-MEG_ipsenol	MEGAN flux	kg/m2/sec
-MEG_isolongifolene	MEGAN flux	kg/m2/sec
-MEG_isoprene	MEGAN flux	kg/m2/sec
-MEG_jasmone	MEGAN flux	kg/m2/sec
-MEG_limonene	MEGAN flux	kg/m2/sec
-MEG_linalool	MEGAN flux	kg/m2/sec
-MEG_linalool_OXD_c	MEGAN flux	kg/m2/sec
-MEG_linalool_OXD_t	MEGAN flux	kg/m2/sec
-MEG_longifolene	MEGAN flux	kg/m2/sec
-MEG_longipinene	MEGAN flux	kg/m2/sec
-MEG_met_benzoate	MEGAN flux	kg/m2/sec
-MEG_met_bromide	MEGAN flux	kg/m2/sec
-MEG_met_chloride	MEGAN flux	kg/m2/sec
-MEG_met_heptenone	MEGAN flux	kg/m2/sec
-MEG_met_iodide	MEGAN flux	kg/m2/sec
-MEG_met_jasmonate	MEGAN flux	kg/m2/sec
-MEG_met_mercaptan	MEGAN flux	kg/m2/sec
-MEG_met_propenyl_2s	MEGAN flux	kg/m2/sec
-MEG_met_salicylate	MEGAN flux	kg/m2/sec
-MEG_meta-cymenene	MEGAN flux	kg/m2/sec
-MEG_methane	MEGAN flux	kg/m2/sec
-MEG_methanol	MEGAN flux	kg/m2/sec
-MEG_muurolene_a	MEGAN flux	kg/m2/sec
+   "MEG_farnescene_a", "MEGAN flux", "kg/m2/sec"
+   "MEG_farnescene_b", "MEGAN flux", "kg/m2/sec"
+   "MEG_fenchene_a", "MEGAN flux", "kg/m2/sec"
+   "MEG_fenchone", "MEGAN flux", "kg/m2/sec"
+   "MEG_formaldehyde", "MEGAN flux", "kg/m2/sec"
+   "MEG_formic_acid", "MEGAN flux", "kg/m2/sec"
+   "MEG_geranyl_acetone", "MEGAN flux", "kg/m2/sec"
+   "MEG_germacrene_B", "MEGAN flux", "kg/m2/sec"
+   "MEG_germacrene_D", "MEGAN flux", "kg/m2/sec"
+   "MEG_gurjunene_b", "MEGAN flux", "kg/m2/sec"
+   "MEG_heptanal", "MEGAN flux", "kg/m2/sec"
+   "MEG_heptane", "MEGAN flux", "kg/m2/sec"
+   "MEG_heptanone", "MEGAN flux", "kg/m2/sec"
+   "MEG_hexanal", "MEGAN flux", "kg/m2/sec"
+   "MEG_hexane", "MEGAN flux", "kg/m2/sec"
+   "MEG_hexanol_1", "MEGAN flux", "kg/m2/sec"
+   "MEG_hexenal_c3", "MEGAN flux", "kg/m2/sec"
+   "MEG_hexenal_t2", "MEGAN flux", "kg/m2/sec"
+   "MEG_hexenol_c3", "MEGAN flux", "kg/m2/sec"
+   "MEG_hexenyl_ACT_c3", "MEGAN flux", "kg/m2/sec"
+   "MEG_homosalate", "MEGAN flux", "kg/m2/sec"
+   "MEG_humulene_a", "MEGAN flux", "kg/m2/sec"
+   "MEG_humulene_g", "MEGAN flux", "kg/m2/sec"
+   "MEG_hydrogen_cyanide", "MEGAN flux", "kg/m2/sec"
+   "MEG_hydrogen_s", "MEGAN flux", "kg/m2/sec"
+   "MEG_indole", "MEGAN flux", "kg/m2/sec"
+   "MEG_ionone_b", "MEGAN flux", "kg/m2/sec"
+   "MEG_ipsenol", "MEGAN flux", "kg/m2/sec"
+   "MEG_isolongifolene", "MEGAN flux", "kg/m2/sec"
+   "MEG_isoprene", "MEGAN flux", "kg/m2/sec"
+   "MEG_jasmone", "MEGAN flux", "kg/m2/sec"
+   "MEG_limonene", "MEGAN flux", "kg/m2/sec"
+   "MEG_linalool", "MEGAN flux", "kg/m2/sec"
+   "MEG_linalool_OXD_c", "MEGAN flux", "kg/m2/sec"
+   "MEG_linalool_OXD_t", "MEGAN flux", "kg/m2/sec"
+   "MEG_longifolene", "MEGAN flux", "kg/m2/sec"
+   "MEG_longipinene", "MEGAN flux", "kg/m2/sec"
+   "MEG_met_benzoate", "MEGAN flux", "kg/m2/sec"
+   "MEG_met_bromide", "MEGAN flux", "kg/m2/sec"
+   "MEG_met_chloride", "MEGAN flux", "kg/m2/sec"
+   "MEG_met_heptenone", "MEGAN flux", "kg/m2/sec"
+   "MEG_met_iodide", "MEGAN flux", "kg/m2/sec"
+   "MEG_met_jasmonate", "MEGAN flux", "kg/m2/sec"
+   "MEG_met_mercaptan", "MEGAN flux", "kg/m2/sec"
+   "MEG_met_propenyl_2s", "MEGAN flux", "kg/m2/sec"
+   "MEG_met_salicylate", "MEGAN flux", "kg/m2/sec"
+   "MEG_meta-cymenene", "MEGAN flux", "kg/m2/sec"
+   "MEG_methane", "MEGAN flux", "kg/m2/sec"
+   "MEG_methanol", "MEGAN flux", "kg/m2/sec"
+   "MEG_muurolene_a", "MEGAN flux", "kg/m2/sec"
+
 MEG_muurolene_g	MEGAN flux	kg/m2/sec
 MEG_myrcene	MEGAN flux	kg/m2/sec
 MEG_myrtenal	MEGAN flux	kg/m2/sec
