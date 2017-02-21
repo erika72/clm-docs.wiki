@@ -1144,7 +1144,6 @@ Table 1-3. CLM History Fields
    "MEG_methane", "MEGAN flux", "kg/m2/sec"
    "MEG_methanol", "MEGAN flux", "kg/m2/sec"
    "MEG_muurolene_a", "MEGAN flux", "kg/m2/sec"
-
    "MEG_muurolene_g", "MEGAN flux", "kg/m2/sec"
    "MEG_myrcene", "MEGAN flux", "kg/m2/sec"
    "MEG_myrtenal", "MEGAN flux", "kg/m2/sec"
@@ -1196,56 +1195,57 @@ Table 1-3. CLM History Fields
    "M_CWDN_TO_FIRE_vr", " ", "gC/m^3"
    "M_DEADCROOTC_STORAGE_TO_LITTER", "dead coarse root C storage mortality", "gC/m^2/s"
 
-M_DEADCROOTC_STORAGE_TO_LITTER_FIRE	dead coarse root C storage fire mortality to litter	gC/m^2/s
-M_DEADCROOTC_TO_LITTER	dead coarse root C mortality	gC/m^2/s
-M_DEADCROOTC_XFER_TO_LITTER	dead coarse root C transfer mortality	gC/m^2/s
-M_DEADCROOTN_STORAGE_TO_FIRE	dead coarse root N storage fire loss	gN/m^2/s
-M_DEADCROOTN_STORAGE_TO_LITTER	dead coarse root N storage mortality	gN/m^2/s
-M_DEADCROOTN_TO_FIRE	dead coarse root N fire loss	gN/m^2/s
-M_DEADCROOTN_TO_LITTER	dead coarse root N mortality	gN/m^2/s
-M_DEADCROOTN_TO_LITTER_FIRE	dead coarse root N fire mortality to litter	gN/m^2/s
-M_DEADCROOTN_XFER_TO_FIRE	dead coarse root N transfer fire loss	gN/m^2/s
-M_DEADCROOTN_XFER_TO_LITTER	dead coarse root N transfer mortality	gN/m^2/s
-M_DEADROOTC_STORAGE_TO_FIRE	dead root C storage fire loss	gC/m^2/s
-M_DEADROOTC_STORAGE_TO_LITTER_FIRE	dead root C storage fire mortality to litter	gC/m^2/s
-M_DEADROOTC_TO_FIRE	dead root C fire loss	gC/m^2/s
-M_DEADROOTC_TO_LITTER_FIRE	dead root C fire mortality to litter	gC/m^2/s
-M_DEADROOTC_XFER_TO_FIRE	dead root C transfer fire loss	gC/m^2/s
-M_DEADROOTC_XFER_TO_LITTER_FIRE	dead root C transfer fire mortality to litter	gC/m^2/s
-M_DEADSTEMC_STORAGE_TO_FIRE	dead stem C storage fire loss	gC/m^2/s
-M_DEADSTEMC_STORAGE_TO_LITTER	dead stem C storage mortality	gC/m^2/s
-M_DEADSTEMC_STORAGE_TO_LITTER_FIRE	dead stem C storage fire mortality to litter	gC/m^2/s
-M_DEADSTEMC_TO_FIRE	dead stem C fire loss	gC/m^2/s
-M_DEADSTEMC_TO_LITTER	dead stem C mortality	gC/m^2/s
-M_DEADSTEMC_TO_LITTER_FIRE	dead stem C fire mortality to litter	gC/m^2/s
-M_DEADSTEMC_XFER_TO_FIRE	dead stem C transfer fire loss	gC/m^2/s
-M_DEADSTEMC_XFER_TO_LITTER	dead stem C transfer mortality	gC/m^2/s
-M_DEADSTEMC_XFER_TO_LITTER_FIRE	dead stem C transfer fire mortality to litter	gC/m^2/s
-M_DEADSTEMN_STORAGE_TO_FIRE	dead stem N storage fire loss	gN/m^2/s
-M_DEADSTEMN_STORAGE_TO_LITTER	dead stem N storage mortality	gN/m^2/s
-M_DEADSTEMN_TO_FIRE	dead stem N fire loss	gN/m^2/s
-M_DEADSTEMN_TO_LITTER	dead stem N mortality	gN/m^2/s
-M_DEADSTEMN_TO_LITTER_FIRE	dead stem N fire mortality to litter	gN/m^2/s
-M_DEADSTEMN_XFER_TO_FIRE	dead stem N transfer fire loss	gN/m^2/s
-M_DEADSTEMN_XFER_TO_LITTER	dead stem N transfer mortality	gN/m^2/s
-M_FROOTC_STORAGE_TO_FIRE	fine root C storage fire loss	gC/m^2/s
-M_FROOTC_STORAGE_TO_LITTER	fine root C storage mortality	gC/m^2/s
-M_FROOTC_STORAGE_TO_LITTER_FIRE	fine root C storage fire mortality to litter	gC/m^2/s
-M_FROOTC_TO_FIRE	fine root C fire loss	gC/m^2/s
-M_FROOTC_TO_LITTER	fine root C mortality	gC/m^2/s
-M_FROOTC_TO_LITTER_FIRE	fine root C fire mortality to litter	gC/m^2/s
-M_FROOTC_XFER_TO_FIRE	fine root C transfer fire loss	gC/m^2/s
-M_FROOTC_XFER_TO_LITTER	fine root C transfer mortality	gC/m^2/s
-M_FROOTC_XFER_TO_LITTER_FIRE	fine root C transfer fire mortality to litter	gC/m^2/s
-M_FROOTN_STORAGE_TO_FIRE	fine root N storage fire loss	gN/m^2/s
-M_FROOTN_STORAGE_TO_LITTER	fine root N storage mortality	gN/m^2/s
-M_FROOTN_TO_FIRE	fine root N fire loss	gN/m^2/s
-M_FROOTN_TO_LITTER	fine root N mortality	gN/m^2/s
-M_FROOTN_XFER_TO_FIRE	fine root N transfer fire loss	gN/m^2/s
-M_FROOTN_XFER_TO_LITTER	fine root N transfer mortality	gN/m^2/s
-M_GRESP_STORAGE_TO_FIRE	growth respiration storage fire loss	gC/m^2/s
-M_GRESP_STORAGE_TO_LITTER	growth respiration storage mortality	gC/m^2/s
-M_GRESP_STORAGE_TO_LITTER_FIRE	growth respiration storage fire mortality to litter	gC/m^2/s
+   "M_DEADCROOTC_STORAGE_TO_LITTER_FIRE", "dead coarse root C storage fire mortality to litter", "gC/m^2/s"
+   "M_DEADCROOTC_TO_LITTER", "dead coarse root C mortality", "gC/m^2/s"
+   "M_DEADCROOTC_XFER_TO_LITTER", "dead coarse root C transfer mortality", "gC/m^2/s"
+   "M_DEADCROOTN_STORAGE_TO_FIRE", "dead coarse root N storage fire loss", "gN/m^2/s"
+   "M_DEADCROOTN_STORAGE_TO_LITTER", "dead coarse root N storage mortality", "gN/m^2/s"
+   "M_DEADCROOTN_TO_FIRE", "dead coarse root N fire loss", "gN/m^2/s"
+   "M_DEADCROOTN_TO_LITTER", "dead coarse root N mortality", "gN/m^2/s"
+   "M_DEADCROOTN_TO_LITTER_FIRE", "dead coarse root N fire mortality to litter", "gN/m^2/s"
+   "M_DEADCROOTN_XFER_TO_FIRE", "dead coarse root N transfer fire loss	gN/m^2/s"
+   "M_DEADCROOTN_XFER_TO_LITTER", "dead coarse root N transfer mortality", "gN/m^2/s"
+   "M_DEADROOTC_STORAGE_TO_FIRE", "dead root C storage fire loss", "gC/m^2/s"
+   "M_DEADROOTC_STORAGE_TO_LITTER_FIRE", "dead root C storage fire mortality to litter", "gC/m^2/s"
+   "M_DEADROOTC_TO_FIRE", "dead root C fire loss", "gC/m^2/s"
+   "M_DEADROOTC_TO_LITTER_FIRE", "dead root C fire mortality to litter", "gC/m^2/s"
+   "M_DEADROOTC_XFER_TO_FIRE", "dead root C transfer fire loss", "gC/m^2/s"
+   "M_DEADROOTC_XFER_TO_LITTER_FIRE", "dead root C transfer fire mortality to litter", "gC/m^2/s"
+   "M_DEADSTEMC_STORAGE_TO_FIRE", "dead stem C storage fire loss", "gC/m^2/s"
+   "M_DEADSTEMC_STORAGE_TO_LITTER", "dead stem C storage mortality", "gC/m^2/s"
+   "M_DEADSTEMC_STORAGE_TO_LITTER_FIRE", "dead stem C storage fire mortality to litter", "gC/m^2/s"
+   "M_DEADSTEMC_TO_FIRE", "dead stem C fire loss", "gC/m^2/s"
+   "M_DEADSTEMC_TO_LITTER", "dead stem C mortality", "gC/m^2/s"
+   "M_DEADSTEMC_TO_LITTER_FIRE", "dead stem C fire mortality to litter", "gC/m^2/s"
+   "M_DEADSTEMC_XFER_TO_FIRE", "dead stem C transfer fire loss", "gC/m^2/s"
+   "M_DEADSTEMC_XFER_TO_LITTER", "dead stem C transfer mortality", "gC/m^2/s"
+   "M_DEADSTEMC_XFER_TO_LITTER_FIRE", "dead stem C transfer fire mortality to litter", "gC/m^2/s"
+   "M_DEADSTEMN_STORAGE_TO_FIRE", "dead stem N storage fire loss", "gN/m^2/s"
+   "M_DEADSTEMN_STORAGE_TO_LITTER", "dead stem N storage mortality", "gN/m^2/s"
+   "M_DEADSTEMN_TO_FIRE", "dead stem N fire loss", "gN/m^2/s"
+   "M_DEADSTEMN_TO_LITTER", "dead stem N mortality", "gN/m^2/s"
+   "M_DEADSTEMN_TO_LITTER_FIRE", "dead stem N fire mortality to litter", "gN/m^2/s"
+   "M_DEADSTEMN_XFER_TO_FIRE", "dead stem N transfer fire loss", "gN/m^2/s"
+   "M_DEADSTEMN_XFER_TO_LITTER", "dead stem N transfer mortality", "gN/m^2/s"
+   "M_FROOTC_STORAGE_TO_FIRE", "fine root C storage fire loss", "gC/m^2/s"
+   "M_FROOTC_STORAGE_TO_LITTER", "fine root C storage mortality", "gC/m^2/s"
+   "M_FROOTC_STORAGE_TO_LITTER_FIRE", "fine root C storage fire mortality to litter", "gC/m^2/s"
+   "M_FROOTC_TO_FIRE", "fine root C fire loss", "gC/m^2/s"
+   "M_FROOTC_TO_LITTER", "fine root C mortality", "gC/m^2/s"
+   "M_FROOTC_TO_LITTER_FIRE", "fine root C fire mortality to litter", "gC/m^2/s"
+   "M_FROOTC_XFER_TO_FIRE", "fine root C transfer fire loss", "gC/m^2/s"
+   "M_FROOTC_XFER_TO_LITTER", "fine root C transfer mortality", "gC/m^2/s"
+   "M_FROOTC_XFER_TO_LITTER_FIRE", "fine root C transfer fire mortality to litter", "gC/m^2/s"
+   "M_FROOTN_STORAGE_TO_FIRE", "fine root N storage fire loss", "gN/m^2/s"
+   "M_FROOTN_STORAGE_TO_LITTER", "fine root N storage mortality", "gN/m^2/s"
+   "M_FROOTN_TO_FIRE", "fine root N fire loss", "gN/m^2/s"
+   "M_FROOTN_TO_LITTER", "fine root N mortality", "gN/m^2/s"
+   "M_FROOTN_XFER_TO_FIRE", "fine root N transfer fire loss", "gN/m^2/s"
+   "M_FROOTN_XFER_TO_LITTER", "fine root N transfer mortality", "gN/m^2/s"
+   "M_GRESP_STORAGE_TO_FIRE", "growth respiration storage fire loss", "gC/m^2/s"
+   "M_GRESP_STORAGE_TO_LITTER", "growth respiration storage mortality", "gC/m^2/s"
+   "M_GRESP_STORAGE_TO_LITTER_FIRE", "growth respiration storage fire mortality to litter", "gC/m^2/s"
+
 M_GRESP_XFER_TO_FIRE	growth respiration transfer fire loss	gC/m^2/s
 M_GRESP_XFER_TO_LITTER	growth respiration transfer mortality	gC/m^2/s
 M_GRESP_XFER_TO_LITTER_FIRE	growth respiration transfer fire mortality to litter	gC/m^2/s
