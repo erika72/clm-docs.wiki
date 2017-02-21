@@ -33,7 +33,7 @@ Table 1-3. CLM History Fields
 
 .. csv-table:: 
    :header: "Name", "Long-name", "Units"
-   :widths: 41, 41, 10
+   :widths: 38, 35, 10
 
    "A10TMIN", "10-day running mean of min 2-m temperature", "K"
    "A5TMIN", "5-day running mean of min 2-m temperature", "K"
