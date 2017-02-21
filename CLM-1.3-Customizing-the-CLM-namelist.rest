@@ -740,33 +740,27 @@ Table 1-3. CLM History Fields
    "DWT_SEEDC_TO_LEAF", "seed source to PFT-level leaf", "gC/m^2/s"
    "DWT_SEEDN_TO_DEADSTEM", "seed source to PFT-level deadstem", "gN/m^2/s"
    "DWT_SEEDN_TO_LEAF", "seed source to PFT-level leaf", "gN/m^2/s"
+   "EFF_POROSITY", "effective porosity = porosity - vol_ice", "proportion"
+   "EFLX_DYNBAL", "dynamic land cover change conversion energy flux", "W/m^2"
+   "EFLX_GNET", "net heat flux into ground", "W/m^2"
+   "EFLX_GRND_LAKE", "net heat flux into lake/snow surface, excluding light transmission", "W/m^2"
+   "EFLX_LH_TOT", "total latent heat flux [+ to atm]", "W/m^2"
+   "EFLX_LH_TOT_R", "Rural total evaporation", "W/m^2"
+   "EFLX_LH_TOT_U", "Urban total evaporation", "W/m^2"
+   "EFLX_SOIL_GRND", "soil heat flux [+ into soil]", "W/m^2"
+   "ELAI", "exposed one-sided leaf area index", "m^2/m^2"
+   "EMG", "ground emissivity", "proportion"
+   "EMV", "vegetation emissivity", "proportion"
+   "EOPT", "Eopt coefficient for VOC calc", "non"
+   "ER", "total ecosystem respiration, autotrophic + heterotrophic", "gC/m^2/s"
+   "ERRH2O", "total water conservation error", "mm"
+   "ERRH2OSNO", "imbalance in snow depth (liquid water)", "mm"
+   "ERRSEB", "surface energy conservation error", "W/m^2"
+   "ERRSOI", "soil/lake energy conservation error", "W/m^2"
+   "ERRSOL", "solar radiation conservation error", "W/m^2"
+   "ESAI", "exposed one-sided stem area index", "m^2/m^2"
+   "EXCESS_CFLUX", "C flux not allocated due to downregulation", "gC/m^2/s"
 
-
-
-
-
-
-
-EFF_POROSITY	effective porosity = porosity - vol_ice	proportion
-EFLX_DYNBAL	dynamic land cover change conversion energy flux	W/m^2
-EFLX_GNET	net heat flux into ground	W/m^2
-EFLX_GRND_LAKE	net heat flux into lake/snow surface, excluding light transmission	W/m^2
-EFLX_LH_TOT	total latent heat flux [+ to atm]	W/m^2
-EFLX_LH_TOT_R	Rural total evaporation	W/m^2
-EFLX_LH_TOT_U	Urban total evaporation	W/m^2
-EFLX_SOIL_GRND	soil heat flux [+ into soil]	W/m^2
-ELAI	exposed one-sided leaf area index	m^2/m^2
-EMG	ground emissivity	proportion
-EMV	vegetation emissivity	proportion
-EOPT	Eopt coefficient for VOC calc	non
-ER	total ecosystem respiration, autotrophic + heterotrophic	gC/m^2/s
-ERRH2O	total water conservation error	mm
-ERRH2OSNO	imbalance in snow depth (liquid water)	mm
-ERRSEB	surface energy conservation error	W/m^2
-ERRSOI	soil/lake energy conservation error	W/m^2
-ERRSOL	solar radiation conservation error	W/m^2
-ESAI	exposed one-sided stem area index	m^2/m^2
-EXCESS_CFLUX	C flux not allocated due to downregulation	gC/m^2/s
 FAREA_BURNED	timestep fractional area burned	proportion
 FCEV	canopy evaporation	W/m^2
 FCH4	Gridcell surface CH4 flux to atmosphere (+ to atm)	kgC/m2/s
