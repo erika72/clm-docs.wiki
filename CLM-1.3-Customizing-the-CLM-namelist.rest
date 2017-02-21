@@ -44,8 +44,8 @@ Table 1-3. CLM History Fields
    :header: "Name", "Long-name", "Units"
    :widths: 15, 10, 30
 
-   "A10TMIN", "10-day running mean of min 2-m temperature", "K"
-   "A5TMIN", "5-day running mean of min 2-m temperature", "K"
+   "A10TMIN", 10-day running mean of min 2-m temperature, "K"
+   "A5TMIN", 5-day running mean of min 2-m temperature, "K"
    "ACTUAL_IMMOB", "actual N immobilization", "gN/m^2/s"
    "ACTUAL_IMMOB_NH4", "immobilization of NH4", "gN/m^3/s"
    "ACTUAL_IMMOB_NO3", "immobilization of NO3", "gN/m^3/s"
