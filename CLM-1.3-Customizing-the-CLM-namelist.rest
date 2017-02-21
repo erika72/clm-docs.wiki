@@ -1494,7 +1494,6 @@ Table 1-3. CLM History Fields
    "RSSUN", "sunlit leaf stomatal resistance", "s/m"
    "Rainf", "atmospheric rain", "mm/s"
    "Rnet", "net radiation", "W/m^2"
-
    "SABG", "solar rad absorbed by ground", "W/m^2"
    "SABG_PEN", "Rural solar rad penetrating top soil or snow layer", "watt/m^2"
    "SABV", "solar rad absorbed by veg", "W/m^2"
@@ -1526,36 +1525,37 @@ Table 1-3. CLM History Fields
    "SMINN_TO_DENIT_S3S1_vr", "denitrification for decomp. of soil 3to SOIL1", "gN/m^3"
    "SMINN_TO_DENIT_S3S4", "denitrification for decomp. of soil 3to SOIL4", "gN/m^2"
 
-SMINN_TO_DENIT_S3S4_vr	denitrification for decomp. of soil 3to SOIL4	gN/m^3
-SMINN_TO_DENIT_S4	denitrification for decomp. of soil 4to atmosphere	gN/m^2
-SMINN_TO_DENIT_S4_vr	denitrification for decomp. of soil 4to atmosphere	gN/m^3
-SMINN_TO_NPOOL	deployment of soil mineral N uptake	gN/m^2/s
-SMINN_TO_PLANT	plant uptake of soil mineral N	gN/m^2/s
-SMINN_TO_SOIL1N_L1	mineral N flux for decomp. of LITR1	gN/m^2/s
-SMINN_TO_SOIL1N_L1_vr	mineral N flux for decomp. of LITR1	gN/m^3/s
-SMINN_TO_SOIL1N_L2	mineral N flux for decomp. of LITR2	gN/m^2/s
-SMINN_TO_SOIL1N_L2_vr	mineral N flux for decomp. of LITR2	gN/m^3/s
-SMINN_TO_SOIL1N_S2	mineral N flux for decomp. of SOIL2	gN/m^2/s
-SMINN_TO_SOIL1N_S2_vr	mineral N flux for decomp. of SOIL2	gN/m^3/s
-SMINN_TO_SOIL1N_S3	mineral N flux for decomp. of SOIL3	gN/m^2/s
-SMINN_TO_SOIL1N_S3_vr	mineral N flux for decomp. of SOIL3	gN/m^3/s
-SMINN_TO_SOIL2N_L2	mineral N flux for decomp. of LITR2	gN/m^2/s
-SMINN_TO_SOIL2N_L2_vr	mineral N flux for decomp. of LITR2	gN/m^3/s
-SMINN_TO_SOIL2N_L3	mineral N flux for decomp. of LITR3	gN/m^2/s
-SMINN_TO_SOIL2N_L3_vr	mineral N flux for decomp. of LITR3	gN/m^3/s
-SMINN_TO_SOIL2N_S1	mineral N flux for decomp. of SOIL1	gN/m^2/s
-SMINN_TO_SOIL2N_S1_vr	mineral N flux for decomp. of SOIL1	gN/m^3/s
-SMINN_TO_SOIL3N_L3	mineral N flux for decomp. of LITR3	gN/m^2/s
-SMINN_TO_SOIL3N_L3_vr	mineral N flux for decomp. of LITR3	gN/m^3/s
-SMINN_TO_SOIL3N_S1	mineral N flux for decomp. of SOIL1	gN/m^2/s
-SMINN_TO_SOIL3N_S1_vr	mineral N flux for decomp. of SOIL1	gN/m^3/s
-SMINN_TO_SOIL3N_S2	mineral N flux for decomp. of SOIL2	gN/m^2/s
-SMINN_TO_SOIL3N_S2_vr	mineral N flux for decomp. of SOIL2	gN/m^3/s
-SMINN_TO_SOIL4N_S3	mineral N flux for decomp. of SOIL3	gN/m^2/s
-SMINN_TO_SOIL4N_S3_vr	mineral N flux for decomp. of SOIL3	gN/m^3/s
-SMIN_NH4	soil mineral NH4	gN/m^2
-SMIN_NH4_TO_PLANT	plant uptake of NH4	gN/m^3/s
-SMIN_NO3	soil mineral NO3	gN/m^2
+   "SMINN_TO_DENIT_S3S4_vr", "denitrification for decomp. of soil 3to SOIL4", "gN/m^3"
+   "SMINN_TO_DENIT_S4", "denitrification for decomp. of soil 4to atmosphere", "gN/m^2"
+   "SMINN_TO_DENIT_S4_vr", "denitrification for decomp. of soil 4to atmosphere", "gN/m^3"
+   "SMINN_TO_NPOOL", "deployment of soil mineral N uptake", "gN/m^2/s"
+   "SMINN_TO_PLANT", "plant uptake of soil mineral N", "gN/m^2/s"
+   "SMINN_TO_SOIL1N_L1", "mineral N flux for decomp. of LITR1", "gN/m^2/s"
+   "SMINN_TO_SOIL1N_L1_vr", "mineral N flux for decomp. of LITR1", "gN/m^3/s"
+   "SMINN_TO_SOIL1N_L2", "mineral N flux for decomp. of LITR2", "gN/m^2/s"
+   "SMINN_TO_SOIL1N_L2_vr", "mineral N flux for decomp. of LITR2", "gN/m^3/s"
+   "SMINN_TO_SOIL1N_S2", "mineral N flux for decomp. of SOIL2", "gN/m^2/s"
+   "SMINN_TO_SOIL1N_S2_vr", "mineral N flux for decomp. of SOIL2", "gN/m^3/s"
+   "SMINN_TO_SOIL1N_S3", "mineral N flux for decomp. of SOIL3", "gN/m^2/s"
+   "SMINN_TO_SOIL1N_S3_vr", "mineral N flux for decomp. of SOIL3", "gN/m^3/s"
+   "SMINN_TO_SOIL2N_L2", "mineral N flux for decomp. of LITR2", "gN/m^2/s"
+   "SMINN_TO_SOIL2N_L2_vr", "mineral N flux for decomp. of LITR2", "gN/m^3/s"
+   "SMINN_TO_SOIL2N_L3", "mineral N flux for decomp. of LITR3", "gN/m^2/s"
+   "SMINN_TO_SOIL2N_L3_vr", "mineral N flux for decomp. of LITR3", "gN/m^3/s"
+   "SMINN_TO_SOIL2N_S1", "mineral N flux for decomp. of SOIL1", "gN/m^2/s"
+   "SMINN_TO_SOIL2N_S1_vr", "mineral N flux for decomp. of SOIL1", "gN/m^3/s"
+   "SMINN_TO_SOIL3N_L3", "mineral N flux for decomp. of LITR3", "gN/m^2/s"
+   "SMINN_TO_SOIL3N_L3_vr", "mineral N flux for decomp. of LITR3", "gN/m^3/s"
+   "SMINN_TO_SOIL3N_S1", "mineral N flux for decomp. of SOIL1", "gN/m^2/s"
+   "SMINN_TO_SOIL3N_S1_vr", "mineral N flux for decomp. of SOIL1", "gN/m^3/s"
+   "SMINN_TO_SOIL3N_S2	mineral N flux for decomp. of SOIL2	gN/m^2/s"
+   "SMINN_TO_SOIL3N_S2_vr", "mineral N flux for decomp. of SOIL2", "gN/m^3/s"
+   "SMINN_TO_SOIL4N_S3", "mineral N flux for decomp. of SOIL3", "gN/m^2/s"
+   "SMINN_TO_SOIL4N_S3_vr", "mineral N flux for decomp. of SOIL3", "gN/m^3/s"
+   "SMIN_NH4", "soil mineral NH4", "gN/m^2"
+   "SMIN_NH4_TO_PLANT", "plant uptake of NH4", "gN/m^3/s"
+   "SMIN_NO3", "soil mineral NO3", "gN/m^2"
+
 SMIN_NO3_LEACHED	soil NO3 pool loss to leaching	gN/m^3/s
 SMIN_NO3_MASSDENS	SMIN_NO3_MASSDENS	ugN/cm^3 soil
 SMIN_NO3_RUNOFF	soil NO3 pool loss to runoff	gN/m^3/s
