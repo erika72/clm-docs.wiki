@@ -1430,7 +1430,6 @@ Table 1-3. CLM History Fields
    "QDRAI_PERCH", "perched wt drainage", "mm/s"
    "QDRAI_XS", "saturation excess drainage", "mm/s"
    "QDRIP", "throughfall", "mm/s"
-
    "QFLOOD", "runoff from river flooding", "mm/s"
    "QFLX_DEW_GRND", "ground surface dew formation", "mm H2O/s"
    "QFLX_DEW_SNOW", "surface dew added to snow pacK", "mm H2O/s"
@@ -1449,7 +1448,6 @@ Table 1-3. CLM History Fields
    "QICE_MELT", "ice melt", "mm/s"
    "QINFL", "infiltration", "mm/s"
    "QINTR", "interception", "mm/s"
-
    "QIRRIG", "water added through irrigation", "mm/s"
    "QOVER", "surface runoff", "mm/s"
    "QOVER_LAG", "time-lagged surface runoff for soil columns", "mm/s"
@@ -1473,22 +1471,6 @@ Table 1-3. CLM History Fields
    "Qle", "total evaporation", "W/m^2"
    "Qstor", "storage heat flux (includes snowmelt)", "W/m^2"
    "Qtau", "momentum flux", "kg/m/s^2"
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 RAIN	atmospheric rain	mm/s
