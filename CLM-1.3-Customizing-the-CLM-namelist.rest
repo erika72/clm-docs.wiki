@@ -886,21 +886,7 @@ Table 1-3. CLM History Fields
    "GRESP_STORAGE_TO_XFER", "growth respiration shift storage to transfer", "gC/m^2/s"
    "GRESP_XFER", "growth respiration transfer", "gC/m^2"
    "GROSS_NMIN", "gross rate of N mineralization", "gN/m^2/s"
-   "H2OCAN", "intercepted water", "mm"
-   "H2OSFC", "surface water depth", "mm"
-   "H2OSNO", "snow depth (liquid water)", "mm"
-   "H2OSNO_TOP", "mass of snow in top snow layer", "kg/m2"
-   "H2OSOI", "volumetric soil water (vegetated landunits only)", "mm3/mm3"
-   "HBOT", "canopy bottom", "m"
-   "HC", "heat content of soil/snow/lake", "MJ/m2"
-   "HCSOI", "soil heat content", "MJ/m2"
-   "HEAT_FROM_AC", "sensible heat flux put into canyon due to heat removed from air conditioning", "W/m^2"
-   "HK", "hydraulic conductivity (vegetated landunits only)", "mm/s"
-   "HR", "total heterotrophic respiration", "gC/m^2/s"
-   "HR_vr", "total vertically resolved heterotrophic respiration", "gC/m^3/s"
-   "HTOP", "canopy top", "m"
-   "INIT_GPP", "GPP flux before downregulation", "gC/m^2/s"
-   "INT_SNOW", "accumulated swe (vegetated landunits only)", "mm"
+
 
 
 MEG_Ehsalate	MEGAN flux	kg/m2/sec
