@@ -1471,8 +1471,6 @@ Table 1-3. CLM History Fields
    "Qle", "total evaporation", "W/m^2"
    "Qstor", "storage heat flux (includes snowmelt)", "W/m^2"
    "Qtau", "momentum flux", "kg/m/s^2"
-
-
    "RAIN", "atmospheric rain", "mm/s"
    "RAM1", "aerodynamical resistance", "s/m"
    "RAM_LAKE", "aerodynamic resistance for momentum (lakes only)", "s/m"
@@ -1497,36 +1495,37 @@ Table 1-3. CLM History Fields
    "Rainf", "atmospheric rain", "mm/s"
    "Rnet", "net radiation", "W/m^2"
 
-SABG	solar rad absorbed by ground	W/m^2
-SABG_PEN	Rural solar rad penetrating top soil or snow layer	watt/m^2
-SABV	solar rad absorbed by veg	W/m^2
-SEEDC	pool for seeding new PFTs	gC/m^2
-SEEDN	pool for seeding new PFTs	gN/m^2
-SIF	seasonal inundation factor calculated for sat. CH4 prod. (non-lake)	unitless
-SMINN	soil mineral N	gN/m^3
-SMINN_LEACHED	soil mineral N pool loss to leaching	gN/m^3/s
-SMINN_TO_DENIT_EXCESS	denitrification from excess mineral N pool	gN/m^3/s
-SMINN_TO_DENIT_L1S1	denitrification for decomp. of litter 1to SOIL1	gN/m^2
-SMINN_TO_DENIT_L1S1_vr	denitrification for decomp. of litter 1to SOIL1	gN/m^3
-SMINN_TO_DENIT_L2S1	denitrification for decomp. of litter 2to SOIL1	gN/m^2
-SMINN_TO_DENIT_L2S1_vr	denitrification for decomp. of litter 2to SOIL1	gN/m^3
-SMINN_TO_DENIT_L2S2	denitrification for decomp. of litter 2to SOIL2	gN/m^2
-SMINN_TO_DENIT_L2S2_vr	denitrification for decomp. of litter 2to SOIL2	gN/m^3
-SMINN_TO_DENIT_L3S2	denitrification for decomp. of litter 3to SOIL2	gN/m^2
-SMINN_TO_DENIT_L3S2_vr	denitrification for decomp. of litter 3to SOIL2	gN/m^3
-SMINN_TO_DENIT_L3S3	denitrification for decomp. of litter 3to SOIL3	gN/m^2
-SMINN_TO_DENIT_L3S3_vr	denitrification for decomp. of litter 3to SOIL3	gN/m^3
-SMINN_TO_DENIT_S1S2	denitrification for decomp. of soil 1to SOIL2	gN/m^2
-SMINN_TO_DENIT_S1S2_vr	denitrification for decomp. of soil 1to SOIL2	gN/m^3
-SMINN_TO_DENIT_S1S3	denitrification for decomp. of soil 1to SOIL3	gN/m^2
-SMINN_TO_DENIT_S1S3_vr	denitrification for decomp. of soil 1to SOIL3	gN/m^3
-SMINN_TO_DENIT_S2S1	denitrification for decomp. of soil 2to SOIL1	gN/m^2
-SMINN_TO_DENIT_S2S1_vr	denitrification for decomp. of soil 2to SOIL1	gN/m^3
-SMINN_TO_DENIT_S2S3	denitrification for decomp. of soil 2to SOIL3	gN/m^2
-SMINN_TO_DENIT_S2S3_vr	denitrification for decomp. of soil 2to SOIL3	gN/m^3
-SMINN_TO_DENIT_S3S1	denitrification for decomp. of soil 3to SOIL1	gN/m^2
-SMINN_TO_DENIT_S3S1_vr	denitrification for decomp. of soil 3to SOIL1	gN/m^3
-SMINN_TO_DENIT_S3S4	denitrification for decomp. of soil 3to SOIL4	gN/m^2
+   "SABG", "solar rad absorbed by ground", "W/m^2"
+   "SABG_PEN", "Rural solar rad penetrating top soil or snow layer", "watt/m^2"
+   "SABV", "solar rad absorbed by veg", "W/m^2"
+   "SEEDC", "pool for seeding new PFTs", "gC/m^2"
+   "SEEDN", "pool for seeding new PFTs", "gN/m^2"
+   "SIF", "seasonal inundation factor calculated for sat. CH4 prod. (non-lake)", "unitless"
+   "SMINN", "soil mineral N", "gN/m^3"
+   "SMINN_LEACHED", "soil mineral N pool loss to leaching", "gN/m^3/s"
+   "SMINN_TO_DENIT_EXCESS", "denitrification from excess mineral N pool", "gN/m^3/s"
+   "SMINN_TO_DENIT_L1S1", "denitrification for decomp. of litter 1to SOIL1", "gN/m^2"
+   "SMINN_TO_DENIT_L1S1_vr", "denitrification for decomp. of litter 1to SOIL1", "gN/m^3"
+   "SMINN_TO_DENIT_L2S1", "denitrification for decomp. of litter 2to SOIL1", "gN/m^2"
+   "SMINN_TO_DENIT_L2S1_vr", "denitrification for decomp. of litter 2to SOIL1", "gN/m^3"
+   "SMINN_TO_DENIT_L2S2", "denitrification for decomp. of litter 2to SOIL2", "gN/m^2"
+   "SMINN_TO_DENIT_L2S2_vr", "denitrification for decomp. of litter 2to SOIL2", "gN/m^3"
+   "SMINN_TO_DENIT_L3S2", "denitrification for decomp. of litter 3to SOIL2", "gN/m^2"
+   "SMINN_TO_DENIT_L3S2_vr", "denitrification for decomp. of litter 3to SOIL2", "gN/m^3"
+   "SMINN_TO_DENIT_L3S3", "denitrification for decomp. of litter 3to SOIL3", "gN/m^2"
+   "SMINN_TO_DENIT_L3S3_vr", "denitrification for decomp. of litter 3to SOIL3", "gN/m^3"
+   "SMINN_TO_DENIT_S1S2", "denitrification for decomp. of soil 1to SOIL2", "gN/m^2"
+   "SMINN_TO_DENIT_S1S2_vr", "denitrification for decomp. of soil 1to SOIL2", "gN/m^3"
+   "SMINN_TO_DENIT_S1S3", "denitrification for decomp. of soil 1to SOIL3", "gN/m^2"
+   "SMINN_TO_DENIT_S1S3_vr", "denitrification for decomp. of soil 1to SOIL3", "gN/m^3"
+   "SMINN_TO_DENIT_S2S1", "denitrification for decomp. of soil 2to SOIL1", "gN/m^2"
+   "SMINN_TO_DENIT_S2S1_vr", "enitrification for decomp. of soil 2to SOIL1", "gN/m^3"
+   "SMINN_TO_DENIT_S2S3", "denitrification for decomp. of soil 2to SOIL3", "gN/m^2"
+   "SMINN_TO_DENIT_S2S3_vr", "denitrification for decomp. of soil 2to SOIL3", "gN/m^3"
+   "SMINN_TO_DENIT_S3S1", "denitrification for decomp. of soil 3to SOIL1", "gN/m^2"
+   "SMINN_TO_DENIT_S3S1_vr", "denitrification for decomp. of soil 3to SOIL1", "gN/m^3"
+   "SMINN_TO_DENIT_S3S4", "denitrification for decomp. of soil 3to SOIL4", "gN/m^2"
+
 SMINN_TO_DENIT_S3S4_vr	denitrification for decomp. of soil 3to SOIL4	gN/m^3
 SMINN_TO_DENIT_S4	denitrification for decomp. of soil 4to atmosphere	gN/m^2
 SMINN_TO_DENIT_S4_vr	denitrification for decomp. of soil 4to atmosphere	gN/m^3
