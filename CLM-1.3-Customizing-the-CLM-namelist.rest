@@ -1418,7 +1418,6 @@ Table 1-3. CLM History Fields
    "PROD10N_LOSS", "loss from 10-yr wood product pool", "gN/m^2/s"
    "PRODUCT_CLOSS", "total carbon loss from wood product pools", "gC/m^2/s"
    "PRODUCT_NLOSS", "total N loss from wood product pools", "gN/m^2/s"
-
    "PSNSHA", "shaded leaf photosynthesisvumolCO2/m^2/s"
    "PSNSHADE_TO_CPOOL", "C fixation from shaded canopy", "gC/m^2/s"
    "PSNSUN", "sunlit leaf photosynthesis", "umolCO2/m^2/s"
@@ -1431,6 +1430,26 @@ Table 1-3. CLM History Fields
    "QDRAI_PERCH", "perched wt drainage", "mm/s"
    "QDRAI_XS", "saturation excess drainage", "mm/s"
    "QDRIP", "throughfallvmm/s"
+
+   "QFLOOD", "runoff from river flooding", "mm/s"
+   "QFLX_DEW_GRND", "ground surface dew formation", "mm H2O/s"
+   "QFLX_DEW_SNOW", "surface dew added to snow pacK", "mm H2O/s"
+   "QFLX_EVAP_GRND", "ground surface evaporation", "mm H2O/s"
+   "QFLX_EVAP_TOT", "qflx_evap_soi + qflx_evap_can + qflx_tran_veg", "mm H2O/s"
+   "QFLX_EVAP_VEG", "vegetation evaporation", "mm H2O/s"
+   "QFLX_ICE_DYNBAL", "ice dynamic land cover change conversion runoff flux", "mm/sv
+   "QFLX_LIQ_DYNBAL", "liq dynamic land cover change conversion runoff flux", "mm/s"
+   "QFLX_RAIN_GRND", "rain on ground after interception", "mm H2O/sv
+   "QFLX_SNOW_GRND", "snow on ground after interception", "mm H2O/s"
+   "QFLX_SUB_SNOW", "sublimation rate from snow pack", "mm H2O/s"
+   "QH2OSFC", "surface water runoff", "mm/s"
+   "QICE", "ice growth/melt", "mm/s"
+   "QICE_FORC", "qice forcing sent to GLC", "mm/s"
+   "QICE_FRZ", "ice growth", "mm/s"
+   "QICE_MELT", "ice melt", "mm/s"
+   "QINFL", "infiltration", "mm/s"
+   "QINTR", "interception", "mm/s"
+
 
 
 
