@@ -1405,12 +1405,22 @@ Table 1-3. CLM History Fields
    "POTENTIAL_IMMOB", "potential N immobilization", "gN/m^2/s"
    "POT_F_DENIT", "potential denitrification flux", "gN/m^3/s"
    "POT_F_NIT", "potential nitrification flux", "gN/m^3/s"
-
    "PREV_DAYL", "daylength from previous timestep", "s"
    "PREV_FROOTC_TO_LITTER", "previous timestep froot C litterfall flux", "gC/m^2/s"
    "PREV_LEAFC_TO_LITTER", "previous timestep leaf C litterfall flux", "gC/m^2/s"
    "PROD100C", "100-yr wood product C", "gC/m^2"
    "PROD100C_LOSS", "loss from 100-yr wood product pool", "gC/m^2/s"
+
+   "PROD100N", "100-yr wood product N", "gN/m^2"
+   "PROD100N_LOSS", "loss from 100-yr wood product pool", "gN/m^2/s"
+   "PROD10C", "10-yr wood product C", "gC/m^2"
+   "PROD10C_LOSS", "loss from 10-yr wood product pool", "gC/m^2/s"
+   "PROD10N", "10-yr wood product N", "gN/m^2"
+   "PROD10N_LOSS", "loss from 10-yr wood product pool", "gN/m^2/s"
+   "PRODUCT_CLOSS", "total carbon loss from wood product pools", "gC/m^2/s"
+   "PRODUCT_NLOSS", "total N loss from wood product pools", "gN/m^2/s"
+
+
 
 
 
