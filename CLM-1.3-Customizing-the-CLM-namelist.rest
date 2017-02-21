@@ -1684,7 +1684,6 @@ Table 1-3. CLM History Fields
    "SOMHR", "soil organic matter heterotrophic respiration", "gC/m^2/s"
    "SOM_ADV_COEF", "advection term for vertical SOM translocation", "m/s"
    "SOM_C_LEACHED", "total flux of C from SOM pools due to leaching", "gC/m^2/s"
-
    "SOM_DIFFUS_COEF", "diffusion coefficient for vertical SOM translocation", "m^2/s"
    "SOM_N_LEACHED", "total flux of N from SOM pools due to leaching", "gN/m^2/s"
    "SOYFIXN", "soybean fixation", "gN/m^2/s"
@@ -1716,57 +1715,58 @@ Table 1-3. CLM History Fields
    "TKE1", "top lake level eddy thermal conductivity", "W/(mK)"
    "TLAI", "total projected leaf area index", "none"
 
-TLAKE	lake temperature	K
-TOPO_FORC	topographic height sent to GLC	m
-TOPT	topt coefficient for VOC calc	non
-TOTCOLC	total column carbon, incl veg and cpool	gC/m^2
-TOTCOLCH4	total belowground CH4, (0 for non-lake special landunits)	gC/m2
-TOTCOLN	total column-level N	gN/m^2
-TOTECOSYSC	total ecosystem carbon, incl veg but excl cpool	gC/m^2
-TOTECOSYSN	total ecosystem N	gN/m^2
-TOTFIRE	total ecosystem fire losses	gC/m^2/s
-TOTLITC	total litter carbon	gC/m^2
-TOTLITC_1m	total litter carbon to 1 meter depth	gC/m^2
-TOTLITN	total litter N	gN/m^2
-TOTLITN_1m	total litter N to 1 meter	gN/m^2
-TOTPFTC	total pft-level carbon, including cpool	gC/m^2
-TOTPFTN	total PFT-level nitrogen	gN/m^2
-TOTPRODC	total wood product C	gC/m^2
-TOTPRODN	total wood product N	gN/m^2
-TOTSOMC	total soil organic matter carbon	gC/m^2
-TOTSOMC_1m	total soil organic matter carbon to 1 meter depth	gC/m^2
-TOTSOMN	total soil organic matter N	gN/m^2
-TOTSOMN_1m	total soil organic matter N to 1 meter	gN/m^2
-TOTVEGC	total vegetation carbon, excluding cpool	gC/m^2
-TOTVEGN	total vegetation nitrogen	gN/m^2
-TRAFFICFLUX	sensible heat flux from urban traffic	W/m^2
-TRANSFER_DEADCROOT_GR	dead coarse root growth respiration from storage	gC/m^2/s
-TRANSFER_DEADSTEM_GR	dead stem growth respiration from storage	gC/m^2/s
-TRANSFER_FROOT_GR	fine root growth respiration from storage	gC/m^2/s
-TRANSFER_GR	growth resp for transfer growth displayed in this timestep	gC/m^2/s
-TRANSFER_LEAF_GR	leaf growth respiration from storage	gC/m^2/s
-TRANSFER_LIVECROOT_GR	live coarse root growth respiration from storage	gC/m^2/s
-TRANSFER_LIVESTEM_GR	live stem growth respiration from storage	gC/m^2/s
-TREFMNAV	daily minimum of average 2-m temperature	K
-TREFMNAV_R	Rural daily minimum of average 2-m temperature	K
-TREFMNAV_U	Urban daily minimum of average 2-m temperature	K
-TREFMXAV	daily maximum of average 2-m temperature	K
-TREFMXAV_R	Rural daily maximum of average 2-m temperature	K
-TREFMXAV_U	Urban daily maximum of average 2-m temperature	K
-TSA	2m air temperature	K
-TSAI	total projected stem area index	none
-TSA_R	Rural 2m air temperature	K
-TSA_U	Urban 2m air temperature	K
-TSOI	soil temperature (vegetated landunits only)	K
-TSOI_10CM	soil temperature in top 10cm of soil	K
-TSOI_ICE	soil temperature (ice landunits only)	K
-TSRF_FORC	surface temperature sent to GLC	K
-TV	vegetation temperature	K
-TV24	vegetation temperature (last 24hrs)	K
-TV240	vegetation temperature (last 240hrs)	K
-TWS	total water storage	mm
-T_SCALAR	temperature inhibition of decomposition	unitless
-Tair	atmospheric air temperature	K
+   "TLAKE", "lake temperature", "K"
+   "TOPO_FORC", "topographic height sent to GLC", "m"
+   "TOPT", "topt coefficient for VOC calc", "non"
+   "TOTCOLC", "total column carbon, incl veg and cpool", "gC/m^2"
+   "TOTCOLCH4", "total belowground CH4, (0 for non-lake special landunits)", "gC/m2"
+   "TOTCOLN", "total column-level N", "gN/m^2"
+   "TOTECOSYSC", "total ecosystem carbon, incl veg but excl cpool", "gC/m^2"
+   "TOTECOSYSN", "total ecosystem N", "gN/m^2"
+   "TOTFIRE", "total ecosystem fire losses", "gC/m^2/s"
+   "TOTLITC", "total litter carbon", "gC/m^2"
+   "TOTLITC_1m", "total litter carbon to 1 meter depth", "gC/m^2"
+   "TOTLITN", "total litter N", "gN/m^2"
+   "TOTLITN_1m", "total litter N to 1 meter", "gN/m^2"
+   "TOTPFTC", "total pft-level carbon, including cpool", "gC/m^2"
+   "TOTPFTN", "total PFT-level nitrogen", "gN/m^2"
+   "TOTPRODC", "total wood product C", "gC/m^2"
+   "TOTPRODN", "total wood product N", "gN/m^2"
+   "TOTSOMC", "total soil organic matter carbon", "gC/m^2"
+   "TOTSOMC_1m", "total soil organic matter carbon to 1 meter depth", "gC/m^2"
+   "TOTSOMN", "total soil organic matter N", "gN/m^2"
+   "TOTSOMN_1m", "total soil organic matter N to 1 meter", "gN/m^2"
+   "TOTVEGC", "total vegetation carbon, excluding cpool", "gC/m^2"
+   "TOTVEGN", "total vegetation nitrogen", "gN/m^2"
+   "TRAFFICFLUX", "sensible heat flux from urban traffic", "W/m^2"
+   "TRANSFER_DEADCROOT_GR", "dead coarse root growth respiration from storage", "gC/m^2/s"
+   "TRANSFER_DEADSTEM_GR", "dead stem growth respiration from storage", "gC/m^2/s"
+   "TRANSFER_FROOT_GR", "fine root growth respiration from storage", "gC/m^2/s"
+   "TRANSFER_GR", "growth resp for transfer growth displayed in this timestep", "gC/m^2/s"
+   "TRANSFER_LEAF_GR", "leaf growth respiration from storage", "gC/m^2/s"
+   "TRANSFER_LIVECROOT_GR", "live coarse root growth respiration from storage", "gC/m^2/s"
+   "TRANSFER_LIVESTEM_GR", "live stem growth respiration from storage", "gC/m^2/s"
+   "TREFMNAV", "daily minimum of average 2-m temperature", "K"
+   "TREFMNAV_R", "Rural daily minimum of average 2-m temperature", "K"
+   "TREFMNAV_U", "Urban daily minimum of average 2-m temperature", "K"
+   "TREFMXAV", "daily maximum of average 2-m temperature", "K"
+   "TREFMXAV_R", "Rural daily maximum of average 2-m temperature", "K"
+   "TREFMXAV_U", "Urban daily maximum of average 2-m temperature", "K"
+   "TSA", "2m air temperature", "K"
+   "TSAI", "total projected stem area index", "none"
+   "TSA_R", "Rural 2m air temperature", "K"
+   "TSA_U", "Urban 2m air temperature", "K"
+   "TSOI", "soil temperature (vegetated landunits only)", "K"
+   "TSOI_10CM", "soil temperature in top 10cm of soil", "K"
+   "TSOI_ICE", "soil temperature (ice landunits only)", "K"
+   "TSRF_FORC", "surface temperature sent to GLC", "K"
+   "TV", "vegetation temperature", "K"
+   "TV24", "vegetation temperature (last 24hrs)", "K"
+   "TV240", "vegetation temperature (last 240hrs)", "K"
+   "TWS", "total water storage", "mm"
+   "T_SCALAR", "temperature inhibition of decomposition", "unitless"
+   "Tair", "atmospheric air temperature", "K"
+
 U10	10-m wind	m/s
 U10_DUST	10-m wind for dust model	m/s
 ULRAD	upward longwave radiation above the canopy	W/m^2
