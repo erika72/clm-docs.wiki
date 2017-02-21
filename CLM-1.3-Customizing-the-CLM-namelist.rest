@@ -33,7 +33,7 @@ Table 1-3. CLM History Fields
 
 .. csv-table:: 
    :header: "Name", "Long-name", "Units"
-   :widths: 35, 30, 10
+   :widths: 35, 25, 10
 
    "A10TMIN", "10-day running mean of min 2-m temperature", "K"
    "A5TMIN", "5-day running mean of min 2-m temperature", "K"
@@ -1294,7 +1294,6 @@ Table 1-3. CLM History Fields
    "M_LIVECROOTN_STORAGE_TO_LITTER", "live coarse root N storage mortality", "gN/m^2/s"
    "M_LIVECROOTN_TO_FIRE", "live coarse root N fire loss", "gN/m^2/s"
    "M_LIVECROOTN_TO_LITTER", "live coarse root N mortality", "gN/m^2/s"
-
    "M_LIVECROOTN_XFER_TO_FIRE", "live coarse root N transfer fire loss", "gN/m^2/s"
    "M_LIVECROOTN_XFER_TO_LITTER", "live coarse root N transfer mortality", "gN/m^2/s"
    "M_LIVEROOTC_STORAGE_TO_FIRE", "live root C storage fire loss", "gC/m^2/s"
@@ -1343,66 +1342,67 @@ Table 1-3. CLM History Fields
    "M_atmosphereN_TNDNCY_VERT_TRANSPORT", " ", gN/m^2"
    "M_atmosphereN_TO_LEACHING", " ", gN/m^2"
 
-NBP	net biome production, includes fire, landuse, and harvest flux, positive for sink	gC/m^2/s
-NDEPLOY	total N deployed in new growth	gN/m^2/s
-NDEP_PROF	profile for atmospheric N deposition	1/m
-NDEP_TO_SMINN	atmospheric N deposition to soil mineral N	gN/m^2/s
-NEE	net ecosystem exchange of carbon, includes fire, landuse, harvest, and hrv_xsmrpool flux, positive for source	gC/m^2/s
-NEM	Gridcell net adjustment to NEE passed to atm. for methane production	gC/m2/s
-NEP	net ecosystem production, excludes fire, landuse, and harvest flux, positive for sink	gC/m^2/s
-NET_NMIN	net rate of N mineralization	gN/m^2/s
-NFIRE	timestep fire counts valid only in Reg.C	counts/km2/timestep
-NFIXATION_PROF	profile for biological N fixation	1/m
-NFIX_TO_SMINN	symbiotic/asymbiotic N fixation to soil mineral N	gN/m^2/s
-NPOOL	temporary plant N pool	gN/m^2
-NPOOL_TO_DEADCROOTN	allocation to dead coarse root N	gN/m^2/s
-NPOOL_TO_DEADCROOTN_STORAGE	allocation to dead coarse root N storage	gN/m^2/s
-NPOOL_TO_DEADSTEMN	allocation to dead stem N	gN/m^2/s
-NPOOL_TO_DEADSTEMN_STORAGE	allocation to dead stem N storage	gN/m^2/s
-NPOOL_TO_FROOTN	allocation to fine root N	gN/m^2/s
-NPOOL_TO_FROOTN_STORAGE	allocation to fine root N storage	gN/m^2/s
-NPOOL_TO_LEAFN	allocation to leaf N	gN/m^2/s
-NPOOL_TO_LEAFN_STORAGE	allocation to leaf N storage	gN/m^2/s
-NPOOL_TO_LIVECROOTN	allocation to live coarse root N	gN/m^2/s
-NPOOL_TO_LIVECROOTN_STORAGE	allocation to live coarse root N storage	gN/m^2/s
-NPOOL_TO_LIVESTEMN	allocation to live stem N	gN/m^2/s
-NPOOL_TO_LIVESTEMN_STORAGE	allocation to live stem N storage	gN/m^2/s
-NPP	net primary production	gC/m^2/s
-N_ALLOMETRY	N allocation index	none
-O2STRESS_SAT	Ratio of oxygen available to demanded for non-inundated area	unitless
-O2STRESS_UNSAT	Ratio of oxygen available to demanded for inundated / lake area	unitless
-O2_AERE_DEPTH_SAT	O2 aerenchyma diffusion into soil for inundated / lake area	mol/m3/s
-O2_AERE_DEPTH_UNSAT	O2 aerenchyma diffusion into soil for non-inundated area	mol/m3/s
-O2_DECOMP_DEPTH_SAT	O2 consumption from HR and AR for inundated / lake area	mol/m3/s
-O2_DECOMP_DEPTH_UNSAT	O2 consumption from HR and AR for non-inundated area	mol/m3/s
-OCDEP	total OC deposition (dry+wet) from atmosphere	kg/m^2/s
-OFFSET_COUNTER	offset days counter	days
-OFFSET_FDD	offset freezing degree days counter	C degree-days
-OFFSET_FLAG	offset flag	none
-OFFSET_SWI	offset soil water index	none
-ONSET_COUNTER	onset days counter	days
-ONSET_FDD	onset freezing degree days counter	C degree-days
-ONSET_FLAG	onset flag	none
-ONSET_GDD	onset growing degree days	C degree-days
-ONSET_GDDFLAG	onset flag for growing degree day sum	none
-ONSET_SWI	onset soil water index	none
-O_SCALAR	fraction by which decomposition is reduced due to anoxia	unitless
-PAR240_shade	shade PAR (240 hrs)	umol/m2/s
-PAR240_sun	sunlit PAR (240 hrs)	umol/m2/s
-PAR24_shade	shade PAR (24 hrs)	umol/m2/s
-PAR24_sun	sunlit PAR (24 hrs)	umol/m2/s
-PARVEGLN	absorbed par by vegetation at local noon	W/m^2
-PAR_shade	shade PAR	umol/m2/s
-PAR_sun	sunlit PAR	umol/m2/s
-PBOT	atmospheric pressure	Pa
-PCH4	atmospheric partial pressure of CH4	Pa
-PCO2	atmospheric partial pressure of CO2	Pa
-PFT_CTRUNC	pft-level sink for C truncation	gC/m^2
-PFT_FIRE_CLOSS	total pft-level fire C loss for non-peat fires outside land-type converted region	gC/m^2/s
-PFT_FIRE_NLOSS	total pft-level fire N loss	gN/m^2/s
-PFT_NTRUNC	pft-level sink for N truncation	gN/m^2
-PLANT_CALLOC	total allocated C flux	gC/m^2/s
-PLANT_NALLOC	total allocated N flux	gN/m^2/s
+   "NBP", "net biome production, includes fire, landuse, and harvest flux, positive for sink", "gC/m^2/s"
+   "NDEPLOY", "total N deployed in new growth", "gN/m^2/s"
+   "NDEP_PROF", "profile for atmospheric N deposition", "1/m"
+   "NDEP_TO_SMINN", "atmospheric N deposition to soil mineral N", "gN/m^2/s"
+   "NEE", "net ecosystem exchange of carbon, includes fire, landuse, harvest, and hrv_xsmrpool flux, positive for source", "gC/m^2/s"
+   "NEM", "Gridcell net adjustment to NEE passed to atm. for methane production", "gC/m2/s"
+   "NEP", "net ecosystem production, excludes fire, landuse, and harvest flux, positive for sink", "gC/m^2/s"
+   "NET_NMIN", "net rate of N mineralization", "gN/m^2/s"
+   "NFIRE", "timestep fire counts valid only in Reg.C", "counts/km2/timestep"
+   "NFIXATION_PROF", "profile for biological N fixation", "1/m"
+   "NFIX_TO_SMINN", "symbiotic/asymbiotic N fixation to soil mineral N", "gN/m^2/s"
+   "NPOOL", "temporary plant N pool", "gN/m^2"
+   "NPOOL_TO_DEADCROOTN", "allocation to dead coarse root N", "gN/m^2/s"
+   "NPOOL_TO_DEADCROOTN", "STORAGE	allocation to dead coarse root N storage", "gN/m^2/s"
+   "NPOOL_TO_DEADSTEMN", "allocation to dead stem N", "gN/m^2/s"
+   "NPOOL_TO_DEADSTEMN_STORAGE", "allocation to dead stem N storage", "gN/m^2/s"
+   "NPOOL_TO_FROOTN", "allocation to fine root N", "gN/m^2/s"
+   "NPOOL_TO_FROOTN_STORAGE", "allocation to fine root N storage", "gN/m^2/s"
+   "NPOOL_TO_LEAFN", "allocation to leaf N", "gN/m^2/s"
+   "NPOOL_TO_LEAFN_STORAGE", "allocation to leaf N storage", "gN/m^2/s"
+   "NPOOL_TO_LIVECROOTN", "allocation to live coarse root N", "gN/m^2/s"
+   "NPOOL_TO_LIVECROOTN_STORAGE", "allocation to live coarse root N storage", "gN/m^2/s"
+   "NPOOL_TO_LIVESTEMN", "allocation to live stem N", "gN/m^2/s"
+   "NPOOL_TO_LIVESTEMN_STORAGE", "allocation to live stem N storage", "gN/m^2/s"
+   "NPP", "net primary production", "gC/m^2/s"
+   "N_ALLOMETRY", "N allocation index", "none"
+   "O2STRESS_SAT", "Ratio of oxygen available to demanded for non-inundated area", "unitless"
+   "O2STRESS_UNSAT", "Ratio of oxygen available to demanded for inundated / lake area", "unitless"
+   "O2_AERE_DEPTH_SAT", "O2 aerenchyma diffusion into soil for inundated / lake area", "mol/m3/s"
+   "O2_AERE_DEPTH_UNSAT", "O2 aerenchyma diffusion into soil for non-inundated area", "mol/m3/s"
+   "O2_DECOMP_DEPTH_SAT", "O2 consumption from HR and AR for inundated / lake area", "mol/m3/s"
+   "O2_DECOMP_DEPTH_UNSAT", "O2 consumption from HR and AR for non-inundated area", "mol/m3/s"
+   "OCDEP", "total OC deposition (dry+wet) from atmosphere", "kg/m^2/s"
+   "OFFSET_COUNTER", "offset days counter", "days"
+   "OFFSET_FDD", "offset freezing degree days counter", "C degree-days"
+   "OFFSET_FLAG", "offset flag", "none"
+   "OFFSET_SWI", "offset soil water index", "none"
+   "ONSET_COUNTER", "onset days counter", "days"
+   "ONSET_FDD", "onset freezing degree days counter", "C degree-days"
+   "ONSET_FLAG", "onset flag", "none"
+   "ONSET_GDD", "onset growing degree days", "C degree-days"
+   "ONSET_GDDFLAG", "onset flag for growing degree day sum", "none"
+   "ONSET_SWI", "onset soil water index", "none"
+   "O_SCALAR", "fraction by which decomposition is reduced due to anoxia", "unitless"
+   "PAR240_shade", "shade PAR (240 hrs)", "umol/m2/s"
+   "PAR240_sun", "sunlit PAR (240 hrs)", "umol/m2/s"
+   "PAR24_shade", "shade PAR (24 hrs)", "umol/m2/s"
+   "PAR24_sun", "sunlit PAR (24 hrs)", "umol/m2/s"
+   "PARVEGLN", "absorbed par by vegetation at local noon", "W/m^2"
+   "PAR_shade", "shade PAR", "umol/m2/s"
+   "PAR_sun", "sunlit PAR", "umol/m2/s"
+   "PBOT", "atmospheric pressure", "Pa"
+   "PCH4", "atmospheric partial pressure of CH4", "Pa"
+   "PCO2", "atmospheric partial pressure of CO2", "Pa"
+   "PFT_CTRUNC", "pft-level sink for C truncation", "gC/m^2"
+   "PFT_FIRE_CLOSS", "total pft-level fire C loss for non-peat fires outside land-type converted region", "gC/m^2/s"
+   "PFT_FIRE_NLOSS", "total pft-level fire N loss", "gN/m^2/s"
+   "PFT_NTRUNC", "pft-level sink for N truncation", "gN/m^2"
+   "PLANT_CALLOC", "total allocated C flux", "gC/m^2/s"
+   "PLANT_NALLOC", "total allocated N flux", "gN/m^2/s"
+
 PLANT_NDEMAND	N flux required to support initial GPP	gN/m^2/s
 POTENTIAL_IMMOB	potential N immobilization	gN/m^2/s
 POT_F_DENIT	potential denitrification flux	gN/m^3/s
