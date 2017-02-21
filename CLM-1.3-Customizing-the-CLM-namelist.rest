@@ -1624,7 +1624,6 @@ Table 1-3. CLM History Fields
    "SOIL2C_activelayer", "SOIL2 C in active layer", "gC/m^2"
    "SOIL2C_vr", "SOIL2 C (vertically resolved)", "gC/m^3"
    "SOIL2N", "SOIL2 C", "gN/m^2"
-
    "SOIL2N_1m", "SOIL2 N to 1 meter", "gN/m^2"
    "SOIL2N_30cm", "SOIL2 N to 30 cm", "gN/m^2"
    "SOIL2N_TO_SOIL1N", "decomp of soil 2 N to soil 1 N", "gN/m^2/s"
@@ -1686,36 +1685,37 @@ Table 1-3. CLM History Fields
    "SOM_ADV_COEF", "advection term for vertical SOM translocation", "m/s"
    "SOM_C_LEACHED", "total flux of C from SOM pools due to leaching", "gC/m^2/s"
 
-SOM_DIFFUS_COEF	diffusion coefficient for vertical SOM translocation	m^2/s
-SOM_N_LEACHED	total flux of N from SOM pools due to leaching	gN/m^2/s
-SOYFIXN	soybean fixation	gN/m^2/s
-SOYFIXN_TO_SMINN	Soybean fixation to soil mineral N	gN/m^2/s
-SR	total soil respiration (HR + root resp)	gC/m^2/s
-STEM_PROF	profile for litter C and N inputs from stems	1/m
-STORAGE_GR	growth resp for growth sent to storage for later display	gC/m^2/s
-STORVEGC	stored vegetation carbon, excluding cpool	gC/m^2
-STORVEGN	stored vegetation nitrogen	gN/m^2
-SUPPLEMENT_TO_SMINN	supplemental N supply	gN/m^2/s
-SWdown	atmospheric incident solar radiation	W/m^2
-SWup	upwelling shortwave radiation	W/m^2
-SoilAlpha	factor limiting ground evap	unitless
-SoilAlpha_U	urban factor limiting ground evap	unitless
-T10	10-day running mean of 2-m temperature	K
-TAUX	zonal surface stress	kg/m/s^2
-TAUY	meridional surface stress	kg/m/s^2
-TBOT	atmospheric air temperature	K
-TBUILD	internal urban building temperature	K
-TDA	daily average 2-m temperature	K
-TEMPAVG_T2M	temporary average 2m air temperature	K
-TEMPMAX_RETRANSN	temporary annual max of retranslocated N pool	gN/m^2
-TEMPSUM_POTENTIAL_GPP	temporary annual sum of potential GPP	gC/m^2/yr
-TG	ground temperature	K
-TG_R	Rural ground temperature	K
-TG_U	Urban ground temperature	K
-TH2OSFC	surface water temperature	K
-THBOT	atmospheric air potential temperature	K
-TKE1	top lake level eddy thermal conductivity	W/(mK)
-TLAI	total projected leaf area index	none
+   "SOM_DIFFUS_COEF", "diffusion coefficient for vertical SOM translocation", "m^2/s"
+   "SOM_N_LEACHED", "total flux of N from SOM pools due to leaching", "gN/m^2/s"
+   "SOYFIXN", "soybean fixation", "gN/m^2/s"
+   "SOYFIXN_TO_SMINN", "oybean fixation to soil mineral N", "gN/m^2/s"
+   "SR", "total soil respiration (HR + root resp)", "gC/m^2/s"
+   "STEM_PROF", "profile for litter C and N inputs from stems", "1/m"
+   "STORAGE_GR", "growth resp for growth sent to storage for later display", "gC/m^2/s"
+   "STORVEGC", "stored vegetation carbon, excluding cpool", "gC/m^2"
+   "STORVEGN", "stored vegetation nitrogen", "gN/m^2"
+   "SUPPLEMENT_TO_SMINN", "supplemental N supply", "gN/m^2/s"
+   "SWdown", "atmospheric incident solar radiation", "W/m^2"
+   "SWup", "upwelling shortwave radiation", "W/m^2"
+   "SoilAlpha", "factor limiting ground evap", "unitless"
+   "SoilAlpha_U", "urban factor limiting ground evap", "unitless"
+   "T10", "10-day running mean of 2-m temperature", "K"
+   "TAUX", "zonal surface stress", "kg/m/s^2"
+   "TAUY", "meridional surface stress", "kg/m/s^2"
+   "TBOT", "atmospheric air temperature", "K"
+   "TBUILD", "internal urban building temperature", "K"
+   "TDA", "daily average 2-m temperature", "K"
+   "TEMPAVG_T2M", "temporary average 2m air temperature", "K"
+   "TEMPMAX_RETRANSN", "temporary annual max of retranslocated N pool", "gN/m^2"
+   "TEMPSUM_POTENTIAL_GPP", "temporary annual sum of potential GPP", "gC/m^2/yr"
+   "TG", "ground temperature", "K"
+   "TG_R", "Rural ground temperature", "K"
+   "TG_U", "Urban ground temperature", "K"
+   "TH2OSFC", "surface water temperature", "K"
+   "THBOT", "atmospheric air potential temperature", "K"
+   "TKE1", "top lake level eddy thermal conductivity", "W/(mK)"
+   "TLAI", "total projected leaf area index", "none"
+
 TLAKE	lake temperature	K
 TOPO_FORC	topographic height sent to GLC	m
 TOPT	topt coefficient for VOC calc	non
