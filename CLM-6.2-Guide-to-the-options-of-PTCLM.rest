@@ -56,7 +56,6 @@ See `the Section called Managing Your Own Data-files in Chapter 3 <CLM-URL>`_ fo
    a. PTCLM names your case based on your input  
       PTCLM1 names you case based on the input you give to it.
 
-
    b. PTCLM creates datasets for you
       It will populate $MYCSMDATA with new datasets it creates using the CLM tools.
 
