@@ -95,8 +95,7 @@ Next we discuss the setup and run-time options, dividing them up into setup, ini
 
 Configure options include:
 
-c MYCOMPSET, --compset=MYCOMPSET
-
+- c MYCOMPSET, --compset=MYCOMPSET
 - --caseidprefix=MYCASEID
 - --cesm_root=BASE_CESM
 - --namelist=NAMELIST
