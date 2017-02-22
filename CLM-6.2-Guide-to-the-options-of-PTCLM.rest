@@ -129,6 +129,7 @@ Configure options include:
 EXAMPLE
 -------
 AmeriFlux
+
 Fluxnet-Canada
 
 The EXAMPLE is the group used by default and ONLY includes the US-UMB site as that is the only site we have data provided for. The other two site groups include the site information for all of both the AmeriFlux and Fluxnet-Canada sites. You can use the "sitegroupname" option to use one of the other lists, or you can create your own lists using the EXAMPLE file as an example. Your list of sites could be real world locations or could be theoretical "virtual" sites given to exercise CLM on differing biomes for example. Note, see `the Section called Converting AmeriFlux Data for use by PTCLM <CLM-URL>`_ with permission information to use the US-UMB data.
@@ -139,11 +140,10 @@ The EXAMPLE is the group used by default and ONLY includes the US-UMB site as th
 --QIAN_tower_yrs
   This option is used with the "useQIAN" option to set the years to cycle over for the Qian data. In this case Qian atmospheric forcing will be used, but the simulation will run over the same years that tower site is available for this site.
 
-
 IC options include:
 
---coldstart
---finidat=FINIDAT
+- --coldstart
+- --finidat=FINIDAT
 
 The coldstart option says to startup with OUT an initial condition file, while the finidat option explicitly gives the initial condition file to use. Obviously, the coldstart and finidat options can NOT be used together.
 
@@ -155,11 +155,11 @@ The coldstart option says to startup with OUT an initial condition file, while t
 
 Run-time options include:
 
---debug
---run_n=MYRUN_N
---run_units=MYRUN_UNITS
---stdurbpt
---debug
+- --debug
+- --run_n=MYRUN_N
+- --run_units=MYRUN_UNITS
+- --stdurbpt
+- --debug
 
 This option tells PTCLM to echo what it would do if it were run, but NOT actually run anything. So it will show you the dataset creation commands it would use. It does however, run **create_newcase**, but then it only displays the **xmlchange** commands and changes that it would do. Also note that if you give the "--rmold" option it won't delete the case directory beforehand. Primarily this is intended for debugging the operation of PTCLM.
 
@@ -174,10 +174,10 @@ This option tells PTCLM to echo what it would do if it were run, but NOT actuall
 
 Lastly we discuss the dataset generation options. The dataset generation options are:
 
---pftgrid
---soilgrid
---nopointdata
---owritesrfaer
+- --pftgrid
+- --soilgrid
+- --nopointdata
+- --owritesrfaer
 
 The options that with a "grid" suffix all mean to create datasets using the global gridded information rather than using the site specific point data. By default the site specific point data is used. The "nopointdata" and "owritesrfaer" options have to do with file creation.
 
@@ -191,7 +191,7 @@ This option must NOT be used when you you are using a site that is a supported s
 --soilgrid
   This option says to use the soil values provided on the global dataset rather than using the specific site based values from the PTCLM_sitedata/*_soildata.txt file when creating the surface dataset.
 
-This option must NOT be used when you you are using a site that is a supported single point dataset.
+  This option must NOT be used when you you are using a site that is a supported single point dataset.
 
 --nopointdata
   This option says to NOT create any input datasets -- assume this step has already been done. If datasets weren't already created, your case will fail when you try to run it. In general the first time you run PTCLM for a new site you want it to generate new datasets, but the next time and future times you want to use this option so that it doesn't waste a lot of time rebuilding datasets over again.
