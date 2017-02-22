@@ -96,14 +96,23 @@ Next we discuss the setup and run-time options, dividing them up into setup, ini
 Configure options include:
 
 c MYCOMPSET, --compset=MYCOMPSET
+
 --caseidprefix=MYCASEID
+
 --cesm_root=BASE_CESM
+
 --namelist=NAMELIST
+
 --rmold
+
 --scratchroot=SCRATCHROOT
+
 --sitegroupname=SITEGROUP
+
 --QIAN_tower_yrs
+
 --useQIAN
+
 --compset
 
 The "-c" option is the most commonly used option after the required options, as it specifies the CESM scripts component set to use with PTCLM1. The default compset is the "ICN" compset with CN on for present day conditions.
