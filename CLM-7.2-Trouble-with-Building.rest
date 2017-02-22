@@ -1,0 +1,16 @@
+
+Here's an example of running the build for a case and having it fail in the land model build. As you can see it lists which model component is being built and the build log for that component.
+
+
+ CCSM BUILDEXE SCRIPT STARTING
+ - Build Libraries: mct pio csm_share 
+Sat Jun 19 21:21:19 MDT 2010 /ptmp/erik/test_build/mct/mct.bldlog.100619-212107
+Sat Jun 19 21:22:18 MDT 2010 /ptmp/erik/test_build/pio/pio.bldlog.100619-212107
+Sat Jun 19 21:23:18 MDT 2010
+/ptmp/erik/test_build/csm_share/csm_share.bldlog.100619-212107
+Sat Jun 19 21:24:00 MDT 2010 /ptmp/erik/test_build/run/cpl.bldlog.100619-212107
+Sat Jun 19 21:24:00 MDT 2010 /ptmp/erik/test_build/run/atm.bldlog.100619-212107
+Sat Jun 19 21:24:06 MDT 2010 /ptmp/erik/test_build/run/lnd.bldlog.100619-212107
+ERROR: clm.buildexe.csh failed, see /ptmp/erik/test_build/run/lnd.bldlog.100619-212107
+ERROR: cat /ptmp/erik/test_build/run/lnd.bldlog.100619-212107
+You can then examine the build log that failed and see what went wrong. Most compilers will give the full filepath and line number for the file that filed to compile.
