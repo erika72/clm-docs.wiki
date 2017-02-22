@@ -40,7 +40,7 @@ Then setup, build and run normally.
 
 Then to run for the urban Mexico City Mexico test site that also has atmosphere forcing data, but to run it with the Qian forcing data, but over the period for which it's own forcing data is provided do the following:
 
-Example 5-2. Ex. of running CLM over the single-point of Mexicocity Mexico with the default Qian atmosphere data forcing.
+Example 5-2. Example of running CLM over the single-point of Mexicocity Mexico with the default Qian atmosphere data forcing.
 -------------------------------------------------------------------------------------------------------------------------
 
 ```
@@ -76,7 +76,7 @@ When running with datasets that have their own atmospheric forcing you need to b
 
 In the example below we will show how to do this for the Vancouver, Canada point.
 
-Example 5-3. Ex. of running CLM over the single-point of Vancouver Canada with supplied atmospheric forcing data for Vancouver.
+Example 5-3. Example of running CLM over the single-point of Vancouver Canada with supplied atmospheric forcing data for Vancouver.
 ------------------------------------------------------------------------------------------------------------------------- 
 
 ```
