@@ -53,7 +53,6 @@ See `the Section called Managing Your Own Data-files in Chapter 3 <CLM-URL>`_ fo
 
 3. Run PTCLM
    Next you actually run PTCLM1 which does the different things listed below:
-
    a. PTCLM names your case based on your input  
       PTCLM1 names you case based on the input you give to it.
 
