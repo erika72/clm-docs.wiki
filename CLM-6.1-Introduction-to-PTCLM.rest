@@ -1,13 +1,13 @@
-
 To get help on PTCLM1.110726 use the "--help" option as follows.
 
-
+```
 > cd scripts/ccsm_utils/Tools/lnd/clm/PTCLM
 > ./PTCLM.py --help
+```
 
 The output to the above command is as follows:
 
-
+```
 Usage: PTCLM.py [options] -d inputdatadir -m machine -s sitename
 
 Python script to create cases to run single point simulations with tower site data.
@@ -75,13 +75,14 @@ Options:
 
   Main Script Version Id: $Id: PTCLM.py 47576 2013-05-29 19:11:16Z erik $ Scripts URL: $HeadURL:  \ 
    https://svn-ccsm-models.cgd.ucar.edu/PTCLM/trunk_tags/PTCLM1_130529/PTCLM.py $:
+```
 
-
-Here we give a simple example of using PTCLM1 for a straightforward case of running at the US-UMB Fluxnet site on yellowstone where we already have the meteorology data on the machine. Note, see the Section called Converting AmeriFlux Data for use by PTCLM for permission information to use this data.
+Here we give a simple example of using PTCLM1 for a straightforward case of running at the US-UMB Fluxnet site on yellowstone where we already have the meteorology data on the machine. Note, see `the Section called Converting AmeriFlux Data for use by PTCLM <CLM-URL>`_ for permission information to use this data.
 
 Example 6-1. Example of running PTCLM1 for US-UMB on yellowstone
+----------------------------------------------------------------
 
-
+```
 > setenv CSMDATA   $CESMDATAROOT/inputdata
 > setenv MYCSMDATA $HOME/inputdata
 > setenv SITE      US-UMB
@@ -107,3 +108,4 @@ Example 6-1. Example of running PTCLM1 for US-UMB on yellowstone
 # aerosol and Nitrogen deposition files rather than site-specific ones.
 > cd ../../../../../$MYCASE
 # Finally setup, build, and run the case as normal
+```
