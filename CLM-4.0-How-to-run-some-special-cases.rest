@@ -1,0 +1,38 @@
+- `Running with the prognostic crop model on <CLM-URL>`_
+- `Running with the irrigation model on (for CLM4.0) <CLM-URL>`_
+- `Spinning up the Satellite Phenology Model (CLMSP spinup) <CLM-URL>`_
+- `Spinning up the CLM4.5 biogeochemistry (CLMBGC spinup) <CLM-URL>`_
+- `Spinning up the CLM4.0 biogeochemistry Carbon-Nitrogen Model (CN spinup) <CLM-URL>`_
+- `Spinning up the CLM4.0 Carbon-Nitrogen Dynamic Global Vegetation Model (CNDV spinup) <CLM-URL>`_
+- `Running with MOAR data as atmospheric forcing to spinup the model <CLM-URL>`_
+- `Running with your own previous simulation as atmospheric forcing to spinup the model <CLM-URL>`_
+- `Running stand-alone CLM with transient historical CO2 concentration <CLM-URL>`_
+
+In this chapter we describe how to run some special cases that take more than one step to do. The straightforward cases have compsets and/or build-namelist use-cases setup for them or require simple editing of a single-case. All of the cases here require you to do at least two simulations with different configurations, or require more complex editing of the case (changing the streams files).
+
+
+The nine cases we will describe are:
+
+Running with the prognostic crop model on
+
+Running with the irrigation model on
+
+Spinning up the Satellite Phenology Model (CLMSP spinup)
+
+Spinning up the CLM4.5 biogeochemistry Model (CLMBGC spinup)
+
+Spinning up the biogeochemistry Carbon-Nitrogen Model (CN spinup)
+
+Spinning up the Carbon-Nitrogen Dynamic Global Vegetation Model (CNDV spinup)
+
+Running with MOAR data as atmospheric forcing to spinup the model
+
+Running with your own previous simulation as atmospheric forcing to spinup the model
+
+Doing perturbation error growth tests
+
+Running stand-alone CLM with transient historical CO2 concentration
+
+Caution
+
+The cases in this chapter are more sophisticated and require more technical knowledge and skill than cases in previous chapters. The user should be very familiar with doing simple cases before moving onto the cases described here.
