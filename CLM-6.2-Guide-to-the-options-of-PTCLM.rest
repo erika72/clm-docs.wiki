@@ -98,19 +98,12 @@ Configure options include:
 c MYCOMPSET, --compset=MYCOMPSET
 
 --caseidprefix=MYCASEID
-
 --cesm_root=BASE_CESM
-
 --namelist=NAMELIST
-
 --rmold
-
 --scratchroot=SCRATCHROOT
-
 --sitegroupname=SITEGROUP
-
 --QIAN_tower_yrs
-
 --useQIAN
 
 --compset
