@@ -1,31 +1,35 @@
-
 Tracking down problems while the model is running is much more difficult to do than setup or build problems. In this section we will give some suggestions on how to find run time problems. Below we show the log file results of a job that aborted while running.
 
-
+```
  CCSM PRESTAGE SCRIPT HAS FINISHED SUCCESSFULLY
 Sun Jun 20 18:24:06 MDT 2010 -- CSM EXECUTION BEGINS HERE
 Sun Jun 20 18:24:35 MDT 2010 -- CSM EXECUTION HAS FINISHED
 Model did not complete - see /ptmp/erik/test_run/run/cpl.log.100620-182358
-In the next section we will talk about using the different log files to track down problems, and find out where the problem is coming from. In the section after that we give some general advice on debugging problems and some suggestions on ideas that may be helpful to track the problem down. Some of the examples below are from the models/lnd/clm/doc/KnownBugs file.
-Tracking Problems by Querying Log Files
+```
 
+In the next section we will talk about using the different log files to track down problems, and find out where the problem is coming from. In the section after that we give some general advice on debugging problems and some suggestions on ideas that may be helpful to track the problem down. Some of the examples below are from the `models/lnd/clm/doc/KnownBugs <CLM-URL>`_ file.
+
+---------------------------------------
+Tracking Problems by Querying Log Files
+---------------------------------------
 
 The first thing to do when tracking down problems is to query the different log files to see if you can discover where the problem occurs, and any error messages about it. It's important to figure out if the problem comes in at initialization or in the run phase of the model, and in which model component the problem happens. There are different log files for the different major components, and they all end with the date and time in YYMMDD-HHMMSS format (2-digit: year, month, day, hour minute and second). When the model runs to completion the log files will be copied to the logs directory in the script directory, but when the model fails they will remain in the run directory. Here's an example list of log files from an "I" case where the model dies in the land model initialization. For "I" cases the sea-ice and ocean components are just stubs and don't create log files (and unless running with the active land-ice model "glc" log files won't be created either).
 
-
+```
 atm.log.100620-182358
 cesm.log.100620-182358
 cpl.log.100620-182358
 lnd.log.100620-182358
-The coupler log file
+```
 
+The coupler log file
+--------------------
 
 The first log file to check is the coupler log file so that you can see where the model dies and which model component it fails in. When the model dies at initialization the last model component listed is the component that failed.
 
-
 Example of a case that fails in the CLM land model initialization.
 
-
+```
 (seq_timemgr_clockPrint)     Prev Time   = 00001201   00000
 (seq_timemgr_clockPrint)     Next Time   = 99991201   00000
 (seq_timemgr_clockPrint)     Intervl yms =     9999       0           0
@@ -33,12 +37,14 @@ Example of a case that fails in the CLM land model initialization.
 (seq_mct_drv) : Initialize each component: atm, lnd, ocn, and ice
 (seq_mct_drv) : Initialize atm component
 (seq_mct_drv) : Initialize lnd component
-The cesm log file
+```
 
+The cesm log file
+-----------------
 
 The cesm log files are to some extent the "garbage collection" of log output. The CLM sends it's output from it's master processor, but sends other output and possibly errors to the cesm log file. Because, of this, often error messages are somewhere in the cesm log file. However, since there is so much other output it may be difficult to find. For example, here is some output from an older version of CESM (CESM1.0.2) where the RTM river routing file (before it was converted to NetCDF) was not provided and the error on the open statement for the file was embedded near the end of the cesm log file.
 
-
+```
 NODE#  NAME
 (    0)  be1105en.ucar.edu
 "/gpfs/proj2/fis/cgd/home/erik/clm_trunk/models/lnd/clm/src/riverroute/RtmMod.F90", line
@@ -52,19 +58,19 @@ Running: ./cesm.exe
 Please wait...
 
 Memory usage for   ./cesm.exe (task #   0) is:      51696 KB. Exit status: 1. Signal: 0
+```
+
 Although the example is from an earlier version of the model it still serves to illustrate finding problems from the cesm log file.
 
-When working with the cesm log file, for a run-time problem, you will need to be able to separate it's output into three categories: pre-crash, crash, and post-crash. The pre-crash section is everything that is normal output for good operation of the model. The crash section is the section where the model dies and reports on the actual problem. the post-crash section is the cleanup and finalization after the model dies. The most important part of this of course is the crash section. The tricky part is distinguishing it from the other sections. Also because the cesm log file most likely has duplicated output from multiple processors it is even more difficult to distinguish the different sections and to some extent the sections may be intertwined, as different processors reach the different sections at different times. Because, of this reducing the number of processors for your simulation may help you sort out the output in the file (see the Section called Run with a smaller set of processors). Also much of the output from the cesm log file are system level information having to do with MPI multiprocessing. Usually you can ignore this information, but it makes it more difficult to trudge through.
-
+When working with the cesm log file, for a run-time problem, you will need to be able to separate it's output into three categories: pre-crash, crash, and post-crash. The pre-crash section is everything that is normal output for good operation of the model. The crash section is the section where the model dies and reports on the actual problem. the post-crash section is the cleanup and finalization after the model dies. The most important part of this of course is the crash section. The tricky part is distinguishing it from the other sections. Also because the cesm log file most likely has duplicated output from multiple processors it is even more difficult to distinguish the different sections and to some extent the sections may be intertwined, as different processors reach the different sections at different times. Because, of this reducing the number of processors for your simulation may help you sort out the output in the file (see `the Section called Run with a smaller set of processors <CLM-URL>`_). Also much of the output from the cesm log file are system level information having to do with MPI multiprocessing. Usually you can ignore this information, but it makes it more difficult to trudge through.
 
 Sometimes the cesm log file is the ONLY file available, because the model terminates early in initialization. In this case understanding the output in the cesm log file becomes even more important. This also indicates the model did NOT advance far enough to reach the initialization of the individual model components. This may mean that the initialization of the multiprocessing for MPI and/or OpenMP failed, or that the reading of the driver namelist file "drv_in" failed.
 
-
 Here we show those three sections for a cesm log file where a two task job failed on reading the namelist file. For a typical job with many tasks similar sections of this will be repeated not just twice but for each task and hence make it harder to read.
 
-Pre-crash section of the cesm log file
+*Pre-crash section of the cesm log file*
 
-
+```
 ATTENTION: 0031-386  MP_INSTANCES setting ignored when LoadLeveler is not being used.
 ATTENTION: 0031-386  MP_INSTANCES setting ignored when LoadLeveler is not being used.
 ATTENTION: 0031-378 MP_EUIDEVICE setting ignored when LoadLeveler is not being used.  
@@ -115,9 +121,11 @@ ATTENTION: 0031-386  MP_INSTANCES setting ignored when LoadLeveler is not being 
    1: piolib_mod.f90 1353 1 2 1 2
    0: pio_support::pio_die:: myrank= 0 : ERROR: piolib_mod.f90: 1354 : not enough procs for the stride
    1: pio_support::pio_die:: myrank= 1 : ERROR: piolib_mod.f90: 1354 : not enough procs for the stride
-Crash section of the cesm log file
+```
 
+*Crash section of the cesm log file*
 
+```
    0:
    0:  Traceback:
    1:
@@ -132,9 +140,11 @@ Crash section of the cesm log file
    0:    --- End of call chain ---
    1:    Offset 0x0001aa88 in procedure ccsm_driver, near line 465 in file /gpfs/proj2/fis/cgd/home/erik/clm_trunk/models/drv/driver/ccsm_driver.F90
    1:    --- End of call chain ---
-Post-crash section of the cesm log file
+```
 
+*Post-crash section of the cesm log file*
 
+```
    1:Communication statistics of task 1 is associated with task key: 1684890719_1
    0:Communication statistics of task 0 is associated with task key: 1684890719_0
    0:
@@ -161,81 +171,86 @@ TID   HOST_NAME   COMMAND_LINE            STATUS            TERMINATION_TIME
 ===== ========== ================  =======================  ===================
 00000 be0310en   /contrib/bin/ccs  Exit (134)               08/31/2010 12:32:57
 00001 be0310en   /contrib/bin/ccs  Exit (134)               08/31/2010 12:32:57
+```
+
 The CLM log file
+----------------
 
+Of course when you are working with and making changes to CLM, most of your focus will be on the CLM log file and the errors it shows. As already pointed out if you don't see errors in the ``lnd.log.*`` file you should look in the ``cesm.log.*`` to see if any errors showed up there.
 
-Of course when you are working with and making changes to CLM, most of your focus will be on the CLM log file and the errors it shows. As already pointed out if you don't see errors in the lnd.log.* file you should look in the cesm.log.* to see if any errors showed up there.
+Here's an example of the ``lnd.log.*`` file when running ``PTS_MODE`` with initial conditions (this is bug 1025 in the `models/lnd/clm/doc/KnownLimitationss <CLM-URL>`_ file).
 
-
-Here's an example of the lnd.log.* file when running PTS_MODE with initial conditions (this is bug 1025 in the models/lnd/clm/doc/KnownLimitationss file).
-
-
+```
  Successfully initialized variables for accumulation
  
  reading restart file I2000CN_f09_g16_c100503.clm2.r.0001-01-01-00000.nc                                                                                                                                                                                                              
  Reading restart dataset
  ERROR - setlatlon.F:Cant get variable dim for lat or lsmlat
  ENDRUN: called without a message string
+```
+
 The DATM log file
+-----------------
 
+When working with "I cases" the second most common problems after CLM problems are problems with the data atmosphere model. So examining the ``atm.log.*`` is important.
 
-When working with "I cases" the second most common problems after CLM problems are problems with the data atmosphere model. So examining the atm.log.* is important.
+Here's an example of a problem that occurs when the wrong prescribed aerosol file is given to a ``pt1_pt1`` simulation.
 
-
-Here's an example of a problem that occurs when the wrong prescribed aerosol file is given to a pt1_pt1 simulation.
-
-
+```
 (datm_comp_init)  atm mode = CLMNCEP
 (shr_strdata_init)  calling shr_dmodel_mapSet for fill
 (shr_strdata_init)  calling shr_dmodel_mapSet for remap
  ('shr_map_getWts') ERROR: yd outside bounds  19.5000000000000000
 (shr_sys_abort) ERROR: ('shr_map_getWts')  ERROR yd outside 90 degree bounds
 (shr_sys_abort) WARNING: calling shr_mpi_abort() and stopping
-The batch log files
+```
 
+The batch log files
+-------------------
 
 The names of the batch log files will depend on the batch system of the machine that is being used. They will normally be in the script directory. Usually, they don't contain important information, but they are a last resort place to look for error messages. On the NCAR system "yellowstone" the batch files are called with names that start with the batch submission script and then either "stderr.o" or "stdout.o", with the job number at the end.
 
+---------------------------------------------
 General Advice on Debugging Run time Problems
-
+---------------------------------------------
 
 Here are some suggestions on how to track down a problem while running. In general if the problem still occurs for a simpler case, it will be easier to track down.
 
-Run in DEBUG mode
-
-Run with a smaller set of processors
-
-Run in serial mode with a single processor
-
-Run at a lower resolution
-
-Run a simpler case
-
-Run with a debugger
+1. *Run in DEBUG mode*
+#. *Run with a smaller set of processors*
+#. *Run in serial mode with a single processor*
+#. *Run at a lower resolution*
+#. *Run a simpler case*
+#. *Run with a debugger*
 
 Run in DEBUG mode
+-----------------
 
+The first thing to try is to run in DEBUG mode so that float point trapping will be triggered as well as array bounds checking and other things the compiler can turn on to help you find problems. To do this edit the ``env_build.xml`` file and set DEBUG to TRUE as follows:
 
-The first thing to try is to run in DEBUG mode so that float point trapping will be triggered as well as array bounds checking and other things the compiler can turn on to help you find problems. To do this edit the env_build.xml file and set DEBUG to TRUE as follows:
-
-
+```
 > ./xmlchange DEBUG=TRUE
+```
+
 Run with a smaller set of processors
+------------------------------------
 
+Another way to simplify the system is to run with a smaller set of processors. You will need to clean the setup and edit the --env_mach_pes.xml--. For example, to run with four processors:
 
-Another way to simplify the system is to run with a smaller set of processors. You will need to clean the setup and edit the env_mach_pes.xml. For example, to run with four processors:
-
-
+```
 > ./cesm_setup -clean
 > ./xmlchange NTASKS_ATM=4,NTASKS_LND=4,NTASKS_ICE=4,NTASKS_OCN=4,NTASKS_CPL=4,NTASKS_GLC=4
 > ./cesm_setup
+```
+
 Another recommended simplification is to run without threading, so set the NTHRDS for each component to "1" if it isn't already. Sometimes, multiprocessing problems require a certain number of processors before they occur so you may not be able to debug the problem without enough processors. But, it's always good to reduce it to as low a number as possible to make it simpler. For threading problems you may have to have threading enabled to find the problem, but you can run with 1, 2, or 3 threads to see what happens.
+
 Run in serial mode with a single processor
+------------------------------------------
 
+Simplifying to one processor removes all multi-processing problems and makes the case as simple as possible. If you can enable ``MPILIB=mpi-serial`` you will also be able to run interactively rather than having to submit to a job queue, which sometimes makes it easier to run and debug. If you can use ``MPILIB=mpi-serial`` you can also use threading, but still run interactively in order to use more processors to make it faster if needed.
 
-Simplifying to one processor removes all multi-processing problems and makes the case as simple as possible. If you can enable MPILIB=mpi-serial you will also be able to run interactively rather than having to submit to a job queue, which sometimes makes it easier to run and debug. If you can use MPILIB=mpi-serial you can also use threading, but still run interactively in order to use more processors to make it faster if needed.
-
-
+```
 > ./cesm_setup -clean
 # Set tasks and threads for each component to 1
 # You could also set threads to something > 1 for speed, but still
@@ -247,18 +262,20 @@ Simplifying to one processor removes all multi-processing problems and makes the
 > ./cesm_setup
 # Then build your case
 # And finally run, by running the *.run script interactively
-Run at a lower resolution
+```
 
+Run at a lower resolution
+-------------------------
 
 If you can create a new case running at a lower resolution and replicate the problem it may be easier to solve. This of course requires creating a whole new case, and trying out different lower resolutions.
 
 Run a simpler case
-
+------------------
 
 Along the same lines, you might try running a simpler case, trying another compset with a simpler setup and see if you can replicate the problem and then debug from that simpler case. Again, of course you will need to create new cases to do this.
 
 Run with a debugger
+-------------------
 
-
-Another suggestion is to run the model with a debugger such as: dbx, gdb, or totalview. Often to run with a debugger you will need to reduce the number of processors as outlined above. Some debuggers such as dbx will only work with one processor, while more advanced debuggers such as totalview can work with both MPI tasks and OMP threads. Even simple debuggers though can be used to query core files, to see where the code was at when it died (for example using the where in dbx for a core file can be very helpful. For help in running with a debugger you will need to contact your system administrators for the machine you are running on.
+Another suggestion is to run the model with a debugger such as: **dbx**, **gdb**, or **totalview**. Often to run with a debugger you will need to reduce the number of processors as outlined above. Some debuggers such as **dbx** will only work with one processor, while more advanced debuggers such as **totalview** can work with both MPI tasks and OMP threads. Even simple debuggers though can be used to query core files, to see where the code was at when it died (for example using the **where** in **dbx** for a core file can be very helpful. For help in running with a debugger you will need to contact your system administrators for the machine you are running on.
 
