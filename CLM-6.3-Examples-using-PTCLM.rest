@@ -41,7 +41,7 @@ Example 6-4. Example of running PTCLM on a user-defined machine with global PFT 
 
 ```
 > cd scripts/ccsm_utils/Tools/lnd/clm/PTCLM
-# Note, see the `the Section called Converting AmeriFlux Data for use by PTCLM <CLM-URL>`_ with permission information
+# Note, see the the Section called Converting AmeriFlux Data for use by PTCLM with permission information
 # to use the US-UMB data.
 > ./PTCLM.py -m userdefined_intel -s US-UMB -d $CSMDATA --pftgrid --soilgrid \
 --scratchroot $HOME --run_n 2 --run_units nmonths
