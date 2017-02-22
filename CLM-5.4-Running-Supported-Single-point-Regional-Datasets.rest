@@ -3,11 +3,14 @@ In addition to PTS_MODE the CLM supports running using single-point or regional 
 
 To get the list of supported dataset resolutions do this:
 
-
+```
 > cd models/lnd/clm/doc
 > ../bld/build-namelist -res list
+```
+
 Which results in the following:
 
+```
 CLM build-namelist - valid values for res (Horizontal resolutions
 Note: 0.1x0.1, 0.5x0.5, 5x5min, 10x10min, 3x3min and 0.33x0.33 are only used for CLM tools):
                   Values: default 512x1024 360x720cru 128x256 64x128 48x96 32x64 8x16 94x192  \ 
@@ -17,6 +20,7 @@ Note: 0.1x0.1, 0.5x0.5, 5x5min, 10x10min, 3x3min and 0.33x0.33 are only used for
    ne120np4 ne240np4 wus12 us20
                   Default = 1.9x2.5
                   (NOTE: resolution and mask and other settings may influence what the default is)
+```
 
 The resolution names that have an underscore in them ("_") are all single-point or regional resolutions.
 
@@ -24,21 +28,21 @@ To run for the Brazil test site do the following:
 
 Example 5-1. Example of running CLM over a single-point test site in Brazil with the default Qian atmosphere data forcing.
 
-
+```
 > cd scripts
 > set SITE=1x1_brazil
 > ./create_newcase -case testSPDATASET -res $SITE -compset I \
 -mach yellowstone_intel
 > cd testSPDATASET
+```
 
 Then setup, build and run normally.
-
 
 Then to run for the urban Mexico City Mexico test site that also has atmosphere forcing data, but to run it with the Qian forcing data, but over the period for which it's own forcing data is provided do the following:
 
 Example 5-2. Example of running CLM over the single-point of Mexicocity Mexico with the default Qian atmosphere data forcing.
 
-
+```
 > cd scripts
 # Set a variable to the site you want to use (as it's used several times below)
 > set SITE=1x1_mexicocityMEX
@@ -48,6 +52,7 @@ Example 5-2. Example of running CLM over the single-point of Mexicocity Mexico w
 # Set DATM prescribed aerosols to single-point dataset
 # Will then use the dataset with just the point for this $SITE
 > ./xmlchange DATM_PRESAERO=pt1_pt1
+```
 
 Then setup, build and run normally.
 
