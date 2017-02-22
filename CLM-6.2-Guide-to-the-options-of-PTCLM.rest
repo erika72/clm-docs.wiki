@@ -53,29 +53,15 @@ See `the Section called Managing Your Own Data-files in Chapter 3 <CLM-URL>`_ fo
 
 3. Run PTCLM
    Next you actually run PTCLM1 which does the different things listed below:
-a. PTCLM names your case based on your input  
-   PTCLM1 names you case based on the input you give to it.
+   a. PTCLM names your case based on your input  
+      PTCLM1 names you case based on the input you give to it.
 
-```
-[Prefix_]SiteCode_Compset[_QIAN]
-Where: 
-        Prefix is from the caseidprefix option (or blank if not used).
-        SiteCode is the site name you entered with the -s option.
-        Compset is the compset name you entered with the -c option.
-        _QIAN is part of the name only if the useQIAN is used.
-```
-For example, the casename for the following will be:
-```
-> cd scripts
-> ./PTCLM.py -m yellowstone_intel -s US-UMB -d $MYCSMDATA -c ICRUCLM45BGC --useQIAN
-"US-UMB_I_2000_CN_QIAN".
 
-```
-b. PTCLM creates datasets for you
-   It will populate $MYCSMDATA with new datasets it creates using the CLM tools.
+   b. PTCLM creates datasets for you
+      It will populate $MYCSMDATA with new datasets it creates using the CLM tools.
 
-c. If a transient compset and PTCLM1 finds a _dynpftdata.txt file
-   If you are running a transient compset (such as the "I_1850-2000_CN" compset) AND you there is a file in the PTCLM_sitedata directory under the PTCLM directory called $SITE_dynpftdata.txt it will use this file for the land-use changes. Otherwise it will leave land-use constant, unless you use the pftgrid option so it uses the global dataset for landuse changes. See the Section called Dynamic Land-Use Change Files for use by PTCLM for more information on this. There is a sample transient dataset called US-Ha1_dynpftdata.txt. Transient compsets, are compsets that create transient land-use change and forcing conditions such as: 'I_1850-2000', 'I_1850-2000_CN', 'I_RCP8.5_CN', 'I_RCP6.0_CN', 'I_RCP4.5_CN', or 'I_RCP2.6_CN'.
+   c. If a transient compset and PTCLM1 finds a _dynpftdata.txt file
+      If you are running a transient compset (such as the "I_1850-2000_CN" compset) AND you there is a file in the PTCLM_sitedata directory under the PTCLM directory called $SITE_dynpftdata.txt it will use this file for the land-use changes. Otherwise it will leave land-use constant, unless you use the pftgrid option so it uses the global dataset for landuse changes. See the Section called Dynamic Land-Use Change Files for use by PTCLM for more information on this. There is a sample transient dataset called US-Ha1_dynpftdata.txt. Transient compsets, are compsets that create transient land-use change and forcing conditions such as: 'I_1850-2000', 'I_1850-2000_CN', 'I_RCP8.5_CN', 'I_RCP6.0_CN', 'I_RCP4.5_CN', or 'I_RCP2.6_CN'.
 
    d. PTCLM creates a pft-physiology for you
       PTCLM1 will create a local copy of the pft-physiology specific for your site that you could then customize with changes specific for that site.
