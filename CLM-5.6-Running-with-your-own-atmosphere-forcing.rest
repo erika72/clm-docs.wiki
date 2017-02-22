@@ -41,7 +41,8 @@ Warning
 -------
 
 See `the Section called Warning about Running with a Single-Processor on a Batch Machine <CLM-URL>`_ for a warning about running single-point jobs on batch machines.
-  **Note:** See the Section called Managing Your Own Data-files in Chapter 3 for notes about managing your data when using link_dirtree.
+
+**Note:** See the Section called Managing Your Own Data-files in Chapter 3 for notes about managing your data when using link_dirtree.
 
 Now, we'll show an example of what the DATM streams file might look like for a case with your own forcing data with 3-hourly forcing. In this example, we'll leave off the fields: ZBOT, and FLDS so they'll be calculated as given in the `Table 5-1 <CLM-URL>`_ table above. We'll also include: FSDSdif and FSDSdir which aren't required, and we'll use TDEW in place of RH. In this example the datafiles are in NetCDF format and contain the fields: TA, Tdew, WS, PREC, Rg, Rgdir, Rgdif, and PRESS which are translated into the DATM internal names in this streams file. There is also a domain file that has the position information for this location. The normal assumption for CLM1PT mode in the DATM is that data is hourly or half-hourly and as such is often enough that using the data on the nearest time-stamp is reasonable and as such the data is in a single streams file (see `the Section called CLM1PT mode and it's DATM settings in Chapter 1 <CLM-URL>`_ for more information on the default settings for DATM and how to change them. If the data is less often three to six hours -- see `Example 5-8 <CLM-URL>`_ below, where you will need to modify the time-interpolation method as well as the time stamp offsets. In the example below we also have to divide the single stream file into three files to manage the time-stamps and time interpolation algorithm for the different types of data differently.
 
