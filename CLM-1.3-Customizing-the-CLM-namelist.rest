@@ -107,10 +107,10 @@ The primary history files are output monthly, and contain an extensive list of f
 Example 1-3. Example user_nl_clm namelist adding and removing fields on primary history file
 --------------------------------------------------------------------------------------------
 
-``
+```
  hist_fincl1 = 'COSZEN', 'DECL'
  hist_fexcl1 = 'TG', 'TV', 'TSOI', 'H2OSOI'
-``
+```
 
 Adding auxiliary history files and changing output frequency
 ------------------------------------------------------------
