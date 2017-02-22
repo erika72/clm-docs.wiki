@@ -58,7 +58,7 @@ See `the Section called Managing Your Own Data-files in Chapter 3 <CLM-URL>`_ fo
       PTCLM1 names you case based on the input you give to it.
 
 ```
-/[Prefix_/]SiteCode_Compset/[_QIAN/]
+\[Prefix_\]SiteCode_Compset\[_QIAN\]
 Where: 
         Prefix is from the caseidprefix option (or blank if not used).
         SiteCode is the site name you entered with the -s option.
