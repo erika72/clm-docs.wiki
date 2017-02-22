@@ -13,4 +13,4 @@ The output of the help option is as follows:
 Only setup to work on: yellowstone, bluefire, mirage, lynx, jaguarpf, frankfurt, and yong
 ```
 
-A table of the list of tests and the machines they are run on is available from: test_table.html
+A table of the list of tests and the machines they are run on is available from: `test_table.html <CLM-URL>`_
