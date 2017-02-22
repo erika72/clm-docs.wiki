@@ -65,7 +65,7 @@ Where:
         Compset is the compset name you entered with the -c option.
         _QIAN is part of the name only if the useQIAN is used.
 ```
-      For example, the casename for the following will be:
+For example, the casename for the following will be:
 ```
 > cd scripts
 > ./PTCLM.py -m yellowstone_intel -s US-UMB -d $MYCSMDATA -c ICRUCLM45BGC --useQIAN
