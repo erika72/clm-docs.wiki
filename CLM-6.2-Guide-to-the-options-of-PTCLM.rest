@@ -57,19 +57,20 @@ See `the Section called Managing Your Own Data-files in Chapter 3 <CLM-URL>`_ fo
    a. PTCLM names your case based on your input  
       PTCLM1 names you case based on the input you give to it.
 
-```
-[Prefix_]SiteCode_Compset[_QIAN]
-Where: 
-        Prefix is from the caseidprefix option (or blank if not used).
-        SiteCode is the site name you entered with the -s option.
-        Compset is the compset name you entered with the -c option.
-        _QIAN is part of the name only if the useQIAN is used.
-For example, the casename for the following will be:
-
-> cd scripts
-> ./PTCLM.py -m yellowstone_intel -s US-UMB -d $MYCSMDATA -c ICRUCLM45BGC --useQIAN
-```
-"US-UMB_I_2000_CN_QIAN".
+      ```
+      [Prefix_]SiteCode_Compset[_QIAN]
+      Where: 
+              Prefix is from the caseidprefix option (or blank if not used).
+              SiteCode is the site name you entered with the -s option.
+              Compset is the compset name you entered with the -c option.
+              _QIAN is part of the name only if the useQIAN is used.
+      ```
+      For example, the casename for the following will be:
+      ```
+      > cd scripts
+      > ./PTCLM.py -m yellowstone_intel -s US-UMB -d $MYCSMDATA -c ICRUCLM45BGC --useQIAN
+      ```
+      "US-UMB_I_2000_CN_QIAN".
 
    b. PTCLM creates datasets for you
       It will populate $MYCSMDATA with new datasets it creates using the CLM tools.
