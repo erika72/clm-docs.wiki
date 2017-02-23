@@ -9,6 +9,7 @@ Spinup of CLM4.5-BGC
 
    Example 4-3. Example AD_SPINUP Simulation for CLM4.5-BGC
    --------------------------------------------------------
+
    ```
    > cd scripts
    > ./create_newcase -case BGC_spinup -res f19_g16 -compset I1850CRUCLM45BGC -mach yellowstone_intel
@@ -39,6 +40,7 @@ Spinup of CLM4.5-BGC
 
    Example 4-4. Example Final CLMBGC Spinup Simulation for CLM4.5-BGC
    ------------------------------------------------------------------
+
    ```
    > cd scripts
    > ./create_newcase -case BGC_finalspinup -res f19_g16 -compset I1850CRUCLM45BGC -mach yellowstone_intel
