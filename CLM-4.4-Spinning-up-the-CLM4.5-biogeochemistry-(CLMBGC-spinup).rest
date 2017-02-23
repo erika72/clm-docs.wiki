@@ -40,7 +40,6 @@ Example 4-4. Example Final CLMBGC Spinup Simulation for CLM4.5-BGC
 ------------------------------------------------------------------
 
 ```
-
 > cd scripts
 > ./create_newcase -case BGC_finalspinup -res f19_g16 -compset I1850CRUCLM45BGC -mach yellowstone_intel
 > cd BGC_finalspinup
@@ -63,6 +62,7 @@ Example 4-4. Example Final CLMBGC Spinup Simulation for CLM4.5-BGC
 > ./xmlchange RESUBMIT=4,STOP_OPTION=nyears,STOP_N=50
 > Now run as normal
 > ./BGC_finalspinup.submit
+```
 
 To assess if the model is spunup plot trends of CLMBGC variables of interest. If you see a trend, you may need to run the simulation longer. Finally save the restart file from the end of this simulation to use as an "finidat" file for future simulations.
 
