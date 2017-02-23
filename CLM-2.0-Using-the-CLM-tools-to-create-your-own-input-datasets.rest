@@ -19,10 +19,17 @@ The tools are divided into three directories for three categories: clm4_0, clm4_
 The list of generally important scripts and programs are as follows.
 
 1. *tools/cprnc* (relative to top level directory) to compare NetCDF files with a time axis.
-#. *shared/mkmapgrids* to create SCRIP grid data files from old CLM format grid files that can then be used to create new CLM datasets (deprecated). There is also a NCL script (shared/mkmapgrids/mkscripgrid.ncl to create SCRIP grid files for regular latitude/longitude grids.
+
+#. *shared/mkmapgrids* to create SCRIP grid data files from old CLM format grid files that can then be used to create new CLM datasets (deprecated). There is also a NCL script (``shared/mkmapgrids/mkscripgrid.ncl`` to create SCRIP grid files for regular latitude/longitude grids.
+
 #. *shared/mkmapdata* to create SCRIP mapping data file from SCRIP grid files (uses ESMF).
+
 #. *shared/gen_domain* to create a domain file for datm from a mapping file. The domain file is then used by BOTH datm AND CLM to define the grid and land-mask.
+
+#. *mksurfdata_map* to create surface datasets from grid datasets (clm4_0 and clm4_5 versions).
+
 #. *interpinic* to interpolate initial condition files (clm4_0 and clm4_5 versions).
+
 #. *shared/mkprocdata_map* to interpolate output unstructured grids (such as the CAM HOMME dy-core "ne" grids like ne30np4) into a 2D regular lat/long grid format that can be plotted easily. Can be used by either clm4_0 or clm4_5.
 
 In the sections to come we will go into detailed description of how to use each of these tools in turn. First, however we will discuss the common environment variables and options that are used by all of the FORTRAN tools. Second, we go over the outline of the entire file creation process for all input files needed by CLM for a new resolution, then we turn to each tool. In the last section we will discuss how to customize files for particular observational sites.
