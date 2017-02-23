@@ -4,9 +4,13 @@
 Options:
 
 -m = do NOT align time-stamps before comparing
+
 -v = verbose output
+
 -ipr
+
 -jpr
+
 -kpr
 
 See the **cprnc** `README <CLM-URL>`_ file for more details.
