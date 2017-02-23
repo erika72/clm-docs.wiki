@@ -1,5 +1,6 @@
 To get the CLM4.5-BGC model to a steady state, you first run it from arbitrary initial conditions using the "accelerated decomposition spinup" (-bgc_spinup on in CLM **configure**) mode for 1000 simulation years. After this you branch from this mode in the "final spinup" (-bgc_spinup off in CLM **configure**), and run for (at least 200+ simulation years).
 
+--------------------
 Spinup of CLM4.5-BGC
 --------------------
 1. 45_AD_SPINUP
