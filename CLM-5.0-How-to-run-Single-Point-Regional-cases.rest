@@ -7,9 +7,9 @@ The CLM also allows you to set up and run cases with a single-point or a local r
 
 **Note:** ``PTS_MODE`` and PTCLM only works for a single point, while the other two options can also work for regional datasets as well.
 
-- `5.1 Which Single Point Option Should I choose? <CLM-URL>`_
-- `5.2 Running PTS_MODE configurations <CLM-URL>`_
-- `5.3 Warning about Running with a Single-Processor on a Batch Machine <CLM-URL>`_
-- `5.4 Running Supported Single-point/Regional Datasets <CLM-URL>`_
-- `5.5 Creating your own single-point/regional surface datasets <CLM-URL>`_
-- `5.6 Running with your own atmosphere forcing <CLM-URL>`_
+- `5.1 Which Single Point Option Should I choose? <CLM-5.1-Which-Single-Point-Option-Should-I-choose%3F>`_
+- `5.2 Running PTS_MODE configurations <CLM-5.2-Running-PTS_MODE-configurations>`_
+- `5.3 Warning about Running with a Single-Processor on a Batch Machine <CLM-5.3-Warning-about-Running-with-a-Single-Processor-on-a-Batch-Machine>`_
+- `5.4 Running Supported Single-point/Regional Datasets <CLM-5.4-Running-Supported-Single-point-Regional-Datasets>`_
+- `5.5 Creating your own single-point/regional surface datasets <CLM-5.5-Creating-your-own-single-point-regional-surface-datasets>`_
+- `5.6 Running with your own atmosphere forcing <CLM-5.6-Running-with-your-own-atmosphere-forcing>`_
