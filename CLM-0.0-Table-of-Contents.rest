@@ -20,131 +20,85 @@ Dedicated to the Land Model Working Group, winners of the 2008 CCSM Distinguishe
 ---------------------------------------------------------
 1.0 How to customize the configuration for a case with CLM
 ---------------------------------------------------------
-- 1.1 Choosing a compset using CLM
-
-  - 1.1.1 Compsets coupled to data atmosphere and stub ocean/sea-ice ("I" compsets)
-  - 1.1.2 Compsets coupled to active atmosphere with data ocean
-  - 1.1.3 Fully coupled compsets with fully active ocean, sea-ice, and atmosphere
-  - 1.1.4 Conclusion to choosing a compset
-- 1.2 Customizing the CLM setup
-
-  - 1.2.1 CLM Script configuration items
-  - 1.2.2 User Namelist
-  - 1.2.3 Precedence of Options
-  - 1.2.4 Setting Your Initial Conditions File
-  - 1.2.5 Other noteworthy configuration items
-  - 1.2.6 Downloading DATM Forcing Data
-  - 1.2 7 Customizing via the build script files
-  - 1.2.8 More information on the CLM configure script
-- 1.3 Customizing the CLM namelist
-
-  - 1.3.1 Definition of Namelist items and their default values
-  - 1.3.2 Examples of using different namelist features
-- 1.4 Customizing the DATM Namelist and Streams files
-
-  - 1.4.1 CLMCRUNCEP mode and it's DATM settings
-  - 1.4.2 CLM_QIAN mode and it's DATM settings
-  - 1.4.3 CLM1PT mode and it's DATM settings
-  - 1.4.4 CPLHIST3HrWx mode and it's DATM settings
-- 1.5 Conclusion to customizing chapter
+- `1.1 Choosing a compset using CLM <CLM-1.1-Choosing-a-compset-using-CLM>`_
+- `1.2 Customizing the CLM setup <CLM-1.2-Customizing-the-CLM-setup>`_
+- `1.3 Customizing the CLM namelist <CLM-1.3-Customizing-the-CLM-namelist>`_
+- `1.4 Customizing the DATM Namelist and Streams files <CLM-1.4-Customizing-the-DATM-Namelist-and-Streams-files>`_
+- `1.5 Conclusion to customizing chapter <CLM-1.5-Conclusion-to-customizing-chapter>`_
 
 --------------------------------------------------------
 2.0 Using the CLM tools to create your own input datasets
 --------------------------------------------------------
-- 2.1 Common environment variables and options used in building the FORTRAN tools
-- 2.2 General information on running the FORTRAN tools
-
-  - 2.2.1 Running FORTRAN tools with namelists
-  - 2.2.2 Running FORTRAN tools with command line options
-  - 2.2.3 Running FORTRAN tools built with SMP=TRUE
-- 2.3 Using NCL scripts
-- 2.4 The File Creation Process
-- 2.5 Using the cprnc tool to compare two history files
-- 2.6 Using interpinic to interpolate initial conditions to different resolutions
-- 2.7 Creating an output SCRIP grid file at a resolution to run the model on
-
-  - 2.7.1 Using mknocnmap.pl to create grid and maps for single-point regional grids
-- 2.8 Creating mapping files that mksurfdata_map will use
-- 2.9 Creating a domain file for CLM and DATM
-- 2.10 Using mksurfdata_map to create surface datasets from grid datasets
-
-  - 2.10.1 Running mksurfdata.pl
-  - 2.10.2 Running mksurfdata_map by Hand
-- 2.11 Converting unstructured grid output to gridded datasets for post processing
-- 2.12 How to Customize Datasets for particular Observational Sites
-- 2.13 Conclusion of tools description
+- `2.1 Common environment variables and options used in building the FORTRAN tools <CLM-2.1-Common-environment-variables-and-options-used-in-building-the-FORTRAN-tools>`_
+- `2.2 General information on running the FORTRAN tools <CLM-2.2-General-information-on-running-the-FORTRAN-tools>`_
+- `2.3 Using NCL scripts <CLM-2.3-Using-NCL-scripts>`_
+- `2.4 The File Creation Process <CLM-2.4-The-File-Creation-Process>`_
+- `2.5 Using the cprnc tool to compare two history files <CLM-2.5-Using-the-cprnc-tool-to-compare-two-history-files>`_
+- `2.6 Using interpinic to interpolate initial conditions to different resolutions <CLM-2.6-Using-interpinic-to-interpolate-initial-conditions-to-different-resolutions>`_
+- `2.7 Creating an output SCRIP grid file at a resolution to run the model on <CLM-2.7-Creating-an-output-SCRIP-grid-file-at-a-resolution-to-run-the-model-on>`_
+- `2.8 Creating mapping files that mksurfdata_map will use <CLM-2.8-Creating-mapping-files-that-mksurfdata_map-will-use>`_
+- `2.9 Creating a domain file for CLM and DATM <CLM-2.9-Creating-a-domain-file-for-CLM-and-DATM>`_
+- `2.10 Using mksurfdata_map to create surface datasets from grid datasets <CLM-2.10-Using-mksurfdata_map-to-create-surface-datasets-from-grid-datasets>`_
+- `2.11 Converting unstructured grid output to gridded datasets for post processing <CLM-2.11-Converting-unstructured-grid-output-to-gridded-datasets-for-post-processing>`_
+- `2.12 How to Customize Datasets for particular Observational Sites <CLM-2.12-How-to-Customize-Datasets-for-particular-Observational-Sites>`_
+- `2.13 Conclusion of tools description <CLM-2.13-Conclusion-of-tools-description>`_
 
 ---------------------------------------------------------------------
 3.0 Adding New Resolutions or New Files to the build-namelist Database
 ---------------------------------------------------------------------
-- 3.1 Managing Your Own Data-files
-- 3.2 Adding Resolution Names
-- 3.3 Adding or Changing Default Filenames
-
-  - 3.3.1 What are the required files?
+- `3.1 Managing Your Own Data-files <CLM-3.1-Managing-Your-Own-Data-files>`_
+- `3.2 Adding Resolution Names <CLM-3.2-Adding-Resolution-Names>`_
+- `3.3 Adding or Changing Default Filenames <CLM-3.3-Adding-or-Changing-Default-Filenames>`_
 
 --------------------------------
 4.0 How to run some special cases
 --------------------------------
-- 4.1 Running with the prognostic crop model on
-- 4.2 Running with the irrigation model on (for CLM4.0)
-- 4.3 Spinning up the Satellite Phenology Model (CLMSP spinup)
-- 4.4 Spinning up the CLM4.5 biogeochemistry (CLMBGC spinup)
-- 4.5 Spinning up the CLM4.0 biogeochemistry Carbon-Nitrogen Model (CN spinup)
-- 4.6 Spinning up the CLM4.0 Carbon-Nitrogen Dynamic Global Vegetation Model (CNDV spinup)
-- 4.7 Running with MOAR data as atmospheric forcing to spinup the model
-- 4.8 Running with your own previous simulation as atmospheric forcing to spinup the model
-- 4.9 Running stand-alone CLM with transient historical CO2 concentration
+- `4.1 Running with the prognostic crop model on <CLM-4.1-Running-with-the-prognostic-crop-model-on>`_
+- `4.2 Running with the irrigation model on (for CLM4.0) <CLM-4.2-Running-with-the-irrigation-model-on-(for-CLM4.0)>`_
+- `4.3 Spinning up the Satellite Phenology Model (CLMSP spinup) <CLM-4.3-Spinning-up-the-Satellite-Phenology-Model-(CLMSP-spinup)>`_
+- `4.4 Spinning up the CLM4.5 biogeochemistry (CLMBGC spinup) <CLM-4.4-Spinning-up-the-CLM4.5-biogeochemistry-(CLMBGC-spinup)>`_
+- `4.5 Spinning up the CLM4.0 biogeochemistry Carbon-Nitrogen Model (CN spinup) <CLM-4.5-Spinning-up-the-CLM4.0-biogeochemistry-Carbon-Nitrogen-Model-(CN-spinup)>`_
+- `4.6 Spinning up the CLM4.0 Carbon-Nitrogen Dynamic Global Vegetation Model (CNDV spinup) <CLM-4.6-Spinning-up-the-CLM4.0-Carbon-Nitrogen-Dynamic-Global-Vegetation-Model-(CNDV-spinup)>`_
+- `4.7 Running with MOAR data as atmospheric forcing to spinup the model <CLM-4.7-Running-with-MOAR-data-as-atmospheric-forcing-to-spinup-the-model>`_
+- `4.8 Running with your own previous simulation as atmospheric forcing to spinup the model <CLM-4.8-Running-with-your-own-previous-simulation-as-atmospheric-forcing-to-spinup-the-model>`_
+- `4.9 Running stand-alone CLM with transient historical CO2 concentration <CLM-4.9-Running-stand-alone-CLM-with-transient-historical-CO2-concentration>`_
 
 -----------------------------------------
 5.0 How to run Single-Point/Regional cases
 -----------------------------------------
-- 5.1 Which Single Point Option Should I choose?
-- 5.2 Running PTS_MODE configurations
-- 5.3 Warning about Running with a Single-Processor on a Batch Machine
-- 5.4 Running Supported Single-point/Regional Datasets
-
-  - 5.4.1 Running Supported Single-point Datasets that have their own Atmospheric Forcing
-- 5.5 Creating your own single-point/regional surface datasets
-- 5.6 Running with your own atmosphere forcing
+- `5.1 Which Single Point Option Should I choose? <CLM-5.1-Which-Single-Point-Option-Should-I-choose%3F>`_
+- `5.2 Running PTS_MODE configurations <CLM-5.2-Running-PTS_MODE-configurations>`_
+- `5.3 Warning about Running with a Single-Processor on a Batch Machine <CLM-5.3-Warning-about-Running-with-a-Single-Processor-on-a-Batch-Machine>`_
+- `5.4 Running Supported Single-point/Regional Datasets <CLM-5.4-Running-Supported-Single-point-Regional-Datasets>`_
+- `5.5 Creating your own single-point/regional surface datasets <CLM-5.5-Creating-your-own-single-point-regional-surface-datasets>`_
+- `5.6 Running with your own atmosphere forcing <CLM-5.6-Running-with-your-own-atmosphere-forcing>`_
 
 ---------------------------
 6.0 How to run PTCLM1.110726
 ---------------------------
-- 6.1 Introduction to PTCLM
-- 6.2 Guide to the options of PTCLM
-
-  - 6.2.1 Overview on using PTCLM
-  - 6.2.2 Details on the options of PTCLM
-- 6.3 Examples using PTCLM
-- 6.4 Adding data for use by PTCLM
-
-  - 6.4.1 PTCLM Group Site Lists
-  - 6.4.2 Dynamic Land-Use Change Files for use by PTCLM
-  - 6.4.3 Converting AmeriFlux Data for use by PTCLM
-  - 6.4.4 PTCLM transient example over a shorter time period
-- 6.5 A bit about the structure of PTCLM, what it does, and how it works
+- `6.1 Introduction to PTCLM <CLM-6.1-Introduction-to-PTCLM>`_
+- `6.2 Guide to the options of PTCLM <CLM-6.2-Guide-to-the-options-of-PTCLM>`_
+- `6.3 Examples using PTCLM <CLM-6.3-Examples-using-PTCLM>`_
+- `6.4 Adding data for use by PTCLM <CLM-6.4-Adding-data-for-use-by-PTCLM>`_
+- `6.5 A bit about the structure of PTCLM, what it does, and how it works <CLM-6.5-A-bit-about-the-structure-of-PTCLM,-what-it-does,-and-how-it-works>`_
 
 ----------------------------
 7.0 Trouble Shooting Problems
 ----------------------------
-- 7.1 Trouble with Setup
-- 7.2 Trouble with Building
-- 7.3 Trouble with Running
-
-  - 7.3.1 Tracking Problems by Querying Log Files
-  - 7.3.2 General Advice on Debugging Run time Problems
+- `7.1 Trouble with Setup <CLM-7.1-Trouble-with-Setup>`_
+- `7.2 Trouble with Building <CLM-7.2-Trouble-with-Building>`_
+- `7.3 Trouble with Running <CLM-7.3-Trouble-with-Running>`_
 
 --------------------------
 8.0 Scripts for testing CLM
 --------------------------
-- 8.1 Testing CLM Using the CESM Test Scripts
-- 8.2 Testing CLM tools using the CLM Specific Stand-Alone Tools Testing Scripts
-- 8.3 Testing PTCLM use the PTCLM test script
+- `8.1 Testing CLM Using the CESM Test Scripts <CLM-8.1-Testing-CLM-Using-the-CESM-Test-Scripts>`_
+- `8.2 Testing CLM tools using the CLM Specific Stand-Alone Tools Testing Scripts <CLM-8.2-Testing-CLM-tools-using-the-CLM-Specific-Stand-Alone-Tools-Testing-Scripts>`_
+- `8.3 Testing PTCLM use the PTCLM test script <CLM-8.3-Testing-PTCLM-use-the-PTCLM-test-script>`_
 
--------------------------------------------------
-A.0 Building the Users-Guide Documentation for CLM
--------------------------------------------------
+--------------------------------------------------------------
+`9.0 Appendix A. Building the Users Guide Documentation for CLM <CLM-9.0-Appendix-A.-Building-the-Users-Guide-Documentation-for-CLM>`_
+--------------------------------------------------------------
 ==============
 A.1 List of Tables
 ==============
