@@ -13,24 +13,9 @@ Dedicated to the Land Model Working Group, winners of the 2008 CCSM Distinguishe
 - `0.5 How to Use This Document <CLM-0.05-How-to-Use-This-Document>`_
 - `0.6 What is new with CLM4.5 in CESM1.2.0 since previous public releases? <CLM-0.06-What-is-new-with-CLM4.5-in-CESM1.2.0-since-previous-public-releases>`_
 - `0.7 Quickstart to using CLM4.5 <CLM-0.07-Quickstart-to-using-CLM4.5>`_
-- `0.8 What is scientifically validated and functional in CLM4.5 in CESM1.2.0? <CLM-0.08-What-is-scientifically-validated-and-functional-in-CLM4.5-in-CESM1.2.0%3F>`_
-
-  - `0.8.1 Standard Configuration and Namelist Options that are Validated <>`_
-  - `0.8.2 Configure Modes NOT scientifically validated, documented, supported or, in some cases, even advised to be used: <>`_
-  - `0.8.3 Namelist options that should NOT be exercised: <>`_
-
-    - `0.8.3-1 Build-Namelist options that should NOT be exercised: <>`_
-    - `0.8.3-2 Namelist items that should NOT be exercised: <>`_
-  - `0.8.4 What are the UNIX utilities required to use CLM4.5? <>`_
-  - `0.8.5 Other resources to get help from <>`_
-
-    - `0.8.5-1 The CESM User's-Guide <>`_
-    - `0.8.5-2 The CESM Bulletin Board <>`_
-    - `0.8.5-3 The CLM web pages <>`_
-    - `0.8.5-4 Reporting bugs in CLM4.5 <>`_
-    - `0.8.5-5 Some Acronym's and Terms We'll be Using <>`_
-
+- `0.8 What is scientifically validated and functional in CLM4.5 in CESM1.2.0? <CLM-0.08-What-is-scientifically-validated-and-functional-in-CLM4.5-in-CESM1.2.0>`_
 - `0.9 What are the UNIX utilities required to use CLM4.5? <CLM-0.09-What-are-the-UNIX-utilities-required-to-use-CLM4.5>`_
+- `0.10 Other resources to get help from <CLM-0.10-Other-resources-to-get-help-from>`_
 
 ---------------------------------------------------------
 1.0 How to customize the configuration for a case with CLM
