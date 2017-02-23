@@ -20,16 +20,16 @@ The list of generally important scripts and programs are as follows.
 
 In the sections to come we will go into detailed description of how to use each of these tools in turn. First, however we will discuss the common environment variables and options that are used by all of the FORTRAN tools. Second, we go over the outline of the entire file creation process for all input files needed by CLM for a new resolution, then we turn to each tool. In the last section we will discuss how to customize files for particular observational sites.
 
-- `2.1 Common environment variables and options used in building the FORTRAN tools <CLM-URL>`_
-- `2.2 General information on running the FORTRAN tools <CLM-URL>`_
-- `2.3 Using NCL scripts <CLM-URL>`_
-- `2.4 The File Creation Process <CLM-URL>`_
-- `2.5 Using the cprnc tool to compare two history files <CLM-URL>`_
-- `2.6 Using interpinic to interpolate initial conditions to different resolutions <CLM-URL>`_
-- `2.7 Creating an output SCRIP grid file at a resolution to run the model on <CLM-URL>`_
-- `2.8 Creating mapping files that mksurfdata_map will use <CLM-URL>`_
-- `2.9 Creating a domain file for CLM and DATM <CLM-URL>`_
-- `2.10 Using mksurfdata_map to create surface datasets from grid datasets <CLM-URL>`_
-- `2.11 Converting unstructured grid output to gridded datasets for post processing <CLM-URL>`_
-- `2.12 How to Customize Datasets for particular Observational Sites <CLM-URL>`_
-- `2.13 Conclusion of tools description <CLM-URL>`_
+- `2.1 Common environment variables and options used in building the FORTRAN tools <CLM-2.1-Common-environment-variables-and-options-used-in-building-the-FORTRAN-tools>`_
+- `2.2 General information on running the FORTRAN tools <CLM-2.2-General-information-on-running-the-FORTRAN-tools>`_
+- `2.3 Using NCL scripts <CLM-2.3-Using-NCL-scripts>`_
+- `2.4 The File Creation Process <CLM-2.4-The-File-Creation-Process>`_
+- `2.5 Using the cprnc tool to compare two history files <CLM-2.5-Using-the-cprnc-tool-to-compare-two-history-files>`_
+- `2.6 Using interpinic to interpolate initial conditions to different resolutions <CLM-2.6-Using-interpinic-to-interpolate-initial-conditions-to-different-resolutions>`_
+- `2.7 Creating an output SCRIP grid file at a resolution to run the model on <CLM-2.7-Creating-an-output-SCRIP-grid-file-at-a-resolution-to-run-the-model-on>`_
+- `2.8 Creating mapping files that mksurfdata_map will use <CLM-2.8-Creating-mapping-files-that-mksurfdata_map-will-use>`_
+- `2.9 Creating a domain file for CLM and DATM <CLM-2.9-Creating-a-domain-file-for-CLM-and-DATM>`_
+- `2.10 Using mksurfdata_map to create surface datasets from grid datasets <CLM-2.10-Using-mksurfdata_map-to-create-surface-datasets-from-grid-datasets>`_
+- `2.11 Converting unstructured grid output to gridded datasets for post processing <CLM-2.11-Converting-unstructured-grid-output-to-gridded-datasets-for-post-processing>`_
+- `2.12 How to Customize Datasets for particular Observational Sites <CLM-2.12-How-to-Customize-Datasets-for-particular-Observational-Sites>`_
+- `2.13 Conclusion of tools description <CLM-2.13-Conclusion-of-tools-description>`_
