@@ -2,8 +2,8 @@ The `CESM1.2.0 User's Guide <CLM-URL>`_ gives you the details on how to create, 
 
 In this chapter we deal with three different ways of customizing a case: Choosing a compset, Customizing Configuration options, and customizing the CLM Namelist. There are many different compsets that use CLM and many are setup to enable special features of CLM from the start. So the first thing you want to be familiar with are the different options in the compsets. The next section shows the different options for customizing the configuration options for CLM. Here we introduce the CLM **configure** and **build-namelist** scripts and how using the options in ``env_build.xml`` and ``env_run.xml`` you can customize the configuration and the namelist.
 
-- `1.1 Choosing a compset using CLM <CLM-URL>`_
-- `1.2 Customizing the CLM setup <CLM-URL>`_
-- `1.3 Customizing the CLM namelist <CLM-URL>`_
-- `1.4 Customizing the DATM Namelist and Streams files <CLM-URL>`_
-- `1.5 Conclusion to customizing chapter <CLM-URL>`_
+- `1.1 Choosing a compset using CLM <CLM-1.1-Choosing-a-compset-using-CLM>`_
+- `1.2 Customizing the CLM setup <CLM-1.2-Customizing-the-CLM-setup>`_
+- `1.3 Customizing the CLM namelist <CLM-1.3-Customizing-the-CLM-namelist>`_
+- `1.4 Customizing the DATM Namelist and Streams files <CLM-1.4-Customizing-the-DATM-Namelist-and-Streams-files>`_
+- `1.5 Conclusion to customizing chapter <CLM-1.5-Conclusion-to-customizing-chapter>`_
