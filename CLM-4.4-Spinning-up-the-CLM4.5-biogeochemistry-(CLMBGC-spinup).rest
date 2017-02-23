@@ -5,8 +5,7 @@ Spinup of CLM4.5-BGC
 --------------------
 
 **1. 45_AD_SPINUP**
-   
-   For the first step of running 1000+ years in "-bgc_spinup on" mode, you will setup a case, and then edit the values in env_build.xml and env_run.xml so that the right configuration is turned on and the simulation is setup to run for the required length of simulation time. So do the following:
+     For the first step of running 1000+ years in "-bgc_spinup on" mode, you will setup a case, and then edit the values in env_build.xml and env_run.xml so that the right configuration is turned on and the simulation is setup to run for the required length of simulation time. So do the following:
    
 Example 4-3. Example AD_SPINUP Simulation for CLM4.5-BGC
 --------------------------------------------------------
@@ -31,13 +30,13 @@ Example 4-3. Example AD_SPINUP Simulation for CLM4.5-BGC
 > ./BGC_spinup.submit
 ```
 
-**Note:** This same procedure works for CLM4.5-CN as well, you can typically shorten the spinup time from 1000 years to 600 though.
+     **Note:** This same procedure works for CLM4.5-CN as well, you can typically shorten the spinup time from 1000 years to 600 though.
 
-Afterwards save the last restart file from this simulation to use in the next step.
+     Afterwards save the last restart file from this simulation to use in the next step.
 
 **2. Final spinup for CLM4.5-BGC**
    
-   Next save the last restart file from this step and use it as the "finidat" file to use for one more spinup for at least 200+ years in normal mode. So do the following:
+     Next save the last restart file from this step and use it as the "finidat" file to use for one more spinup for at least 200+ years in normal mode. So do the following:
 
 Example 4-4. Example Final CLMBGC Spinup Simulation for CLM4.5-BGC
 ------------------------------------------------------------------
@@ -67,9 +66,9 @@ Example 4-4. Example Final CLMBGC Spinup Simulation for CLM4.5-BGC
 > ./BGC_finalspinup.submit
 ```
 
-To assess if the model is spunup plot trends of CLMBGC variables of interest. If you see a trend, you may need to run the simulation longer. Finally save the restart file from the end of this simulation to use as an "finidat" file for future simulations.
+     To assess if the model is spunup plot trends of CLMBGC variables of interest. If you see a trend, you may need to run the simulation longer. Finally save the restart file from the end of this simulation to use as an "finidat" file for future simulations.
 
-**Note:** This same final spinup procedure works for CLM4.5-CN as well, you can typically shorten the spinup time from 200 years to 50 though.
+     **Note:** This same final spinup procedure works for CLM4.5-CN as well, you can typically shorten the spinup time from 200 years to 50 though.
 
 
    
