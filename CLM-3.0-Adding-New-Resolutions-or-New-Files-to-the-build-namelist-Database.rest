@@ -4,6 +4,6 @@ There are two parts to adding files to the build-namelist database. The first pa
 
 The second part is actually adding the new filenames which is done in the ``models/lnd/clm/bld/namelist_files/namelist_defaults_clm4_5.xml`` file (``models/lnd/clm/bld/namelist_files/namelist_defaults_clm4_5_tools.xml`` file for CLM tools). If you aren't adding any new resolutions, and you are just changing the files for existing resolutions, you don't need to edit the namelist_definition file.
 
-- `Managing Your Own Data-files <CLM-3.1-Managing-Your-Own-Data-files>`_
-- `Adding Resolution Names <CLM-3.2-Adding-Resolution-Names>`_
-- `Adding or Changing Default Filenames <CLM-3.3-Adding-or-Changing-Default-Filenames>`_
+- `3.1 Managing Your Own Data-files <CLM-3.1-Managing-Your-Own-Data-files>`_
+- `3.2 Adding Resolution Names <CLM-3.2-Adding-Resolution-Names>`_
+- `3.3 Adding or Changing Default Filenames <CLM-3.3-Adding-or-Changing-Default-Filenames>`_
