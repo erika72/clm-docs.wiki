@@ -1,15 +1,17 @@
-To get the CLM4.0-CN model to a steady state, you first run it from arbitrary initial conditions using the "accelerated decomposition spinup" (-spinup AD in CLM configure) mode for 600 simulation years. After this you branch from this mode in the "exit spinup" (-spinup exit in CLM configure), run for a simulation year, and then save a restart from that and use it as initial conditions for further spinup of CN (at least 50 simulation years).
+To get the CLM4.0-CN model to a steady state, you first run it from arbitrary initial conditions using the "accelerated decomposition spinup" (-spinup AD in CLM **configure**) mode for 600 simulation years. After this you branch from this mode in the "exit spinup" (-spinup exit in CLM **configure**), run for a simulation year, and then save a restart from that and use it as initial conditions for further spinup of CN (at least 50 simulation years).
 
+-------------------
 Spinup of CLM4.0-CN
+-------------------
 
-AD_SPINUP
+**1. AD_SPINUP**
 
-
-For the first step of running 600 years in "-spinup AD" mode, you will setup a case, and then edit the values in env_build.xml and env_run.xml so that the right configuration is turned on and the simulation is setup to run for the required length of simulation time. So do the following:
+     For the first step of running 600 years in "-spinup AD" mode, you will setup a case, and then edit the values in env_build.xml and env_run.xml so that the right configuration is turned on and the simulation is setup to run for the required length of simulation time. So do the following:
 
 Example 4-5. Example AD_SPINUP Simulation for CLM4.0-CN
+-------------------------------------------------------
 
-
+```
 > cd scripts
 > ./create_newcase -case CN_spinup -res f19_g16 -compset ICN -mach yellowstone_intel
 > cd CN_spinup
@@ -28,12 +30,15 @@ Example 4-5. Example AD_SPINUP Simulation for CLM4.0-CN
 > ./xmlchange RESUBMIT=30,STOP_N=20,STOP_OPTION=nyears,STOP_DATE=6010101
 # Now run normally
 > ./CN_spinup.submit
+```
+
 Afterwards save the last restart file from this simulation to use in the next step.
-EXIT_SPINIP
+
+**2. EXIT_SPINIP**
 
 Example 4-6. Example EXIT_SPINUP Simulation for CLM4.0-CN
-
-
+---------------------------------------------------------
+```
 > cd scripts
 > ./create_newcase -case CN_exitspinup -res f19_g16 -compset ICN -mach yellowstone_intel
 > cd CN_exitspinup
@@ -53,14 +58,14 @@ Example 4-6. Example EXIT_SPINUP Simulation for CLM4.0-CN
 > ./xmlchange STOP_OPTION=nyears,STOP_N=1
 # Now run normally
 > ./CN_exitspinup.submit
-Final spinup for CLM4.0-CN
+```
 
-
-Next save the last restart file from this step and use it as the "finidat" file to use for one more spinup for at least 50 years in normal mode. So do the following:
+**3. Final spinup for CLM4.0-CN**
+     Next save the last restart file from this step and use it as the "finidat" file to use for one more spinup for at least 50 years in normal mode. So do the following:
 
 Example 4-7. Example Final CN Spinup Simulation for CLM4.0-CN
-
-
+-------------------------------------------------------------
+```
 > cd scripts
 > ./create_newcase -case CN_finalspinup -res f19_g16 -compset ICN -mach yellowstone_intel
 > cd CN_finalspinup
@@ -84,6 +89,7 @@ Example 4-7. Example Final CN Spinup Simulation for CLM4.0-CN
 > ./xmlchange RESUBMIT=5,STOP_OPTION=nyears,STOP_N=10
 > Now run as normal
 > .CN_finalspinup.submit
+```
 
 To assess if the model is spunup plot trends of CN variables of interest. If you see a trend, you may need to run the simulation longer. Finally save the restart file from the end of this simulation to use as an "finidat" file for future simulations.
 
