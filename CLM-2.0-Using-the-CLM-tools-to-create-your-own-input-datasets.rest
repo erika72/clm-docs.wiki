@@ -1,17 +1,3 @@
-- `Common environment variables and options used in building the FORTRAN tools <CLM-URL>`_
-- `General information on running the FORTRAN tools <CLM-URL>`_
-- `Using NCL scripts <CLM-URL>`_
-- `The File Creation Process <CLM-URL>`_
-- `Using the cprnc tool to compare two history files <CLM-URL>`_
-- `Using interpinic to interpolate initial conditions to different resolutions <CLM-URL>`_
-- `Creating an output SCRIP grid file at a resolution to run the model on <CLM-URL>`_
-- `Creating mapping files that mksurfdata_map will use <CLM-URL>`_
-- `Creating a domain file for CLM and DATM <CLM-URL>`_
-- `Using mksurfdata_map to create surface datasets from grid datasets <CLM-URL>`_
-- `Converting unstructured grid output to gridded datasets for post processing <CLM-URL>`_
-- `How to Customize Datasets for particular Observational Sites <CLM-URL>`_
-- `Conclusion of tools description <CLM-URL>`_
-
 There are several tools provided with CLM that allow you to create your own input datasets at resolutions you choose, or to interpolate initial conditions to a different resolution, or used to compare CLM history files between different cases. The tools are all available in the ``models/lnd/clm/tools`` directory. Most of the tools are FORTRAN stand-alone programs in their own directory, but there is also a suite of NCL scripts in the ``shared/ncl_scripts`` directory, and some of the tools are scripts that may also call the ESMF regridding program. Some of the NCL scripts are very specialized and not meant for general use, and we won't document them here. They still contain documentation in the script itself and the README file in the tools directory.
 
 The tools are divided into three directories for three categories: clm4_0, clm4_5, and shared. The first two are of course for tools that are designed to work with either the CLM4.0 or CLM4.5 versions of the model. The last one are shared utilities that can be used by either, or have a "-phys" option so you can specify which version you want to use.
@@ -33,3 +19,17 @@ The list of generally important scripts and programs are as follows.
 #. *shared/mkprocdata_map* to interpolate output unstructured grids (such as the CAM HOMME dy-core "ne" grids like ne30np4) into a 2D regular lat/long grid format that can be plotted easily. Can be used by either clm4_0 or clm4_5.
 
 In the sections to come we will go into detailed description of how to use each of these tools in turn. First, however we will discuss the common environment variables and options that are used by all of the FORTRAN tools. Second, we go over the outline of the entire file creation process for all input files needed by CLM for a new resolution, then we turn to each tool. In the last section we will discuss how to customize files for particular observational sites.
+
+- `2.1 Common environment variables and options used in building the FORTRAN tools <CLM-URL>`_
+- `2.2 General information on running the FORTRAN tools <CLM-URL>`_
+- `2.3 Using NCL scripts <CLM-URL>`_
+- `2.4 The File Creation Process <CLM-URL>`_
+- `2.5 Using the cprnc tool to compare two history files <CLM-URL>`_
+- `2.6 Using interpinic to interpolate initial conditions to different resolutions <CLM-URL>`_
+- `2.7 Creating an output SCRIP grid file at a resolution to run the model on <CLM-URL>`_
+- `2.8 Creating mapping files that mksurfdata_map will use <CLM-URL>`_
+- `2.9 Creating a domain file for CLM and DATM <CLM-URL>`_
+- `2.10 Using mksurfdata_map to create surface datasets from grid datasets <CLM-URL>`_
+- `2.11 Converting unstructured grid output to gridded datasets for post processing <CLM-URL>`_
+- `2.12 How to Customize Datasets for particular Observational Sites <CLM-URL>`_
+- `2.13 Conclusion of tools description <CLM-URL>`_
