@@ -5,7 +5,6 @@ Spinup of CLM4.0-CN
 -------------------
 
 **1. AD_SPINUP**
-
      For the first step of running 600 years in "-spinup AD" mode, you will setup a case, and then edit the values in env_build.xml and env_run.xml so that the right configuration is turned on and the simulation is setup to run for the required length of simulation time. So do the following:
 
 Example 4-5. Example AD_SPINUP Simulation for CLM4.0-CN
