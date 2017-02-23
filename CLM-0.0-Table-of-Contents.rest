@@ -18,7 +18,7 @@ Dedicated to the Land Model Working Group, winners of the 2008 CCSM Distinguishe
 - `0.10 Other resources to get help from <CLM-0.10-Other-resources-to-get-help-from>`_
 
 ---------------------------------------------------------
-1.0 How to customize the configuration for a case with CLM
+`1.0 How to customize the configuration for a case with CLM <CLM-1.0-How-to-customize-the-configuration-for-a-case-with-CLM>`_
 ---------------------------------------------------------
 - `1.1 Choosing a compset using CLM <CLM-1.1-Choosing-a-compset-using-CLM>`_
 - `1.2 Customizing the CLM setup <CLM-1.2-Customizing-the-CLM-setup>`_
@@ -27,7 +27,7 @@ Dedicated to the Land Model Working Group, winners of the 2008 CCSM Distinguishe
 - `1.5 Conclusion to customizing chapter <CLM-1.5-Conclusion-to-customizing-chapter>`_
 
 --------------------------------------------------------
-2.0 Using the CLM tools to create your own input datasets
+`2.0 Using the CLM tools to create your own input datasets <CLM-2.0-Using-the-CLM-tools-to-create-your-own-input-datasets>`_
 --------------------------------------------------------
 - `2.1 Common environment variables and options used in building the FORTRAN tools <CLM-2.1-Common-environment-variables-and-options-used-in-building-the-FORTRAN-tools>`_
 - `2.2 General information on running the FORTRAN tools <CLM-2.2-General-information-on-running-the-FORTRAN-tools>`_
@@ -44,14 +44,14 @@ Dedicated to the Land Model Working Group, winners of the 2008 CCSM Distinguishe
 - `2.13 Conclusion of tools description <CLM-2.13-Conclusion-of-tools-description>`_
 
 ---------------------------------------------------------------------
-3.0 Adding New Resolutions or New Files to the build-namelist Database
+`3.0 Adding New Resolutions or New Files to the build-namelist Database <CLM-3.0-Adding-New-Resolutions-or-New-Files-to-the-build-namelist-Database>`_
 ---------------------------------------------------------------------
 - `3.1 Managing Your Own Data-files <CLM-3.1-Managing-Your-Own-Data-files>`_
 - `3.2 Adding Resolution Names <CLM-3.2-Adding-Resolution-Names>`_
 - `3.3 Adding or Changing Default Filenames <CLM-3.3-Adding-or-Changing-Default-Filenames>`_
 
 --------------------------------
-4.0 How to run some special cases
+`4.0 How to run some special cases <CLM-4.0-How-to-run-some-special-cases>`_
 --------------------------------
 - `4.1 Running with the prognostic crop model on <CLM-4.1-Running-with-the-prognostic-crop-model-on>`_
 - `4.2 Running with the irrigation model on (for CLM4.0) <CLM-4.2-Running-with-the-irrigation-model-on-(for-CLM4.0)>`_
@@ -64,7 +64,7 @@ Dedicated to the Land Model Working Group, winners of the 2008 CCSM Distinguishe
 - `4.9 Running stand-alone CLM with transient historical CO2 concentration <CLM-4.9-Running-stand-alone-CLM-with-transient-historical-CO2-concentration>`_
 
 -----------------------------------------
-5.0 How to run Single-Point/Regional cases
+`5.0 How to run Single-Point/Regional cases <CLM-5.0-How-to-run-Single-Point-Regional-cases>`_
 -----------------------------------------
 - `5.1 Which Single Point Option Should I choose? <CLM-5.1-Which-Single-Point-Option-Should-I-choose%3F>`_
 - `5.2 Running PTS_MODE configurations <CLM-5.2-Running-PTS_MODE-configurations>`_
@@ -74,7 +74,7 @@ Dedicated to the Land Model Working Group, winners of the 2008 CCSM Distinguishe
 - `5.6 Running with your own atmosphere forcing <CLM-5.6-Running-with-your-own-atmosphere-forcing>`_
 
 ---------------------------
-6.0 How to run PTCLM1.110726
+`6.0 How to run PTCLM1.110726 <CLM-6.0-How-to-run-PTCLM1.110726>`_
 ---------------------------
 - `6.1 Introduction to PTCLM <CLM-6.1-Introduction-to-PTCLM>`_
 - `6.2 Guide to the options of PTCLM <CLM-6.2-Guide-to-the-options-of-PTCLM>`_
@@ -83,14 +83,14 @@ Dedicated to the Land Model Working Group, winners of the 2008 CCSM Distinguishe
 - `6.5 A bit about the structure of PTCLM, what it does, and how it works <CLM-6.5-A-bit-about-the-structure-of-PTCLM,-what-it-does,-and-how-it-works>`_
 
 ----------------------------
-7.0 Trouble Shooting Problems
+`7.0 Trouble Shooting Problems <CLM-7.0-Trouble-Shooting-Problems>`_
 ----------------------------
 - `7.1 Trouble with Setup <CLM-7.1-Trouble-with-Setup>`_
 - `7.2 Trouble with Building <CLM-7.2-Trouble-with-Building>`_
 - `7.3 Trouble with Running <CLM-7.3-Trouble-with-Running>`_
 
 --------------------------
-8.0 Scripts for testing CLM
+`8.0 Scripts for testing CLM <CLM-8.0-Scripts-for-testing-CLM>`_
 --------------------------
 - `8.1 Testing CLM Using the CESM Test Scripts <CLM-8.1-Testing-CLM-Using-the-CESM-Test-Scripts>`_
 - `8.2 Testing CLM tools using the CLM Specific Stand-Alone Tools Testing Scripts <CLM-8.2-Testing-CLM-tools-using-the-CLM-Specific-Stand-Alone-Tools-Testing-Scripts>`_
