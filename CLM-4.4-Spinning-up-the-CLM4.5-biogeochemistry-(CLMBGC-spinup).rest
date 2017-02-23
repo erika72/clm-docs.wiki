@@ -30,6 +30,7 @@ Example 4-3. Example AD_SPINUP Simulation for CLM4.5-BGC
 # Now run normally
 > ./BGC_spinup.submit
 ```
+
    **Note:** This same procedure works for CLM4.5-CN as well, you can typically shorten the spinup time from 1000 years to 600 though.
 
    Afterwards save the last restart file from this simulation to use in the next step.
