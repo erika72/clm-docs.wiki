@@ -1,4 +1,5 @@
-**Conventions used in the document for code and commands**
+Conventions used in the document for code and commands
+------------------------------------------------------
 
 This section provides the details in using CLM with the CESM modeling system. Links to descriptions and definitions have been provided in the code below. We use the same conventions used in the CESM documentation as outlined below.
 
