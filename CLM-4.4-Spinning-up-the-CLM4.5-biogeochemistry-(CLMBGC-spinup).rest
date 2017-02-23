@@ -5,6 +5,7 @@ Spinup of CLM4.5-BGC
 --------------------
 
 1. 45_AD_SPINUP
+   
    For the first step of running 1000+ years in "-bgc_spinup on" mode, you will setup a case, and then edit the values in env_build.xml and env_run.xml so that the right configuration is turned on and the simulation is setup to run for the required length of simulation time. So do the following:
    
 Example 4-3. Example AD_SPINUP Simulation for CLM4.5-BGC
@@ -34,6 +35,7 @@ Example 4-3. Example AD_SPINUP Simulation for CLM4.5-BGC
 Afterwards save the last restart file from this simulation to use in the next step.
 
 2. Final spinup for CLM4.5-BGC
+   
    Next save the last restart file from this step and use it as the "finidat" file to use for one more spinup for at least 200+ years in normal mode. So do the following:
 
 Example 4-4. Example Final CLMBGC Spinup Simulation for CLM4.5-BGC
