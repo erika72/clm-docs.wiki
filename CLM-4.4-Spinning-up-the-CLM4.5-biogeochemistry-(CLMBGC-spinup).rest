@@ -31,11 +31,11 @@ Example 4-3. Example AD_SPINUP Simulation for CLM4.5-BGC
 > ./BGC_spinup.submit
 ```
 
-   **Note:** This same procedure works for CLM4.5-CN as well, you can typically shorten the spinup time from 1000 years to 600 though.
+**Note:** This same procedure works for CLM4.5-CN as well, you can typically shorten the spinup time from 1000 years to 600 though.
 
-   Afterwards save the last restart file from this simulation to use in the next step.
+Afterwards save the last restart file from this simulation to use in the next step.
 
-2. Final spinup for CLM4.5-BGC
+**2. Final spinup for CLM4.5-BGC**
    
    Next save the last restart file from this step and use it as the "finidat" file to use for one more spinup for at least 200+ years in normal mode. So do the following:
 
