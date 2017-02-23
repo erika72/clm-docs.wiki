@@ -1,10 +1,4 @@
-- `Trouble with Setup <CLM-URL>`_
-- `Trouble with Building <CLM-URL>`_
-- `Trouble with Running <CLM-URL>`_
-
-
 In this chapter we give some guidance on what to do when you encounter some of the most common problems. We can't cover all the problems that a user could potentially have, but we will try to help you recognize some of the most common situations. And we'll give you some suggestions on how to approach the problem to come up with a solution.
-
 
 In general you will run into one of three type of problems:
 
@@ -13,3 +7,7 @@ In general you will run into one of three type of problems:
 #. *run-time*
 
 You may also run into problems with **create_newcase** itself, or with the archiving scripts -- for those problems you should consult the `CESM1.2.0 Scripts User's Guide <CLM-URL>`_.
+
+- `7.1 Trouble with Setup <CLM-7.1-Trouble-with-Setup>`_
+- `7.2 Trouble with Building <CLM-7.2-Trouble-with-Building>`_
+- `7.3 Trouble with Running <CLM-7.3-Trouble-with-Running>`_
